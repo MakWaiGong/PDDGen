@@ -1,0 +1,121 @@
+{
+  "name": "GEMGen",
+  "source": "https://github.com/DLS5-Omics/GEMGen",
+  "revision": "3d0a15debbc09ff1c92e7e294da5acf14622e0dc",
+  "paper": "10.21203/rs.3.rs-11151710/v1",
+  "tree": "c708af98e14f51fe304d17afdadb955d92e2b66f",
+  "commit_date": "2026-09-01",
+  "kind": "source-only",
+  "file_count": 14,
+  "bytes": 105082,
+  "upstream_entries": 21,
+  "excluded_count": 7,
+  "excluded_extensions": {
+    "[other]": 1,
+    ".yml": 1,
+    ".png": 1,
+    ".ipynb": 1,
+    ".txt": 2,
+    ".tsv": 1
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "size": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "size": 6708,
+      "sha256": "96954100b76cb0a6aa9b0af4f11ee9894e8be97edb1db0ec38dd63fc33e06698",
+      "git_blob": "bc9e10fce469a8dcae1db334e2ac1ceabec1420b",
+      "mode": "100644"
+    },
+    {
+      "path": "data/templates.txt",
+      "size": 2892,
+      "sha256": "cf419d53d55d9f53db3b7c258a901128de94e612ec98012ae61400a4b91d8c77",
+      "git_blob": "7a041555b192a8e9c71782905b3a839f16042b05",
+      "mode": "100644"
+    },
+    {
+      "path": "demo/run_evaluation.sh",
+      "size": 1830,
+      "sha256": "074836bec0d90c71c165b10d647e199641deeb77de3ced7dab78a1e66aacebdd",
+      "git_blob": "fb3c7b4623c333591bbaa70181ebef5f44d514e8",
+      "mode": "100644"
+    },
+    {
+      "path": "demo/run_generator.sh",
+      "size": 1857,
+      "sha256": "304b4bad5c29138ce93a312f9589c1e420446ea83bd348cd444733d9fc09fb53",
+      "git_blob": "f8784580537d3f8de26a29815475c2a00d67535d",
+      "mode": "100644"
+    },
+    {
+      "path": "demo/run_scorer.sh",
+      "size": 2903,
+      "sha256": "c392b2b18456e2b672f813a714b66881444122b1b7f5d9e4f3dca3b593412375",
+      "git_blob": "dc9c5508cdf9b17d24ab6b924cfec2a9ea7a004f",
+      "mode": "100644"
+    },
+    {
+      "path": "gemgen/dataset.py",
+      "size": 8194,
+      "sha256": "e394ff82a5a5f3fec8d364c672ba0c5d46f2c847497a4e1a24d9f4d411dbe842",
+      "git_blob": "eecd49bc94154ac7593f16f1ebdb397b6224c661",
+      "mode": "100644"
+    },
+    {
+      "path": "gemgen/evaluation.py",
+      "size": 12086,
+      "sha256": "e07799589d5c5999aaf39a3792fb30184a0a3afc88972c8c96fe2578797a37b6",
+      "git_blob": "3ee83e4c335b71cb59a39064b0207ebfecc3b8e7",
+      "mode": "100644"
+    },
+    {
+      "path": "gemgen/generator.py",
+      "size": 6794,
+      "sha256": "39d715982a3e581ff8c596cc90d015df24e4a453ec02ef396743f50d96fb532e",
+      "git_blob": "42f155a15af3225d8cd3aac0965b013cc20027fc",
+      "mode": "100644"
+    },
+    {
+      "path": "gemgen/nlm_tokenizer.py",
+      "size": 8222,
+      "sha256": "a60d1d61945c91703944db30414007c68fd4fcd69c2685eaf8c8a5cfcd3e1085",
+      "git_blob": "b879c3dbf24a9ee84e43a6816b2f8e8fa21fac48",
+      "mode": "100644"
+    },
+    {
+      "path": "gemgen/science_tokens.py",
+      "size": 29272,
+      "sha256": "61d479dbbd77f1b75087bbf4044d004d3c7f61fc70ceaea052c810928a598e56",
+      "git_blob": "dd6c3956a3dd0eb2dcfc22440ae960eac9845b99",
+      "mode": "100644"
+    },
+    {
+      "path": "gemgen/scorer.py",
+      "size": 12655,
+      "sha256": "c94e4db4227a354f5edd18bdde21f6c178a190d9dbf3f2a75956558c2aee500f",
+      "git_blob": "fea02e9416098c189c45bdb76d918157b7a7019b",
+      "mode": "100644"
+    },
+    {
+      "path": "gemgen/utils.py",
+      "size": 249,
+      "sha256": "a9225e6b6d7ab5f58590ce71ef7639f15cbb89c03ef84d53ec10155a809cadbe",
+      "git_blob": "164b3d643bf1344bac23b27b642a4af6e67be4fb",
+      "mode": "100644"
+    },
+    {
+      "path": "requirements.txt",
+      "size": 63,
+      "sha256": "cdd35099ba77cffb74b8959eee83e0db6d01329bbd2a50837e84485cb74cc386",
+      "git_blob": "539ac47faa83dc9c7f04fa68fa13b76166b7fc93",
+      "mode": "100644"
+    }
+  ]
+}

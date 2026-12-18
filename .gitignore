@@ -1,0 +1,48 @@
+# Python environments, build products and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local credentials, workspace bindings and local audit artifacts
+.env
+.env.*
+!.env.example
+.remote-ssh.json
+.dsh/
+.DS_Store
+Thumbs.db
+/.dsh-remote-meta.json
+/.pdd_cache/
+/pdd_map_20261218/
+*.part
+
+# No data payloads. Only vetted manifests and split specifications are eligible.
+/data/*
+!/data/manifests/
+!/data/splits/
+
+# Keep upstream code outside the main repository.
+/baselines/upstream/
+/third_party/*
+!/third_party/README.md
+!/third_party/sources.yaml
+
+# Model payloads and runs; track only provenance from the legacy layout.
+/weights/
+/checkpoints/*
+!/checkpoints/pretrained/
+/checkpoints/pretrained/*
+!/checkpoints/pretrained/README.md
+!/checkpoints/pretrained/manifest.yaml
+/runs/

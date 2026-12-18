@@ -1,0 +1,127 @@
+{
+  "name": "SmilesGEN",
+  "source": "https://github.com/hliulab/SmilesGEN",
+  "revision": "63f71cdeae5d097bd2e5805201d0edd90b3f10a8",
+  "paper": "10.24963/ijcai.2025/1008",
+  "tree": "9d130719659073e601a77c8a203c0920efa55c12",
+  "commit_date": "2025-05-18",
+  "kind": "source-only",
+  "file_count": 15,
+  "bytes": 126479,
+  "upstream_entries": 31,
+  "excluded_count": 16,
+  "excluded_extensions": {
+    ".txt": 5,
+    ".csv": 1,
+    ".json": 1,
+    ".png": 1,
+    ".pyc": 8
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "size": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "git_blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "mode": "100644"
+    },
+    {
+      "path": "MolecularOptimization.py",
+      "size": 10499,
+      "sha256": "f23324eced4c5db7597410cfd064e3540704ade8c31dbd7025092d8f4a4915da",
+      "git_blob": "4810a6adca6c1db1be14e3e28cfaec9df81e6b71",
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "size": 2012,
+      "sha256": "29fee4e43404abf2047e5c0322c940e5309aac7d51bfd14aa65ea53c9e02c7f1",
+      "git_blob": "9f3024350d56bfc7ed62e167a1251690993ca63b",
+      "mode": "100644"
+    },
+    {
+      "path": "dataset.py",
+      "size": 8846,
+      "sha256": "822616030f25e13332864c57392843573ae0b9e5d68f3bf930aea3ccd07ed910",
+      "git_blob": "814d6482b743fac82504273d7f9c9f89b34be929",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation.py",
+      "size": 5387,
+      "sha256": "523e8be62e6d53de6375089d5b873a9af1d70cdf4507504be5aba98c7de701eb",
+      "git_blob": "6ae534b47c0821173064edef87f019bedb956457",
+      "mode": "100644"
+    },
+    {
+      "path": "generation.py",
+      "size": 1443,
+      "sha256": "c2adc1ec30bbc5b8036c22f7c88e9f3e8a97c068b35ff8a9c7eef918c5ace6f1",
+      "git_blob": "2bd9701eaeefa04ba95175366b9fb045e30b9bcb",
+      "mode": "100644"
+    },
+    {
+      "path": "main.py",
+      "size": 14263,
+      "sha256": "d53a20b79d9a3acf455c889c0e94b0b48dbf1e01056dd6f44741174eab6bd3a5",
+      "git_blob": "c1f3cbfd8a8943c813c189805ea1fec153ec89e3",
+      "mode": "100644"
+    },
+    {
+      "path": "model/GeneVAE.py",
+      "size": 5215,
+      "sha256": "257417d43277d0d6f2f30a9d44922635b74e492f4d98852afe949fae89d3cda2",
+      "git_blob": "8cf2f3f7524288bb8672870fc292cd670e70f0a1",
+      "mode": "100644"
+    },
+    {
+      "path": "model/RNN.py",
+      "size": 7571,
+      "sha256": "ab130f388b4be2dca25227a140f4c0bd15be758ad19d480299c919a791a09ddf",
+      "git_blob": "818f73df6cbd661e5cbf49d84bd5e0e18342bf60",
+      "mode": "100644"
+    },
+    {
+      "path": "model/__init__.py",
+      "size": 277,
+      "sha256": "63166bf6212a3694443c91044e26f6ce67461e47f0e62577ed05f11d4da2b36b",
+      "git_blob": "ce9503d2dc698081a2f3c831eb9d7222c1b502ff",
+      "mode": "100644"
+    },
+    {
+      "path": "model/utils.py",
+      "size": 722,
+      "sha256": "07ca850d87351d34f49459402e0a9ee6329aa1e68216346b78c71e6e38e9618e",
+      "git_blob": "c3c21edcb6ba145111e13e7aa1e8837bdb8c45d0",
+      "mode": "100644"
+    },
+    {
+      "path": "requirements.txt",
+      "size": 4786,
+      "sha256": "215487ce3622a87c7dd80af22f69a63e852ed85ca6bf1f2a70772b8716616da3",
+      "git_blob": "2933f214a60ce80189ebd14267648b0a7987d1ad",
+      "mode": "100644"
+    },
+    {
+      "path": "tokenizer.py",
+      "size": 2451,
+      "sha256": "339b7ca8c9002775a76d8a64a60b6f1146a10351d2e401d1d6ce7d471234d31a",
+      "git_blob": "9a2139a90e85912908b2b422425f7e6640d4e5ff",
+      "mode": "100644"
+    },
+    {
+      "path": "trainer.py",
+      "size": 17411,
+      "sha256": "e9c4b013e2f0746b5e3d9ff357a8bfd4c2da4d13e3f90603a4061b0d8176610b",
+      "git_blob": "56766e62c6ac27f71800af1de4def8e5e35fbb86",
+      "mode": "100644"
+    },
+    {
+      "path": "utils.py",
+      "size": 10447,
+      "sha256": "ff4f82913cc301bcd3d8afb11a99b3dbeac7dac7e9ef8816edefb14c07ddebd7",
+      "git_blob": "2f67dda420ed193211c230a4b67ab3f16d04b280",
+      "mode": "100644"
+    }
+  ]
+}

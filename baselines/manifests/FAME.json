@@ -1,0 +1,89 @@
+{
+  "name": "FAME",
+  "source": "https://github.com/AIMedLab/FAME",
+  "revision": "1a763a1d4199dd08fb82e36a6d5701b417370d9c",
+  "paper": "10.1137/1.9781611977172.81",
+  "tree": "6df9846eb98a6ea07ae1928489b2bf3d5579e881",
+  "commit_date": "2022-03-16",
+  "kind": "source-only",
+  "file_count": 10,
+  "bytes": 50524,
+  "upstream_entries": 12,
+  "excluded_count": 2,
+  "excluded_extensions": {
+    "[other]": 1,
+    ".png": 1
+  },
+  "files": [
+    {
+      "path": "FAME/data_download.sh",
+      "size": 419,
+      "sha256": "bf30cf1ac8a7fbeaaa1b2a49b087304eb25df0a743934d75c16bcc92158079d1",
+      "git_blob": "04e9fa47a4b97bcb6a87df419825a3f79740683c",
+      "mode": "100644"
+    },
+    {
+      "path": "FAME/model/__init__.py",
+      "size": 23,
+      "sha256": "98d86b328418f79ae68c43d60cf932313eb471836c0a608279e4321f0a1d4f68",
+      "git_blob": "56e1f421ad325882ced9dcc95e72d0472ac6d3fe",
+      "mode": "100644"
+    },
+    {
+      "path": "FAME/model/fame.py",
+      "size": 13498,
+      "sha256": "5a4e4b829f3b4b531d61e0cd8442d0608aebf80a1c24d8e440012923d1d45e01",
+      "git_blob": "3342e9f79552f9c7a384decb7f6fd87b31584fd3",
+      "mode": "100644"
+    },
+    {
+      "path": "FAME/model/model_utils.py",
+      "size": 4226,
+      "sha256": "07ebafcb93a5488b8bbaf60c97df162a0054da49cf1324d4a142f88ea883a5b1",
+      "git_blob": "2aa56ec9b706031e64c6eac18d99926c16473010",
+      "mode": "100644"
+    },
+    {
+      "path": "FAME/train.py",
+      "size": 10477,
+      "sha256": "77e2e5ae1d1990fdd38dc68d16771f2c7a705c2ca120be1571ca3aac4f7f7fa9",
+      "git_blob": "890bcc1303427a664cc1b62089af4e44f0ef94c5",
+      "mode": "100644"
+    },
+    {
+      "path": "FAME/utils/__init__.py",
+      "size": 213,
+      "sha256": "e16c9951957099e6e673163d6dc293efc95a4867933e36e42f9876d626946166",
+      "git_blob": "60862f03be4be4e1b489bcb2c3601ad7695f3f13",
+      "mode": "100644"
+    },
+    {
+      "path": "FAME/utils/data_utils.py",
+      "size": 4200,
+      "sha256": "14d8c34804577f0a5b58cbe2306eb1a1ed5752b829775dca5936da5153d75edc",
+      "git_blob": "c5ab257f1d42fedb1c3c20f3212fc007ccacd6ba",
+      "mode": "100644"
+    },
+    {
+      "path": "FAME/utils/datareader.py",
+      "size": 6125,
+      "sha256": "1dbedccebe9190bbce52518bd3a2be353c3676533953eb462485fbd0a113dae4",
+      "git_blob": "1f4d45cb7d9f2d95d662e1615225dc849d0834ef",
+      "mode": "100644"
+    },
+    {
+      "path": "FAME/utils/metrics.py",
+      "size": 8683,
+      "sha256": "6fc3ed2890cf8907962fe7284fc55b82b4637b9c2f65b69950e0f989f8ae5f71",
+      "git_blob": "93bb15ff5e5fb4d75f193c8e2b3ef10800e6edcc",
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "size": 2660,
+      "sha256": "62e8305ba666df38ba4d3383f6a252f96fd975116907e73f6cf7ff7b266b1718",
+      "git_blob": "027553a3da3e150d4e011aaf87d687b8155f6e19",
+      "mode": "100644"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "name": "TransGEM",
+  "source": "https://github.com/hzauzqy/TransGEM",
+  "revision": "3087e7d0028b02181f0024f8b99aae28c8d7ce68",
+  "paper": "10.1093/bioinformatics/btae189",
+  "tree": "ce19cd10718e08e930f48d67c62e0339acf4fef3",
+  "commit_date": "2024-08-16",
+  "kind": "source-only",
+  "file_count": 18,
+  "bytes": 82960,
+  "upstream_entries": 26,
+  "excluded_count": 8,
+  "excluded_extensions": {
+    ".gz": 1,
+    ".png": 1,
+    "[other]": 6
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "size": 4098,
+      "sha256": "233c9011b87e60cb72e44394f2318abb3d849a493725827adad6e09ebecf8fa7",
+      "git_blob": "aab3f6a98746dbbcf1f8b421a94cdba0e34bf533",
+      "mode": "100644"
+    },
+    {
+      "path": "TransGEM/Model.py",
+      "size": 4625,
+      "sha256": "7a845e7facf65e02a0e0b684232cef9f5fb5cafd980ffadd262447a3a1249a08",
+      "git_blob": "74b629ba679a4b71539f857fb31585bb156fcaa1",
+      "mode": "100644"
+    },
+    {
+      "path": "TransGEM/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644"
+    },
+    {
+      "path": "TransGEM/dataset.py",
+      "size": 6350,
+      "sha256": "580e56d4f7f94add4b5c93fc23e4bd540ae335ca841378ab75eba6d67f5f14d1",
+      "git_blob": "7030d04c8372dcd0966cc6c9ee4e1ddf05ce80a7",
+      "mode": "100644"
+    },
+    {
+      "path": "TransGEM/evaluation.py",
+      "size": 7615,
+      "sha256": "0141a783374a636c7cb44b17cd480e4b809d58207258c0efe6edf5088067870d",
+      "git_blob": "db1739c29fa421737287efc7424e73dc484ba61c",
+      "mode": "100644"
+    },
+    {
+      "path": "TransGEM/fine_tune.py",
+      "size": 3256,
+      "sha256": "1413301272d2acbc91557fe9502f690b1bd9774b4f3ef237c45e75fcf43c4e9b",
+      "git_blob": "c5943378f8806348b5bbe1a66941bfdfe227ba22",
+      "mode": "100644"
+    },
+    {
+      "path": "TransGEM/gene_ex_encoder.py",
+      "size": 1876,
+      "sha256": "abb707a40250df7878fff9958feb8f219e8ce0c51f7741ee7a17735b2768a755",
+      "git_blob": "eea9616237315bba101a22ec4b7a4cd47696d2a4",
+      "mode": "100644"
+    },
+    {
+      "path": "TransGEM/sascorer.py",
+      "size": 5566,
+      "sha256": "27f0751567af12fb11658146025228eb171210dfe69cd9b75c8ebe862b7a92aa",
+      "git_blob": "9556336fb39ba8edd0660714ab3b261313a159e5",
+      "mode": "100644"
+    },
+    {
+      "path": "TransGEM/trainer.py",
+      "size": 8529,
+      "sha256": "a1b91f9e0c87f7c76104c8223284fc467cf462fe50c8f3dabaf674aaeb71b9fe",
+      "git_blob": "4988db021aa8550cbc04200966544c2aa5ebe4a0",
+      "mode": "100644"
+    },
+    {
+      "path": "TransGEM/utils.py",
+      "size": 4204,
+      "sha256": "7c4df73b15e52008020e4cd435e686f1ba9cc5bc7e1086e498b8409e70883f01",
+      "git_blob": "1aeb2f3400a41c19667769cfaae3c681b6f5eaa7",
+      "mode": "100644"
+    },
+    {
+      "path": "app.py",
+      "size": 6851,
+      "sha256": "09e6e6ac87017ea8f74a8f4b9e0990cdd0a748fd24344193544f60ae1b93dc4b",
+      "git_blob": "1f6e89f28dd16fc72ec59ff780a0171d7a9239c9",
+      "mode": "100644"
+    },
+    {
+      "path": "environment.yaml",
+      "size": 844,
+      "sha256": "04bb4cbb8cddefc8a7bcb79c6c84a793fd167bc96b4bbeb64fe5d182a7034000",
+      "git_blob": "b04de817c8f6901b74b1c6a36b00512ca6c8faf9",
+      "mode": "100644"
+    },
+    {
+      "path": "ft_test.py",
+      "size": 6935,
+      "sha256": "8f51d67377823e3cbed1cee3fc56d1c9569ef6fbe64002abb28b8bbba60c51c0",
+      "git_blob": "a2294d723b9500f9078b63aa9576e7fa6e97a31d",
+      "mode": "100644"
+    },
+    {
+      "path": "ft_train.py",
+      "size": 1729,
+      "sha256": "244ae3530418f35d8ea2f59710698058810f95f10fa6364c0b77e24c2c4c110b",
+      "git_blob": "dfb3ee1ee1017c05b561c766bc9ab2ce0ac7d030",
+      "mode": "100644"
+    },
+    {
+      "path": "get_attention.py",
+      "size": 5654,
+      "sha256": "ff955a7a1906cc148cea6c8e1d53b6b2fb890dd1d76aa445f05cebca131e8125",
+      "git_blob": "466d3baeee255836ab1de1dd98939cb0bfcf69c9",
+      "mode": "100644"
+    },
+    {
+      "path": "rt_test.py",
+      "size": 6691,
+      "sha256": "0f1bd9eb27f76bb776799ceb26eb943485752ac0d59acdce90eb89530fce43c0",
+      "git_blob": "74c9167cd308e1f69d2bf2a73f50bd8a50ca3ac5",
+      "mode": "100644"
+    },
+    {
+      "path": "test.py",
+      "size": 6664,
+      "sha256": "a2f9e320be50ae49e2a27f848beba2f4d347578eb1702e23f1695b29dc3a90f7",
+      "git_blob": "9a755c3c1ac3d144531f9e16c5e6254844d26ab7",
+      "mode": "100644"
+    },
+    {
+      "path": "train.py",
+      "size": 1473,
+      "sha256": "4b6996f5d1dc6a46a5dfa629009702e180616306056fde46f08c08a2c0d5270b",
+      "git_blob": "890cc3e00ec2d8ea12fb850ccc753cadc8bb8d1c",
+      "mode": "100644"
+    }
+  ]
+}

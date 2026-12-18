@@ -1,0 +1,71 @@
+{
+  "name": "Gx2Mol",
+  "source": "https://github.com/naruto7283/Gx2Mol",
+  "revision": "a230fc6f65b7659950a5f6780c4679609a72955e",
+  "paper": "10.1007/978-3-032-06066-2_20",
+  "tree": "67470ecf950cf2cbb137eb8fd876d68fd1a1e306",
+  "commit_date": "2024-03-22",
+  "kind": "source-only",
+  "file_count": 7,
+  "bytes": 52338,
+  "upstream_entries": 16,
+  "excluded_count": 9,
+  "excluded_extensions": {
+    "[other]": 3,
+    ".csv": 3,
+    ".txt": 1,
+    ".json": 1,
+    ".png": 1
+  },
+  "files": [
+    {
+      "path": "GeneVAE.py",
+      "size": 6501,
+      "sha256": "2fef6d585d9478977c71ca0c509005b6392139a34805e8b8ef006ee2bd16392a",
+      "git_blob": "904b4e70e7364a486a3adc9a16336aba5cc9985d",
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "size": 2175,
+      "sha256": "15e8b3811bd41aa3b8aa0e1afe0da036202a8ddf310c499bb041179b2315b902",
+      "git_blob": "97d59dfb95e6ed25eca049b4d633b7e039ef7942",
+      "mode": "100644"
+    },
+    {
+      "path": "SmilesDecoder.py",
+      "size": 9817,
+      "sha256": "85ab4ad820ae3759c9546a6122b0d44a5ec6f2d5b972e4e7b3639a47f5358e48",
+      "git_blob": "08fa80581b7d64f6818b59f32a65330d35a03fe8",
+      "mode": "100644"
+    },
+    {
+      "path": "main.py",
+      "size": 12695,
+      "sha256": "db74dd712e7a4aee5de84c3d940118eecfc11096b4899fe430bc8978f2085b5c",
+      "git_blob": "04fb5aea7e0787b4ba59d7b44c24400edf01051b",
+      "mode": "100644"
+    },
+    {
+      "path": "train_gene_vae.py",
+      "size": 5016,
+      "sha256": "f615fb5778b309e5f9244070eb148b86aa86522074f9444027f0a3d321f6a27e",
+      "git_blob": "bb22357c4d0c59b8f5b1267507471e25252e891f",
+      "mode": "100644"
+    },
+    {
+      "path": "train_smiles_decoder.py",
+      "size": 6296,
+      "sha256": "47172ce906aef978025174653215f62df19726e56039ae50fee69cb87c66019c",
+      "git_blob": "c63952d521e08176dbbb2fe1772a0f66fb19a311",
+      "mode": "100644"
+    },
+    {
+      "path": "utils.py",
+      "size": 9838,
+      "sha256": "d757c29e22e28fe1153c1d8cadb06716916524c6b0a141eab8331c2e1c26c85d",
+      "git_blob": "a610c602ae4ad09316a1f6ec22a9c5c6a0db905d",
+      "mode": "100644"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "name": "GexMolGen",
+  "source": "https://zenodo.org/records/11092780",
+  "revision": "11092780",
+  "paper": "10.1093/bib/bbae525",
+  "archive_md5": "d620c0d67cb4a140d89d22a42927117d",
+  "archive_sha256": "a3aa113907eefbd0d87c51bad8c57b22af9cdc3bc28085c65ffbaa1503ddae5f",
+  "download_url": "https://zenodo.org/api/records/11092780/files/GexMolGen-master.zip/content",
+  "kind": "source-only",
+  "file_count": 19,
+  "bytes": 153455,
+  "upstream_entries": 29,
+  "excluded_count": 10,
+  "excluded_extensions": {
+    "[other]": 1,
+    ".iml": 1,
+    ".xml": 4,
+    ".csv": 3,
+    ".pdf": 1
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "size": 4292,
+      "sha256": "c8e6b6612d38df1eebd07ed683ba258de66bdfa6dd78d2ef389211f5653c93d2",
+      "git_blob": "",
+      "mode": "archive"
+    },
+    {
+      "path": "data/__init__.py",
+      "size": 74,
+      "sha256": "925b9a6868169b82e085e2308f41908654a647e59de789a3bebfca7a0f48c5be",
+      "git_blob": "",
+      "mode": "archive"
+    },
+    {
+      "path": "data/data_loader.py",
+      "size": 4061,
+      "sha256": "6e2422742c3941d300b3b747a1f9113e454f811547bafe82fe6a74cf622a4099",
+      "git_blob": "",
+      "mode": "archive"
+    },
+    {
+      "path": "data/model_loader.py",
+      "size": 20059,
+      "sha256": "ef035eb74ba5ed532025bec5c21c4e3e34e59ce6d5042d441c9aea77dda33251",
+      "git_blob": "",
+      "mode": "archive"
+    },
+    {
+      "path": "functions.py",
+      "size": 24326,
+      "sha256": "bfb2f0ac4595cb19737d83abc13bc9edbc4dcf9fac04033e075ac4b05b984b28",
+      "git_blob": "",
+      "mode": "archive"
+    },
+    {
+      "path": "hgraph/LICENSE",
+      "size": 1101,
+      "sha256": "7f44b7a2e32a7199a6079d1d4e09d107101519d8575f7f79f1d31dd238a1929b",
+      "git_blob": "",
+      "mode": "archive"
+    },
+    {
+      "path": "hgraph/__init__.py",
+      "size": 356,
+      "sha256": "e13610276b0b3bd4b535e7d8118ba70513b8ecdc60e5536d675d1d7123c66de8",
+      "git_blob": "",
+      "mode": "archive"
+    },
+    {
+      "path": "hgraph/chemutils.py",
+      "size": 5790,
+      "sha256": "2cb53a205277d9c50112b2a300729397f8d815c56429c94289fdade0f9c27b37",
+      "git_blob": "",
+      "mode": "archive"
+    },
+    {
+      "path": "hgraph/dataset.py",
+      "size": 4856,
+      "sha256": "4ac784edeb14838703523fe5f0c9158b3694b25b8251475266e549c628506ae2",
+      "git_blob": "",
+      "mode": "archive"
+    },
+    {
+      "path": "hgraph/decoder.py",
+      "size": 22642,
+      "sha256": "caa0f55a681f1f1737a6bdcbadb46ab1c9085f4edeaa85e6feb24d65aa192d60",
+      "git_blob": "",
+      "mode": "archive"
+    },
+    {
+      "path": "hgraph/encoder.py",
+      "size": 10345,
+      "sha256": "2cd631ab84659575a9d973471f1436534d7a407aac1530d8024188909cec0b6a",
+      "git_blob": "",
+      "mode": "archive"
+    },
+    {
+      "path": "hgraph/hgnn.py",
+      "size": 12309,
+      "sha256": "b73acd894168bad693f4650af38817cdbaf9616ace15448f3419d0a2bc43c9d5",
+      "git_blob": "",
+      "mode": "archive"
+    },
+    {
+      "path": "hgraph/inc_graph.py",
+      "size": 10952,
+      "sha256": "efdf6abc67016a366a4b7c1f5a85ebb28e8645db8655b01d42e26892c9b94ad9",
+      "git_blob": "",
+      "mode": "archive"
+    },
+    {
+      "path": "hgraph/mol_graph.py",
+      "size": 11452,
+      "sha256": "69f71c591c7b76536ef366dacb41c2e3747e739755f7040509af3d58c46a4504",
+      "git_blob": "",
+      "mode": "archive"
+    },
+    {
+      "path": "hgraph/nnutils.py",
+      "size": 3168,
+      "sha256": "237b9f635b91daec98c46ee4f33dbbac246c982428782b8f907cf04dbb9e19fb",
+      "git_blob": "",
+      "mode": "archive"
+    },
+    {
+      "path": "hgraph/rnn.py",
+      "size": 4649,
+      "sha256": "cf3bd69f0365a442fb3c2c3a01135fd50601f8f25b295c3ddaf7fc95b52ad142",
+      "git_blob": "",
+      "mode": "archive"
+    },
+    {
+      "path": "hgraph/vocab.py",
+      "size": 2468,
+      "sha256": "8d73f4ebd0a5e0ae6eff0462c5cfd3ece545118e195947b73b6cfc1d91a0bf0a",
+      "git_blob": "",
+      "mode": "archive"
+    },
+    {
+      "path": "server.py",
+      "size": 4838,
+      "sha256": "fbfc2933e4d2c0d2d5a90c81c582a5dbe6f98e14013216a89567dbe0968c42b3",
+      "git_blob": "",
+      "mode": "archive"
+    },
+    {
+      "path": "utils.py",
+      "size": 5717,
+      "sha256": "b37e8e5b966348d38c3a498aa44532ac0366a90cd9f32d5bb46bb86ba17eb5d4",
+      "git_blob": "",
+      "mode": "archive"
+    }
+  ]
+}

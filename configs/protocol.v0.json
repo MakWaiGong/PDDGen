@@ -1,0 +1,34 @@
+{
+  "status": "proposal_not_frozen",
+  "inference_constraint": "transcriptome_only_plus_experimental_context_no_target_no_seed",
+  "t1": {
+    "main": "GSE92742",
+    "external_candidate": "GSE70138_after_entity_and_plate_audit",
+    "signature": "L5_landmark_978",
+    "alternative": "L3_treated_and_matched_control_separate_track",
+    "split_unit": "standardized_parent_compound",
+    "challenges": ["unseen_parent", "unseen_scaffold", "unseen_cell", "unseen_scaffold_and_cell"],
+    "controls": ["matched_random", "cosine_knn_train", "unconditional_same_decoder", "within_context_permutation", "simple_conditional"],
+    "first_adapters": ["SmilesGEN", "TransGEM", "AET5"],
+    "conditional_adapters": ["FAME", "CURE_TBDD"],
+    "native_only": ["DEG2MOL", "GexMolGen", "GEMGen"],
+    "version_pending": ["Gx2Mol"]
+  },
+  "t2": {
+    "disease_pilot_proposal": "HCC",
+    "development_proposal": "GSE14520",
+    "external_proposal": "GSE25097",
+    "weak_endpoint": "PRISM_19Q4_v4_viability_not_rescue",
+    "case_checks": ["GSE291833", "GSE291190"],
+    "targets": ["reverse_all", "reverse_stable_modules", "stress_adjusted", "matched_shuffle"],
+    "informed_reference": "known_effective_drug_mimic",
+    "library_comparator": "GPS",
+    "generative_reference": "GEMGen"
+  },
+  "freeze_after_coverage_review": {
+    "eligible_contexts": null, "split_ids_sha256": null, "training_corpus_sha256": null,
+    "seeds": null, "attempts_per_query": null, "unique_top_k": null,
+    "minimum_coverage": null, "scoring_calls_per_query": null, "primary_metric_version": null,
+    "profile_quality_rule": null, "exclusion_rules_sha256": null
+  }
+}

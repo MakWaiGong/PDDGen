@@ -1,0 +1,235 @@
+{
+  "name": "ScafVAE",
+  "source": "https://github.com/tiejundong/ScafVAE",
+  "revision": "21574304f8ee9948f70820e55e423c9da3e6694d",
+  "paper": "DEG2MOL submodule",
+  "tree": "4341f939d0b0085c15e02923c4ae38e7bb45c448",
+  "commit_date": "2025-06-26",
+  "kind": "source-only",
+  "file_count": 30,
+  "bytes": 225108,
+  "upstream_entries": 54,
+  "excluded_count": 24,
+  "excluded_extensions": {
+    ".iml": 2,
+    ".xml": 11,
+    ".csv": 5,
+    ".txt": 1,
+    ".ipynb": 2,
+    ".png": 1,
+    ".chk": 1,
+    ".npz": 1
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "size": 1067,
+      "sha256": "bd55116c3ad68989fbd424f41916107893cf73d4c5f1ff0bc2f4d146dfcb97a3",
+      "git_blob": "ff4816244c4294d1335624128ea733ea4fe3726d",
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "size": 3269,
+      "sha256": "dd7ff0d661d8d306a1ec08f987289d00026dea4271cdb4a741e3a1196c15f3b0",
+      "git_blob": "69ebd71a811ca67835e063e6652ac4653cd011d5",
+      "mode": "100644"
+    },
+    {
+      "path": "ScafVAE/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644"
+    },
+    {
+      "path": "ScafVAE/app/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644"
+    },
+    {
+      "path": "ScafVAE/app/app_utils.py",
+      "size": 24352,
+      "sha256": "a5741251d932e82f67947c2e198999c85b968e2cb2995d7a14c7301771a72b3a",
+      "git_blob": "cd36c058d0c5e1547f84351a20b3fc159ea744fa",
+      "mode": "100644"
+    },
+    {
+      "path": "ScafVAE/app/opt_utils.py",
+      "size": 2353,
+      "sha256": "e571c0a5f5055c1202b1082f37133596dd9b08759941cb8233a2d00a2c95590f",
+      "git_blob": "309092240201a3201a0a9059ddc90ea1947c4c85",
+      "mode": "100644"
+    },
+    {
+      "path": "ScafVAE/app/sur_utils.py",
+      "size": 7858,
+      "sha256": "64fcb89bd06f7b62f5b23a4457a2e39dfe8a26a6dfbacdd3c612428cd988c698",
+      "git_blob": "308396e36838bfd8f73b623dce94e66ea5937816",
+      "mode": "100644"
+    },
+    {
+      "path": "ScafVAE/demo/demo_molecular_design.py",
+      "size": 1150,
+      "sha256": "5c33e7180511ccd43ac61d478f7dedb6f0f76b7c91ade50590c39e1da0903d34",
+      "git_blob": "edb6aca56d15254f9e63960c14a6382f1e886700",
+      "mode": "100644"
+    },
+    {
+      "path": "ScafVAE/model/GNN.py",
+      "size": 12025,
+      "sha256": "6507267d078066c0f46290d42912ba5b10afeafeca4185c98e1a847d681dbb10",
+      "git_blob": "9694c34270945fa8488fa1c60cba0e80dc5dd8d1",
+      "mode": "100644"
+    },
+    {
+      "path": "ScafVAE/model/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644"
+    },
+    {
+      "path": "ScafVAE/model/config.py",
+      "size": 4266,
+      "sha256": "bc93aecf510437c61fc100eb7c7a1a82ff677c2dc0ff1177ee0f7b10970bf6cf",
+      "git_blob": "0c86a9fc4a12663ab918b1bb23010506888813bf",
+      "mode": "100644"
+    },
+    {
+      "path": "ScafVAE/model/loss.py",
+      "size": 9758,
+      "sha256": "7da06f57c31155715d381f826592910ea89e7c566da3eeb5a0b9d8b7119addd0",
+      "git_blob": "1004da42ee924c04e29c0f5ae4e59a41efdbf2db",
+      "mode": "100644"
+    },
+    {
+      "path": "ScafVAE/model/main_layers.py",
+      "size": 43588,
+      "sha256": "61beb9948cd935d5e9f74aafa5918a06cccaf3b04d44384bfc82f83aa0a8266d",
+      "git_blob": "ad2ec0edb5d9f41fc5b97e9ee351cec40427a328",
+      "mode": "100644"
+    },
+    {
+      "path": "ScafVAE/model/param_setting.py",
+      "size": 2964,
+      "sha256": "faf46bc1a3dd12fad5aa9da73f7808be9bb243356fc2a5d9486fa1a4b16361b5",
+      "git_blob": "7d64513388ad4f2f79d074f18604ca12733ea258",
+      "mode": "100644"
+    },
+    {
+      "path": "ScafVAE/model/task_config.py",
+      "size": 603,
+      "sha256": "0539f6017be20bd9e92a2516c9be480f0530dfe1c94737d9b97649fab547d2a6",
+      "git_blob": "93beb3b7115297ed6fc0e21ba702d5c04eb2a595",
+      "mode": "100644"
+    },
+    {
+      "path": "ScafVAE/preprocess/S1_pred_ppl.py",
+      "size": 4228,
+      "sha256": "4ac0503bbf1411adb899784aee6879a8487454917bf2bc492ebf874e5a278ac7",
+      "git_blob": "ea2b0af995a8c2fd9bfbbf573954ce7e45b4c78c",
+      "mode": "100644"
+    },
+    {
+      "path": "ScafVAE/preprocess/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644"
+    },
+    {
+      "path": "ScafVAE/preprocess/prepare_input.py",
+      "size": 8502,
+      "sha256": "1c7e3bb75a8f10ede0650668f1eca33024e51eebdbb8e66ad9e680036c5a7307",
+      "git_blob": "de00a81fa26ce1e29271a7568d83d8b4e7328ccd",
+      "mode": "100644"
+    },
+    {
+      "path": "ScafVAE/preprocess/som_preprocess.py",
+      "size": 8288,
+      "sha256": "5c3f07fc8a996e2023b0f6079cf60da47c43d33f7f861ee4cafc6292d6a0f7f0",
+      "git_blob": "76bb98cd4a50d8697cc877b9cbe86fa3e0d5d8c4",
+      "mode": "100644"
+    },
+    {
+      "path": "ScafVAE/utils/ML.py",
+      "size": 8813,
+      "sha256": "40ab06e0afe0e5d8af3d6dbf840e735447394670daa5c58194d37e14cebb9e70",
+      "git_blob": "02959472dbae70b9b06d13862f73f164ab3bd92d",
+      "mode": "100644"
+    },
+    {
+      "path": "ScafVAE/utils/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644"
+    },
+    {
+      "path": "ScafVAE/utils/common.py",
+      "size": 6700,
+      "sha256": "ba4290db79e97334c8103399ebddc2df61d04dd26831d64d92d56b8fce1b98c0",
+      "git_blob": "f2912f192741941c02985a19bfb7e08f4d9116ce",
+      "mode": "100644"
+    },
+    {
+      "path": "ScafVAE/utils/data_utils.py",
+      "size": 20036,
+      "sha256": "b4f75c123f9ebf6da930711c548a2b551fe02c34250f70b82e918de9941833e6",
+      "git_blob": "ac885b2014697546f0c93a2913d76bb129a91e4b",
+      "mode": "100644"
+    },
+    {
+      "path": "ScafVAE/utils/dataset_utils.py",
+      "size": 31291,
+      "sha256": "cbd7d246ada9b58c94e6f7f20bf3e73ca589bf64db57db35ec69d558786f9f30",
+      "git_blob": "51c1d5c4a5a793b448ee3eacc5c92e7c9f36d7ca",
+      "mode": "100644"
+    },
+    {
+      "path": "ScafVAE/utils/graph2mol.py",
+      "size": 11442,
+      "sha256": "03fbfb936bd9069e462d3bc88a2e8d698d937fac0f84d471670c670057f0df1a",
+      "git_blob": "be742079a667eb8da48e336f6ad1fcaa97d1ed3a",
+      "mode": "100644"
+    },
+    {
+      "path": "ScafVAE/utils/hub.py",
+      "size": 495,
+      "sha256": "da8f07be1ae83fccc80ee6469ebe94831759ccc854bb72e028530709060b3431",
+      "git_blob": "dec8dd1117bafa532176526640a04bde04b453b6",
+      "mode": "100644"
+    },
+    {
+      "path": "ScafVAE/utils/training_utils.py",
+      "size": 9938,
+      "sha256": "9033293c4e8766f7a113ab6c9fe73658e529c6ac443a1b29bee2271a88af5a9e",
+      "git_blob": "68e5b21028a0ba281aa6fdb564538d97f75a6e27",
+      "mode": "100644"
+    },
+    {
+      "path": "install_cmd.txt",
+      "size": 1266,
+      "sha256": "035d65d4c0b52682a8298f3ee6983690d368ebbfc3af2921ff7bfeb99fa33b96",
+      "git_blob": "9fd2b7657c61df3ce81399a7c4340ca451307c32",
+      "mode": "100644"
+    },
+    {
+      "path": "requirements.txt",
+      "size": 534,
+      "sha256": "3a59b2604c4bd7891e610146257daa756330a12f6cae97257303c2122d89ebe0",
+      "git_blob": "147bf491d94a9121ed3fe89967b4e6a7f6fda3a5",
+      "mode": "100644"
+    },
+    {
+      "path": "setup.py",
+      "size": 322,
+      "sha256": "d8cbeb75f40a9848a35c97e709ece2a8704eba03ab58227ab431d92441dbbc92",
+      "git_blob": "acaa0820ca23d4ccede47bbd7231aac4a9990240",
+      "mode": "100644"
+    }
+  ]
+}

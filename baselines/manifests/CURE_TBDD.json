@@ -1,0 +1,930 @@
+{
+  "name": "CURE_TBDD",
+  "source": "https://github.com/EdwardCurry/CURE_TBDD",
+  "revision": "428b6feca86c4c1c2eb85ea6398ebe528278f393",
+  "paper": "arXiv:2605.15243",
+  "tree": "6eac5d959256c5c2980d6832182245dc955126f1",
+  "commit_date": "2026-05-11",
+  "kind": "source-only",
+  "file_count": 130,
+  "bytes": 796535,
+  "upstream_entries": 133,
+  "excluded_count": 3,
+  "excluded_extensions": {
+    "[other]": 1,
+    ".gz": 1,
+    ".jpg": 1
+  },
+  "files": [
+    {
+      "path": "DiT/Perturbation-Response-Prediction-PRnet-0847146/data/Dataset.py",
+      "size": 2412,
+      "sha256": "8c6fa2e2e9a6619134d7d85bcf05169c6b436e3ff06897dccb1adfb30f2fe73a",
+      "git_blob": "2decd19d27ed9dee921c84b03c239e274c4486a6",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/Perturbation-Response-Prediction-PRnet-0847146/data/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/Perturbation-Response-Prediction-PRnet-0847146/data/_utils.py",
+      "size": 9153,
+      "sha256": "f871b3dfe5b6059ce638af79340d68060daf2ead85e5274fe007d2bcf382944b",
+      "git_blob": "292f93454044dbea92f05242cd2310cdf74c1e64",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/Perturbation-Response-Prediction-PRnet-0847146/models/PRnet.py",
+      "size": 10639,
+      "sha256": "de417d524f907212587448b2cc6a7bbc7af7ecdacde2efd903a1aed0cba900b5",
+      "git_blob": "878e5009739db1141bf92399cf615c3f03f7ed32",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/Perturbation-Response-Prediction-PRnet-0847146/models/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/Perturbation-Response-Prediction-PRnet-0847146/test_demo.py",
+      "size": 2970,
+      "sha256": "a92a24d44e3a45702c48c46548def440cb8114385a7f6cdeecc3ff215c264fe2",
+      "git_blob": "5f4962f966714c034475f3746f02cd9faf5e44a4",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/Perturbation-Response-Prediction-PRnet-0847146/test_lincs.py",
+      "size": 2596,
+      "sha256": "bd6008c7075bd85d04e28a3d105fff5f7e6b17d026aa60ce9d5d741253f3986b",
+      "git_blob": "9f425fe59d5090ddcf53a8daaccb84168eebf33a",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/Perturbation-Response-Prediction-PRnet-0847146/test_sciplex.py",
+      "size": 2662,
+      "sha256": "3159f80150efb67294809f5e9859a598cf28f7969dba97a4a7fb454d55006ade",
+      "git_blob": "22ee252822c91773c305119aa578d0e52d59746a",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/Perturbation-Response-Prediction-PRnet-0847146/train_lincs.py",
+      "size": 2980,
+      "sha256": "c89b35d8b6187f8c1ee0d4d20c523ae7a608af1b852d9e9aed7eba820bb3e626",
+      "git_blob": "7af5230842778baf4ed03a7859b27618712239c4",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/Perturbation-Response-Prediction-PRnet-0847146/train_sciplex.py",
+      "size": 3096,
+      "sha256": "a59a7d5860638ededaa0fc26b8ac67e0bd6ace1dc6cfc69c5394a5f2493caedf",
+      "git_blob": "55df91d62313499ddc366c61134a165b88931744",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/Perturbation-Response-Prediction-PRnet-0847146/trainer/PRnetTrainer.py",
+      "size": 27108,
+      "sha256": "07f2ed044c999ecd0e7334251a739def253527864343eca795d6334b574e3902",
+      "git_blob": "e3a0777205fdc2f36627457076a4c835f3d0dc3c",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/Perturbation-Response-Prediction-PRnet-0847146/trainer/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/Perturbation-Response-Prediction-PRnet-0847146/trainer/_utils.py",
+      "size": 1522,
+      "sha256": "17299032381e679e194083e593796d6064a9934b4e6a379ada355de107ca40d5",
+      "git_blob": "89b86d41cfcee5f44932b981a8611fa9d3f98ecf",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/configs/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/configs/config.yaml",
+      "size": 1313,
+      "sha256": "b8d3a329069733c8703068ab46113b060c65a1c6342e7d7f607a9afebdd7378b",
+      "git_blob": "1d6ca79f38702540d9c4ed92c7d970584fed1295",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/analysis/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/analysis/rdkit_functions.py",
+      "size": 21827,
+      "sha256": "a0ab6990322bf8fa9cab5e1a96bcee031d705e71d6ccafd97cc8d169e3a38c01",
+      "git_blob": "7f6696d7e94e98fea7577c270b94e75eb5e95fc6",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/analysis/visualization.py",
+      "size": 8860,
+      "sha256": "a6871a11afba3cae8c4335aff8a544e7b7874948a860ab69c8d610ef5297db7a",
+      "git_blob": "913961c94ce625ebb8ac4e2a657b89245ef7a8bb",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/datasets/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/datasets/abstract_dataset.py",
+      "size": 4820,
+      "sha256": "4a4145f710ca918d0e44ccba1a5788678dbc74f9a06a92238ab40fe9a5dfe67c",
+      "git_blob": "0d0d9f9e52982f1aa9435126de21f824873a727a",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/datasets/dataset.py",
+      "size": 21534,
+      "sha256": "d6e8e20a4e5dcd7c79d5cd3f48693378b24150fc38795c053bae9d2de91a56a3",
+      "git_blob": "e10cd1ebac635521eaceadf8018a20fd867d03ec",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/diffusion/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/diffusion/diffusion_utils.py",
+      "size": 8357,
+      "sha256": "2dbc53f7296ec3b419b70877737d66b45bc5e3e39c9c506180755ee03ae0b115",
+      "git_blob": "c687c17482b68ee06c420dcff27475e944d50436",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/diffusion/distributions.py",
+      "size": 985,
+      "sha256": "c476778b52560629ea5227a807f6c710a9e715bdb2768798ef43fefb3b510bd4",
+      "git_blob": "71d56258968e67f0e2266e965bb97609ac332e37",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/diffusion/noise_schedule.py",
+      "size": 6848,
+      "sha256": "a10229bce6ce450cfa41acf8d046182cd168c7e3b941a675ab32b94b23172076",
+      "git_blob": "dd92ab3dec066b10151322abd02508992ee5051d",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/diffusion_model.py",
+      "size": 46507,
+      "sha256": "34ce239f1b1e145e5aae60b24a76612efe8d844990ea7b4e1c4f63dd1fe9f409",
+      "git_blob": "79b356a69c523516b891af8416a6bce0ffc12377",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/main.py",
+      "size": 5031,
+      "sha256": "4a170bf7a71701e97a16671d38df442b9bddea54607cc28e64f21297de5a0240",
+      "git_blob": "dfd478ae738178b2ec32b4d97ef2274ce8539eba",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/metrics/PRnet_sys.py",
+      "size": 13522,
+      "sha256": "310cdaa647de374aef595aa9217f82bdd13491abb5eb7023e94de45864632548",
+      "git_blob": "8940f239bfdc64d37bd0e9a539dda5611767539b",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/metrics/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/metrics/abstract_metrics.py",
+      "size": 4599,
+      "sha256": "6f410081ef1f5989165c3c32e70354c26a7aa9496a1334dca413ebfb95262667",
+      "git_blob": "4d47467d6ba9aa4b702b09c68431240720a74039",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/metrics/check.py",
+      "size": 3172,
+      "sha256": "8efd17446ccc00b4ce95f27467bf7c3a0c986630852dc5ba1036cb1b7cb05730",
+      "git_blob": "f0fd1232384ca190aafe67fc8ec81b23a9ab8afd",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/metrics/module/Dataset.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/metrics/module/PRnet.py",
+      "size": 10637,
+      "sha256": "2c7e267ebec5e1ece2df97c984b14add96c996c5e2bcc62534314632a098d8f3",
+      "git_blob": "a170a628434d210930274c68f9e485fe9cd2416d",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/metrics/module/utils.py",
+      "size": 9134,
+      "sha256": "6cd4bf8529196d9d13ddf09af7063f56dc3d3b20ebbb684dc3d35e8bbd93389f",
+      "git_blob": "de939bc2c3352174deefeb232e510781cd8d07dc",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/metrics/molecular_metrics_sampling.py",
+      "size": 8371,
+      "sha256": "3ae03f8fed70f75e516e3c9c5367c089332a7149ce417a36080277acf357a354",
+      "git_blob": "62d781473c9add301342197572a56d6fd93f7d91",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/metrics/molecular_metrics_train.py",
+      "size": 3980,
+      "sha256": "4ac0dbfdc40bc1b7d3fd7263172dc08c7265d587c9327a729c73a152fdadb8d2",
+      "git_blob": "f9f87792ed13defb187e971d3eda3f25b092b5ca",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/metrics/prnet_model.py",
+      "size": 7597,
+      "sha256": "797ee434cb97a4eddce7911f4e9248648986ce2c4284d4253b4ce26662b990b0",
+      "git_blob": "bd399ed19cc52cb4c41705c390e718a674ec1a35",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/metrics/property_metric.py",
+      "size": 9329,
+      "sha256": "1b6ce12e32bbf768c4b3f30ac2307732b08e48cd43aa56f6d5e8ea75d0bfcc3a",
+      "git_blob": "45175c8d0b3927040236281fe320c6f9e0d16263",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/metrics/train_loss.py",
+      "size": 4983,
+      "sha256": "de561e1af13899b883cc4ed67677459ed3573f115302371732c35fd3e1c401b6",
+      "git_blob": "702405edd9c8ec72aeed2acd3d85fef6c8ebc165",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/models/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/models/conditions.py",
+      "size": 6895,
+      "sha256": "54ee1518e7f741a5b9a28cd0b142b57169d45898733eaaa33dd7fab1aff1995d",
+      "git_blob": "399fad68b98e09ce75869dd0e647126d4261a1ab",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/models/layers.py",
+      "size": 3337,
+      "sha256": "53ae01246772d1bc8364ff529247185154f686fc4d11bf71074b39acce4e6146",
+      "git_blob": "09deb4279f55d77e1248c6018a23c934ab5fe2b1",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/models/transformer.py",
+      "size": 7248,
+      "sha256": "6d6a55515e79d446184dfcef89e3896ec4cb94445dbcd70f3e6b8bc80b3125e7",
+      "git_blob": "02c4aae7461c2f7c923517d486042bba147da751",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/prepare_prnet.py",
+      "size": 2239,
+      "sha256": "d749bc039e3dcd06675ed7dd916144509bd54cb80acc62d9195fdeb65378dc38",
+      "git_blob": "c89e06d495f4cde76184c99b28f75effe4e7f526",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/prnet_for_others.py",
+      "size": 4061,
+      "sha256": "0e5ba0a8c855616ad8e2bd6bd1ebfa0b7c1c58731c3c79099efd3f07cdfe8f85",
+      "git_blob": "867602d08ada9814d7481569f171020cf1f9ccfd",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/search.py",
+      "size": 2215,
+      "sha256": "a5b7f2526ac638275d2c00efcbb5d5f01646f271c4baf8e4858fb05cc278185d",
+      "git_blob": "35a9b8db17e19067d2520ca0848b5d27028cd72f",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/search_pre.py",
+      "size": 979,
+      "sha256": "3a0bca4ff6e72cc0ec7f3ca04ae4bb723ced010ce83795e424853a4273703f23",
+      "git_blob": "264e9b51dc0e1fde20ee202d2f900520a2f1d182",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/utils.py",
+      "size": 4256,
+      "sha256": "830e90c0fe2ddeb9156f061ab76aad0cedb65710cf5e04087a82e1b495e7c144",
+      "git_blob": "23776ea4c6f3a547731910d40af420b8d7259efe",
+      "mode": "100644"
+    },
+    {
+      "path": "DiT/dit/utils/dropout_point.py",
+      "size": 899,
+      "sha256": "eed6e671e90558a6c3fc0eff223fa25e43011c47462ee68fe310d6386858ae0a",
+      "git_blob": "7b5078937b6b5de08e267b7e3bb74f8b6b476c77",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/finetune_generator.py",
+      "size": 8134,
+      "sha256": "cde0cb4a4d45a06cb7c9efa3893adbbb59181c2c53c4ef4e605d2b19fe75a2dc",
+      "git_blob": "d0f3a74e763bced473aeb33c1ddbef6e432897d5",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/generate.py",
+      "size": 2071,
+      "sha256": "20ffa38bfdac51242306e1732eb5bef334e9b0e12b69fc80334661b4a1ee9850",
+      "git_blob": "a8dc3d9f57797c56975af20e025db0e6d9e7b687",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/get_vocab.py",
+      "size": 1329,
+      "sha256": "b27aba2211495c677f409a541f901342bf41737fa7370ae127ef6eac7e94696d",
+      "git_blob": "f5b017aaf3eb607c33ba9514ecd3ffb0dab6f715",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/hgraph/__init__.py",
+      "size": 347,
+      "sha256": "c219ec50fb0e4cd06b5a589f840711c4d58e61145facf0c7aeb40c1cfb957f13",
+      "git_blob": "5a59967d0491b14bcf12611a926539863cb9a51c",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/hgraph/chemutils.py",
+      "size": 5790,
+      "sha256": "2cb53a205277d9c50112b2a300729397f8d815c56429c94289fdade0f9c27b37",
+      "git_blob": "88f901dd84e10ff4ddabb2f6d5fa71029e4afeb9",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/hgraph/dataset.py",
+      "size": 4145,
+      "sha256": "f035d54dee7ab0b30d0ebe8e0d3e7df48364ec7dccd7d0f2df65bff41457ef92",
+      "git_blob": "bbcc2505e07a3a0a259e821266161bda73f376cf",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/hgraph/decoder.py",
+      "size": 21739,
+      "sha256": "a4483958c2326db8d1583671366f327ca216dfb3520881ab89a799a694627919",
+      "git_blob": "f70338e59ee89ab97f79697d0e146ad9d944ad81",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/hgraph/encoder.py",
+      "size": 9909,
+      "sha256": "a1f333b42812e3dff8ee6c690e19f4ce110020b315651cfcca5c22eadc420009",
+      "git_blob": "7d09e530956f819b199ffc77cfbd149d51b1932a",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/hgraph/hgnn.py",
+      "size": 10877,
+      "sha256": "896dbbd24dab1d0ef6e53078e0f3abbe94c298a8eeea99ceaba87092452f2d66",
+      "git_blob": "3cd128185b0f88ba58cd78336dfe2c8f425f633e",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/hgraph/inc_graph.py",
+      "size": 10747,
+      "sha256": "c7fb27416d05f5350926074523da3738f35d868a220adff5eae89a603adb1211",
+      "git_blob": "a8465cf4f747a7ff397c7969dff50d15ef4d3f98",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/hgraph/mol_graph.py",
+      "size": 9109,
+      "sha256": "bd53fee36b45505723b9c48ec6957d24d2b98409c8403468677193c626eb535e",
+      "git_blob": "5df9785c77ec02dec852266519ff92425ff9ecab",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/hgraph/nnutils.py",
+      "size": 3168,
+      "sha256": "237b9f635b91daec98c46ee4f33dbbac246c982428782b8f907cf04dbb9e19fb",
+      "git_blob": "4b95941454fbf56b75ca35b82256c693508fd25c",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/hgraph/rnn.py",
+      "size": 4903,
+      "sha256": "532ec8e1e1d8f1eade60c821ac5fe714bd71712be89376df22b3f0c67704dfc2",
+      "git_blob": "b30d9b42b195ce652219157a848933a897653394",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/hgraph/vocab.py",
+      "size": 2418,
+      "sha256": "3729ca152fe06f2148fe7fef8c1eaf82bc0ec0792f77472bd52761f8dfb96230",
+      "git_blob": "f3d90c797bcf05ba927a1fccd4b7591b9ffff8ba",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/infer.py",
+      "size": 3729,
+      "sha256": "82259c61c0f689d353df9b968fa58d4169385ff6db3001697679d5f84edae2c2",
+      "git_blob": "c2db17cf268703d0fc68a041e96dd723bc970544",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/polymers/get_vocab.py",
+      "size": 1802,
+      "sha256": "dfc4bd52dc08478f3840410f826f0dc8787adb2eaa7fba4ee5cbab085c1b515f",
+      "git_blob": "977acb900b2cc18df2f33ce2e23ba24557d6aff4",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/polymers/poly_hgraph/__init__.py",
+      "size": 418,
+      "sha256": "2016061c2cc462994b7d65562ddac9e48f33674ae72a4705e13d38ed200ffe01",
+      "git_blob": "b4b48ce75303a204ed2e775623be1ef6d1ac67fa",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/polymers/poly_hgraph/chemutils.py",
+      "size": 7338,
+      "sha256": "8b43548dac1f367599b4bb90e0711990f3447b1b60c05bb745fd2499b4ccd600",
+      "git_blob": "25722bb06e62f5bcdb85b7d1aa55787524e13c36",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/polymers/poly_hgraph/dataset.py",
+      "size": 2756,
+      "sha256": "11edf678ec799af7861ad0d54402a25f749ce3290ff0c92839c9811cc79d0a07",
+      "git_blob": "73b0768d949759bd57c315f852fd1b85115cf400",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/polymers/poly_hgraph/decoder.py",
+      "size": 21760,
+      "sha256": "d5595e2f2613e56cc3f9c1a8f810f01ef5d073e5427c50a433f9124c55893d1a",
+      "git_blob": "b26bed5a3d93826e90a6e5915dd29fab785faa2e",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/polymers/poly_hgraph/encoder.py",
+      "size": 9924,
+      "sha256": "b6d0bfdd047ce2360cc85d6b6f3fdccd8598e1af1a73d18a9ed1d9abb4c29c0c",
+      "git_blob": "97e6774a8bd7d48b69acf8d0398552a0cc3dbb0e",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/polymers/poly_hgraph/hgnn.py",
+      "size": 11836,
+      "sha256": "dfa18771167b4b02e81e07a98c7384340df688e45a3fbc9c6a41180b67d34452",
+      "git_blob": "80efc3e6742cb0816509242fc5b4078ef0053a42",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/polymers/poly_hgraph/inc_graph.py",
+      "size": 10978,
+      "sha256": "6ef6bf8d17640d4e0ebabbaa64fc7ea73ec8442d14e21c7b4bec84beee402813",
+      "git_blob": "69100b5dbac655cb5147a199cdef6d30d0c5cc3d",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/polymers/poly_hgraph/mol_graph.py",
+      "size": 10344,
+      "sha256": "01431111f744b14ce0ad5cbe7bb313405538f4d34106e29024dfa727b13e74dc",
+      "git_blob": "5a273919bcb0dc25433e596c6c3cb4a1636cf7de",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/polymers/poly_hgraph/nnutils.py",
+      "size": 3168,
+      "sha256": "237b9f635b91daec98c46ee4f33dbbac246c982428782b8f907cf04dbb9e19fb",
+      "git_blob": "4b95941454fbf56b75ca35b82256c693508fd25c",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/polymers/poly_hgraph/rnn.py",
+      "size": 4654,
+      "sha256": "1fad628d187701a34b4fa1044ed431cdfc92ed3c39c5efd3ac859fef83883bad",
+      "git_blob": "ce2188195c613b50ac26472283378d682714e1fa",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/polymers/poly_hgraph/vocab.py",
+      "size": 2246,
+      "sha256": "6cdb6278104260615e33a5c7fc5900d1aa6839499fe71720a73f43b5de19bcfd",
+      "git_blob": "cc063d1f071d4ab9b5190e4db086faa8f4c00034",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/polymers/preprocess.py",
+      "size": 1827,
+      "sha256": "b661b5ec7421bd1340533000f1e72a5ca180f78f09a4c2c29aa97a4e62177ed2",
+      "git_blob": "8e8dbb8d801523a887b6f2986f3796808c0a5ea5",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/polymers/reconstruct.py",
+      "size": 2095,
+      "sha256": "743cefa2ac672c4a2ca26f598bf16645c5fa7ef303daec7de7a30fe0220792be",
+      "git_blob": "2dbdecb94c62338b191c290bf8ea999bc4285c25",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/polymers/sample.py",
+      "size": 1768,
+      "sha256": "b5695e343f44a211e7d4857b0f4be1dab064da102f1e5c356658dec934acfe8f",
+      "git_blob": "5949f93e001989175e22cbfddee3596d480f5ad7",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/polymers/vae_train.py",
+      "size": 3953,
+      "sha256": "786c70d919d3f1197a50ace8286cf6fcdc975c39ee93f1c07009e4bf2ceac1b4",
+      "git_blob": "86b87245402b2d36335428b7685f28bfa4ab73f3",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/preprocess.py",
+      "size": 4345,
+      "sha256": "5af71f36eb1cd3b5fb980fbaf520de0b1ec218c3d236da7814c768dd0c1d8171",
+      "git_blob": "002ecdf1080ffe43abc4455a29b774f10a214bb2",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/props/__init__.py",
+      "size": 31,
+      "sha256": "0a03deddb2d7d97a9781a85640762592427cbee680f4884733e78d6f1054db51",
+      "git_blob": "baa4cd34a4ba25b918127a6131f87c5339e3aa8c",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/props/drd2_scorer.py",
+      "size": 1009,
+      "sha256": "830cdbfc4800b1eac9b391e7514d709e4b744e78f1645fc32b537d29d4e2ff82",
+      "git_blob": "259d55fe6af743378d26981aee2d8d178acc384b",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/props/properties.py",
+      "size": 2160,
+      "sha256": "e5c8086262b2a3504c27c1a4b2050fb98e616010ded5e21934913c009f39c14c",
+      "git_blob": "2b7159839ae1bab71f2a3001b2916c63ffe40987",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/props/sascorer.py",
+      "size": 3430,
+      "sha256": "6dad42c5ccbc8f8c3d661848723756a218c34e705903e55acf540b2dabce870d",
+      "git_blob": "424a73c84345528d931097c990de342a988b3e8f",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/scripts/align.py",
+      "size": 1775,
+      "sha256": "cd79a5eb99027846c8c6bccfa0c3f6d12d82f698ecb8877f34bd1318ea39415e",
+      "git_blob": "9b84daab031ca62c9aaf5ae3e4a83290bcbaef91",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/scripts/diversity.py",
+      "size": 1195,
+      "sha256": "30fd005f6647bc80b54c239a5f8b867b9b4218580002375194242664d99ec325",
+      "git_blob": "bdf892069bc957c18f25f6ce03ad1b83957edebe",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/scripts/drd2_analyze.py",
+      "size": 846,
+      "sha256": "3ba1e167e1b51418029d5e440a3ffe94aff345efdf6149dfca3e2987b7b60ded",
+      "git_blob": "aac8f2192b232773f16d816a32120d3487d656e3",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/scripts/drd2_score.py",
+      "size": 244,
+      "sha256": "6c0c9ba8f55fcedc095baf442ca9cabf7fe181d033a58b3681e2d2ca5b3e9af8",
+      "git_blob": "cd4e829558940de8123b1c60136728753efbbae0",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/scripts/multi_analyze.py",
+      "size": 1365,
+      "sha256": "66e93cf85c9a02ab4b5f81fffd6c604fc3c0a387d132e74a91a9bbf6e3ccbcc4",
+      "git_blob": "23c680d45b913abcc48905a0f8a820a3988077a2",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/scripts/multi_diversity.py",
+      "size": 1667,
+      "sha256": "953d9bf74fced8d87d37bed65eefe54ed1bb082c229d887a8bb0535d74994375",
+      "git_blob": "4ff95b62abb1b73705e5fc6781b691a9130d98c8",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/scripts/qed_analyze.py",
+      "size": 806,
+      "sha256": "55beec4152a7be828c4506531f963b1949902078d0bd827dbfffa0bd1b422049",
+      "git_blob": "9b610c1f928218c3841cfe7bda8f96716ea31d23",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/scripts/qed_score.py",
+      "size": 259,
+      "sha256": "8c7d76375062400138f38759bab872c4f040e61588ecb58618e900f26487d310",
+      "git_blob": "24074e47e00cdd788f1c637b0cba43336be185b6",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/setup.py",
+      "size": 44,
+      "sha256": "138ed658a726159976a745ec9db265a504daffbcda352405806afa6f3e590ee0",
+      "git_blob": "5490362bd3e270e3559941166b61bca786d3f996",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/train_gene_muti.py",
+      "size": 9540,
+      "sha256": "eaf2fd19b97d6c87cb67a4b101fa4c9d7ce55eae54cfa5eb9eba1101cfe05bfc",
+      "git_blob": "1825c1c185f83ae23b8711b10a4342825c0da6ab",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/train_generator.py",
+      "size": 6505,
+      "sha256": "82b8652b2189ec9a22efa370a6ffa722d14a27232bf3f1e97da2aa1547f6320b",
+      "git_blob": "d02ed8c03dfa22d02ac17d6f8842776110a93fe9",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/train_translator.py",
+      "size": 4070,
+      "sha256": "3d701cd89afde410b52bdab1aa66f9664c4e346f7a658116bfc8373b273781ef",
+      "git_blob": "0da8c278fc2b3e0d46ad6576de22f8c169ce48b0",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/translate.py",
+      "size": 2337,
+      "sha256": "4b1aed1aff90d5494aebbeebb22cf5b4b4763c9de59aaebb8dc56c67fce2d706",
+      "git_blob": "5aac9d9a5d665d1875faa3add2b875f91e40590b",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/utils/clean.py",
+      "size": 555,
+      "sha256": "2f043e83760cdb8da1eed09cdad903d8afd3c733fc7b1e87ef282977f456fddd",
+      "git_blob": "9fc9b754fa15921cc4415a06754f7dc795e6051d",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/utils/get_l1000_smiles.py",
+      "size": 642,
+      "sha256": "fd5c997ab49e10ba845188d9f25923188762486db8cbc95f7509e968707dae81",
+      "git_blob": "0c5d61ab7c06150b0060b801e83e22c4d25f8f3c",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/val_scripts/valid_drd2.sh",
+      "size": 351,
+      "sha256": "0cb35cbde4783194b6bca730dcb29575b20fe3f9dea8c66934c814482069ce2a",
+      "git_blob": "ebca95f3e5e8b5d5502e58b954b534d0478d1207",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/val_scripts/valid_multi.sh",
+      "size": 1016,
+      "sha256": "eb72dd18e3edb9ccb54968d625213540868741abc4bcaaf4b234ba94f491e919",
+      "git_blob": "ecb0082be216ac75a3a21ed7a174ea8221397cc9",
+      "mode": "100644"
+    },
+    {
+      "path": "Graph_VAE/val_scripts/valid_qed.sh",
+      "size": 348,
+      "sha256": "0420fac595b810fe6d6cf51184d33ecef2027963fe1b3135d7a026fa75164992",
+      "git_blob": "f5ff3d18a525083756f1359ee5e9dbd54a5c50a5",
+      "mode": "100644"
+    },
+    {
+      "path": "molgene/bulk_model.py",
+      "size": 6087,
+      "sha256": "3ddc0330fabf5229317ec9f93f4588eec6741d6fb522a938586d16927faa581e",
+      "git_blob": "85a947a53d9262604da32ca26e85f49db5fae346",
+      "mode": "100644"
+    },
+    {
+      "path": "molgene/config/config.yaml",
+      "size": 2909,
+      "sha256": "7aa309bdd09e7b67dc65be3982942cde3f411d7f692f48c48f3e3631167a7924",
+      "git_blob": "eef3511a3ca8952ad9c1f686cecea5e915ad19cf",
+      "mode": "100644"
+    },
+    {
+      "path": "molgene/csv_sim.py",
+      "size": 1208,
+      "sha256": "678dc2a040f3dd386e04715d03c67ff288510dc81dc17c3a446745c010f1c8b4",
+      "git_blob": "75c0aaaf3f61f157b792fcaa720da6674f82bf18",
+      "mode": "100644"
+    },
+    {
+      "path": "molgene/get_all_smiles.py",
+      "size": 8382,
+      "sha256": "f4460ffd8181f66e6d74fccfb707c45f70fd2a7f0e464616b71e6ed7e1b8553c",
+      "git_blob": "a462869c41369c3faf9c134c56f77fc3254897eb",
+      "mode": "100644"
+    },
+    {
+      "path": "molgene/l1000_fingerprint_align_infer.py",
+      "size": 10221,
+      "sha256": "bd7b232393d7b10a7646ce9519194159eba14c1289cc342149b9eb29135a9766",
+      "git_blob": "db14c2892f6f86296af56970a379f4fc5f6574f8",
+      "mode": "100644"
+    },
+    {
+      "path": "molgene/l1000_fingerprint_align_train.py",
+      "size": 13569,
+      "sha256": "d16869b54655e4dd1825411edb25c38f2505ecb4edb3b471706f8737dd2430a2",
+      "git_blob": "89893611175b18d353fa3cb655ee86f89c50a010",
+      "mode": "100644"
+    },
+    {
+      "path": "molgene/l1000_hgraph_align_infer.py",
+      "size": 11630,
+      "sha256": "d849f8ab5c15f4cbcdc3cd0ecc3e75d88e05afa6de70be8a690b50059afe20ae",
+      "git_blob": "aa1b186a9dc4cf77f016842e87d3fb2dbffbea60",
+      "mode": "100644"
+    },
+    {
+      "path": "molgene/l1000_hgraph_align_train.py",
+      "size": 9460,
+      "sha256": "8283baed0cb4163e4ef9776d92ca6e444b8443cb18860bc3cef8bca26df8bbc5",
+      "git_blob": "e657a1cbc065a23172bdc54e67eb2d4e6791334a",
+      "mode": "100644"
+    },
+    {
+      "path": "molgene/module/__init__.py",
+      "size": 483,
+      "sha256": "e77fcb4e03c482d38a20a63b2bee651aa255f53f5145489bb7d0019c0ed9783f",
+      "git_blob": "b46fa5b9d93db30f458bcb2920163c7d855cdd65",
+      "mode": "100644"
+    },
+    {
+      "path": "molgene/module/data_loader.py",
+      "size": 10664,
+      "sha256": "8600a9654ab8e99938f7d07911c4208b043c1160bd1ed32a99333f2462a5187e",
+      "git_blob": "a751575d31442799609510f632e31220742d6139",
+      "mode": "100644"
+    },
+    {
+      "path": "molgene/module/data_loader_csv.py",
+      "size": 40346,
+      "sha256": "d4ab4091a6c01a85b04c53a3b96c26f3401c223f041782668b53af3123336ff1",
+      "git_blob": "ce309d7c97713dc88e52c85ff11fc6dff433f171",
+      "mode": "100644"
+    },
+    {
+      "path": "molgene/module/mol_dit_feat.py",
+      "size": 24478,
+      "sha256": "65fba8dd7c0dcdaa6b31500f191ad22209fedb640302ebc0ea99b12e9b67567e",
+      "git_blob": "141269de75e16ce7482807835516febb94d24a00",
+      "mode": "100644"
+    },
+    {
+      "path": "molgene/module/molgene_3_net.py",
+      "size": 38691,
+      "sha256": "e5f05d2df81647c66f6b557b999838eda772c340f392b6e68fdbcff59539aafe",
+      "git_blob": "ef8cb9f7b693dcad5a6369877a71bb003b2a1772",
+      "mode": "100644"
+    },
+    {
+      "path": "molgene/module/molgene_encoder.py",
+      "size": 557,
+      "sha256": "73b3ed2fdc4e2eb5ac31ad4305d968e474203458b9dc4f7e1175ab1e409e560e",
+      "git_blob": "65175a165a0f5558fb6c6a76a422e528c7984e72",
+      "mode": "100644"
+    },
+    {
+      "path": "molgene/module/molgene_feat.py",
+      "size": 8127,
+      "sha256": "046b582ea5fd712048137d22e1af5667d064a9a11db9033e4f1feec3f89cbf4f",
+      "git_blob": "066f0bf1f6dceab7217f391aa76f6efac6fc6103",
+      "mode": "100644"
+    },
+    {
+      "path": "molgene/module/molgene_feat_2d.py",
+      "size": 4757,
+      "sha256": "6e53c17c3fa75c3ddf051e93b46cc15f82be92c65a11c3585d6c38da5f442266",
+      "git_blob": "da4e6136ad7223b397100b80bab53c179e4e6e9b",
+      "mode": "100644"
+    },
+    {
+      "path": "molgene/module/molgene_feat_l1000.py",
+      "size": 9360,
+      "sha256": "9505de68d9c8e8dba6edf06a8215b1f069939bf436beacce2466d6dc2b92b9a2",
+      "git_blob": "7e77ecb502ce2f91d07089c4e3e25057e488341c",
+      "mode": "100644"
+    },
+    {
+      "path": "molgene/module/molgene_net.py",
+      "size": 3235,
+      "sha256": "39ca1506541b1c8e0f0c325d65dfab37d82487227ae7a7f63edc10d859522cb8",
+      "git_blob": "b9c5262986ea311fc26542df758aa205a6ac59a6",
+      "mode": "100644"
+    },
+    {
+      "path": "molgene/module/molgene_unit_net.py",
+      "size": 11263,
+      "sha256": "148ed711fd87eaf8ce078d14135af2f12ab1ff9359459569c4c1001627058c3a",
+      "git_blob": "9687219dd2d87df705bf7769a9bc79f527458887",
+      "mode": "100644"
+    },
+    {
+      "path": "molgene/module/smiles_2_embed.py",
+      "size": 2407,
+      "sha256": "287fae37ea6dabe1e77b19b2a4f1eb8f0adf2053d5e1e7d2b01908b3577c48ff",
+      "git_blob": "efc1f201bcf1609b5fcbf84946d3db6e63ea2fbd",
+      "mode": "100644"
+    },
+    {
+      "path": "molgene/tahoe_fingerprint_align_infer.py",
+      "size": 9152,
+      "sha256": "87beec6eaab67151e3342f184684ab6aa92f8254c364fc643b1680946185a6ef",
+      "git_blob": "1eddb71eb4561c59992fbebdb2557db3ac1cff85",
+      "mode": "100644"
+    },
+    {
+      "path": "molgene/tahoe_fingerprint_align_train.py",
+      "size": 12668,
+      "sha256": "deae7494c9a48d2817eeb1051eb7c578a675185710b901a83b2fe62c233b3368",
+      "git_blob": "a32b0056cfee4ef7d6e7f215c2f3f0423bf27f20",
+      "mode": "100644"
+    },
+    {
+      "path": "molgene/tahoe_hgraph_align_train.py",
+      "size": 10868,
+      "sha256": "b21bb0d4f4b3e197b336d6655be6c169699212a353d228f180710f10c5b80dd6",
+      "git_blob": "ae94fe0a3323415e259203c468d7eccec3369cdd",
+      "mode": "100644"
+    },
+    {
+      "path": "molgene/utils/get_all_smiles.py",
+      "size": 1988,
+      "sha256": "11c9eed0d3c0dec66a75dac858c0a131880e071d97ccc712b06b2e5025572d67",
+      "git_blob": "9dcf9ffddc12620823c7cd4058a861baa4296ca1",
+      "mode": "100644"
+    },
+    {
+      "path": "readme.md",
+      "size": 4671,
+      "sha256": "af8bd61e74b566629a7a79a6782500d30d0c6241fb09a4b543fe267e85f220f9",
+      "git_blob": "940fb9c055aa4cf23264cab1fa99f0d5eebc1681",
+      "mode": "100644"
+    },
+    {
+      "path": "requirements.txt",
+      "size": 859,
+      "sha256": "d45837352dde097e1de269cc205bba90e58eea02c7413777bffa365306bfc788",
+      "git_blob": "3730d21e298ce51c5f0086f0a249f5a770eb402b",
+      "mode": "100644"
+    }
+  ]
+}

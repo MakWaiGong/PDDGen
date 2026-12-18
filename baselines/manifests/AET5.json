@@ -1,0 +1,151 @@
+{
+  "name": "AET5",
+  "source": "https://github.com/YuanZhikang-git/AET5",
+  "revision": "a60c42391da21d3fb1f59ebb06f83a40b8415a1a",
+  "paper": "10.1371/journal.pcbi.1014703",
+  "tree": "6855628899838a57cd2914c62461d6eb61f4d647",
+  "commit_date": "2026-01-01",
+  "kind": "source-only",
+  "file_count": 18,
+  "bytes": 68776,
+  "upstream_entries": 47,
+  "excluded_count": 29,
+  "excluded_extensions": {
+    "[other]": 1,
+    ".iml": 1,
+    ".xml": 5,
+    ".pyc": 14,
+    ".zip": 3,
+    ".csv": 3,
+    ".json": 1,
+    ".png": 1
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "size": 1068,
+      "sha256": "593a01295b1d131660e685b6ee101ef547ee3eedbc93b3cb74afbb2b257ed2bd",
+      "git_blob": "717a5d3e9d3aeae3429a3a3e471b527a0dea8fce",
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "size": 2492,
+      "sha256": "2759f9ab8cd00d7a3f0e36723952c32388c266a518302be607b68b0d14c299c1",
+      "git_blob": "4ee8922a45e33283c0671f893c7267431bb897fb",
+      "mode": "100644"
+    },
+    {
+      "path": "datasets/README.md",
+      "size": 554,
+      "sha256": "af3169e6377a6fda56e1b72c0f2488433fcc80af070f3c775249275031dedaac",
+      "git_blob": "a80ffd565d0fa30e15bf7cb12d1a2975a84e9795",
+      "mode": "100644"
+    },
+    {
+      "path": "datasets/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644"
+    },
+    {
+      "path": "datasets/torch_dataset.py",
+      "size": 4511,
+      "sha256": "01e88e3037367b49392d575c9fc7c4aa6a7493780bee68f1d279de1779da6e9d",
+      "git_blob": "6f58503220975972a607faaec76921777f1e7700",
+      "mode": "100644"
+    },
+    {
+      "path": "inference/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644"
+    },
+    {
+      "path": "inference/encoder_use.py",
+      "size": 2712,
+      "sha256": "c0a0e2fb8c4ad509a2aac17f1793c25ef4cc06a1772c98f66d75114339974b84",
+      "git_blob": "2e79964baa107182cc3140953608e7845cab5b54",
+      "mode": "100644"
+    },
+    {
+      "path": "inference/generator_use.py",
+      "size": 3659,
+      "sha256": "6fdc9c3cae0e06d73ef141713398c203417fe457a9b14f48942fdbcc1390f8bf",
+      "git_blob": "6f22de1feca107670c8f1139f58e02bd350ff381",
+      "mode": "100644"
+    },
+    {
+      "path": "main.py",
+      "size": 7319,
+      "sha256": "3371e73b412319e1d97e5a95b9115c4a92dce096f04ff1c3d7d32a9fe0fe1ec2",
+      "git_blob": "a40fedd9ed167f3ffa4f83b7805e410904cb2fbe",
+      "mode": "100644"
+    },
+    {
+      "path": "module/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644"
+    },
+    {
+      "path": "module/conditional_encoder.py",
+      "size": 8578,
+      "sha256": "e126d48ca1b58996a6383c4e3572d592f3d9c92dbb37a18df2a1c2279ecba3c2",
+      "git_blob": "d68bd2f075889d46996d45d31d8509acb48f3236",
+      "mode": "100644"
+    },
+    {
+      "path": "module/molecular_generator.py",
+      "size": 10059,
+      "sha256": "7ea669f4e456d621f05d6d9750a72a2b9e0f759770596615fdf10f7122f05a33",
+      "git_blob": "e50ef63fd8ab49303af6dcc818c60f5f34772edf",
+      "mode": "100644"
+    },
+    {
+      "path": "training/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644"
+    },
+    {
+      "path": "training/encoder_train.py",
+      "size": 5778,
+      "sha256": "6e2e5073fbd36030b96634ac47c570324f38bdcbba349c14e0afb9be9bd36c36",
+      "git_blob": "b2ccd8bcc4b5f82afc5fa4cff41458bb6719885a",
+      "mode": "100644"
+    },
+    {
+      "path": "training/generator_train.py",
+      "size": 9969,
+      "sha256": "a96de290a73c8dc78e186f55536861d3888a55bf09b032e25f709dde8b27ebd8",
+      "git_blob": "957974f1ddcfc11a3ef2b2a5acb40c0235c286b2",
+      "mode": "100644"
+    },
+    {
+      "path": "utiles/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644"
+    },
+    {
+      "path": "utiles/data_augmentation.py",
+      "size": 10769,
+      "sha256": "7b8fea25a81d8d41e35ae4424c87a9df000f9c096986e7ce86066b795a94da5f",
+      "git_blob": "6de29e07520b3f114475c5340d192663a9d7004d",
+      "mode": "100644"
+    },
+    {
+      "path": "utiles/gen_evl_tool.py",
+      "size": 1308,
+      "sha256": "93d152d7a49c73d33ae451442fc75e0617945511974b558ff395a4f27e6c325c",
+      "git_blob": "67444787b51ff78bf1a55858024aef3d3d7dd093",
+      "mode": "100644"
+    }
+  ]
+}

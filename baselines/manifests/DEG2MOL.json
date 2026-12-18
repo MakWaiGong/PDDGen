@@ -1,0 +1,181 @@
+{
+  "name": "DEG2MOL",
+  "source": "https://github.com/KU-MedAI/DEG2MOL",
+  "revision": "1419ece974513eb407dfd894660e2bbaead02833",
+  "paper": "10.1021/acsomega.6c07302",
+  "tree": "6737691951276f6859f453e4b7b68b5de071c325",
+  "commit_date": "2026-12-04",
+  "kind": "source-only",
+  "file_count": 23,
+  "bytes": 76633,
+  "upstream_entries": 27,
+  "excluded_count": 4,
+  "excluded_extensions": {
+    "[other]": 2,
+    ".png": 1,
+    ".ipynb": 1
+  },
+  "files": [
+    {
+      "path": ".gitmodules",
+      "size": 99,
+      "sha256": "26242352605c5f1ed76585d4c9557df6659ff6e95d136897b1669cd750fc9b9a",
+      "git_blob": "ca343ce589495082c1bd9106cfda4fada4ef56de",
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "size": 8277,
+      "sha256": "4d9dcbf0e806576432c83d031c4a169aef5e1b5e27136d401795d044c317fe29",
+      "git_blob": "5b270205b040bc90d49a4301e97e633c5f22df91",
+      "mode": "100644"
+    },
+    {
+      "path": "SOURCE_PROVENANCE.md",
+      "size": 2243,
+      "sha256": "33d6367ee3c524ccff3a6e5e8b054c06bea01393c8d678f6bc12cc9449f3a6ab",
+      "git_blob": "517b6db109ade7b116470ce4c5674952bf2d4b8b",
+      "mode": "100644"
+    },
+    {
+      "path": "assets_manifest.json",
+      "size": 3223,
+      "sha256": "bd970e5e2772e57d84ced605c8cfe825d912cd2a528bfa97bc266cc4beb2dfdb",
+      "git_blob": "1c873d878a63f08b8402b22774d87b100ef75563",
+      "mode": "100644"
+    },
+    {
+      "path": "configs/accepted_random.json",
+      "size": 862,
+      "sha256": "b00b2b45d9d2b5557389cf2cbe701ca144ed56782400100eb8614568dbf063d3",
+      "git_blob": "e99e9add983ef2dc28d7766f599f1d2f75181b30",
+      "mode": "100644"
+    },
+    {
+      "path": "configs/accepted_scaffold.json",
+      "size": 866,
+      "sha256": "57f8dd18386e8d68f80e3c3a3acbc644c474771a1600c7f4faf7a9824361d609",
+      "git_blob": "251edb27a8655bd3cd8c096ba0869cf4c27abc2d",
+      "mode": "100644"
+    },
+    {
+      "path": "environment.yml",
+      "size": 607,
+      "sha256": "36da508b6053d7b6debbfc660cddb3a21da3179033067cb78e3a11e7c1cedb7b",
+      "git_blob": "1e7ab9727fc7208650769cd0ec6a3c438c59123c",
+      "mode": "100644"
+    },
+    {
+      "path": "inference.py",
+      "size": 4744,
+      "sha256": "eec5e3584462402c00c9d9b63bb32438b0fd25b349a1107ea806f8b4e2d209b3",
+      "git_blob": "83350112576d46983405ae5483e29db0c20d01bc",
+      "mode": "100644"
+    },
+    {
+      "path": "models/DEGMON/DEG_AE.py",
+      "size": 1971,
+      "sha256": "cbc61d38d7fdc291dbcf9c915432144c21d88f000053a632b0cefd40bf45b337",
+      "git_blob": "7c3a2fd72bc91f9d5b178edff9c7d0cac3994d68",
+      "mode": "100644"
+    },
+    {
+      "path": "models/DEGMON/__init__.py",
+      "size": 42,
+      "sha256": "72c863a3f1ceb4b3915b6a442297af1d28338d073abb0ac69d5e6b60a991bf9d",
+      "git_blob": "9628ee870f92c259775ecc524e5629771c8c25c9",
+      "mode": "100644"
+    },
+    {
+      "path": "models/__init__.py",
+      "size": 33,
+      "sha256": "f74ff53285656477bde47685da4dfd5ae53650e0094474f66179593549df3eb2",
+      "git_blob": "6f524909cdb800ced06b33f6f92766f684c154ab",
+      "mode": "100644"
+    },
+    {
+      "path": "models/flow/MLP.py",
+      "size": 4402,
+      "sha256": "20f2995cfbe439e7e5ceeb53b65469fa3873ced960e6984e85412767f094b721",
+      "git_blob": "5d0690ecdaf3ff7919c33f153cc169e39ee59ea2",
+      "mode": "100644"
+    },
+    {
+      "path": "models/flow/__init__.py",
+      "size": 42,
+      "sha256": "4a2c5aa84292498ea04e7b40a3ab6e867fd83698fd67909074b916e888a2b037",
+      "git_blob": "434db4fda878d473292943cd3b5e51616dba7e57",
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/setup_environment.sh",
+      "size": 806,
+      "sha256": "f52b9f3a8ae3ea468f6bb81e42ab59a8778622d7d10b58265e8b9bb926b2fa24",
+      "git_blob": "2916317efc12c0e9da381f8ce020470c3c135cb1",
+      "mode": "100755"
+    },
+    {
+      "path": "scripts/validate_assets.py",
+      "size": 2653,
+      "sha256": "464831813243603709b19d9dbbbb87d9e56fba65bc4357164d13d1e04aa411d0",
+      "git_blob": "61a5005c5ff6e25392bfc924ddaf52e60472741c",
+      "mode": "100755"
+    },
+    {
+      "path": "test.py",
+      "size": 7486,
+      "sha256": "afebe080889ee7b9bf517a119869379abe19355ce8db973ddb114e51ebaa890a",
+      "git_blob": "62bf75054deb46685e2662b0f255fed12f1279de",
+      "mode": "100644"
+    },
+    {
+      "path": "train.py",
+      "size": 16894,
+      "sha256": "7bb8f6d41b00091350380115456626b82d5ac5fe324de5fceb6b96f946c4738f",
+      "git_blob": "2ef930fa923f449f5d4758c0bcd136cea775e490",
+      "mode": "100644"
+    },
+    {
+      "path": "utils/__init__.py",
+      "size": 65,
+      "sha256": "2ecdb53d8951f378377d35d74fcde787319665f40cde6a134f716ac138c23c5a",
+      "git_blob": "cd84cf4fd3d6e0cecd191ccea40b35c93451a678",
+      "mode": "100644"
+    },
+    {
+      "path": "utils/data.py",
+      "size": 2301,
+      "sha256": "236797dbb21b765fd2ad35e9d88cff5bc34f21cafeb4d755f889fc873622663d",
+      "git_blob": "9946fa6453d3b92cde4bab66051f8d97e6c87d0b",
+      "mode": "100644"
+    },
+    {
+      "path": "utils/evaluation.py",
+      "size": 1620,
+      "sha256": "62b6a0b1fc4cdad26713ea7764ab03173dcd5624a203fba574f6df23b821e31c",
+      "git_blob": "36ed0788cbf569e1f79986e221250a18613268c3",
+      "mode": "100644"
+    },
+    {
+      "path": "utils/generation.py",
+      "size": 8132,
+      "sha256": "8c1a3032d677ade51d3f6eb50c5bb338c769d21440b767f7fd18644f6f728a7a",
+      "git_blob": "908519ef7ec995c93580464c6b445e57d3b80481",
+      "mode": "100644"
+    },
+    {
+      "path": "utils/runtime.py",
+      "size": 5467,
+      "sha256": "5f0779877e07d6a53cc8d3a2ef45f909d84e1cfdebb7cda6be1b0377c731f671",
+      "git_blob": "d77d6b9c4cf0f039767b87770a51e5e743100619",
+      "mode": "100644"
+    },
+    {
+      "path": "utils/training_utils.py",
+      "size": 3798,
+      "sha256": "c8a4ed7bb01a9adcc5ff86f561061ee8e0f5e0befe61c0858bd7a4e987ac9e29",
+      "git_blob": "06c5514f24f041a2866f959c8e478d5996972ceb",
+      "mode": "100644"
+    }
+  ]
+}
