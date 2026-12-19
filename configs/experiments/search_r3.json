@@ -1,0 +1,17 @@
+{
+  "track": "PDDGen R3 / offline structural diagnostics only",
+  "checkpoint": "776da3ceb7f685f19770771cc0db0172def2a31b",
+  "r2_plan": "57e2be25102789f07f93bd1bf158f159eebc6dbf543972db81cc30100cd3c7d7",
+  "r2_reference": "48111d614f284a80bae6f1b9cde53dd668240ea9eb8574f578956eae18ef7435",
+  "r2_groups": "004ebf47c541b0b2aae4c9fbe29a64fad95c229158ce3a962bc3f725bf610e74",
+  "v1_index": "ab00e9212dbb2c69e82f9389cc84d565394a40e471e8e7cfd8f078607d37387c",
+  "cohort": "same 8 validation queries and 7 scaffolds as R2; fresh random streams",
+  "seeds": [3029, 3031],
+  "large": {"initial": 16384, "width": 2048, "rounds": 24, "attempts": 65536, "score_ceiling": 65536, "checkpoints": [16384,24576,32768,49152,65536]},
+  "arms": {"independent": [0, false, 1], "islands256": [256, true, 1], "local256": [256, false, 1], "short512": [512, false, 8], "islands64": [64,true,1], "islands128": [128,true,1]},
+  "policy": "groups, migrate, feedback stride; short512 = 512 starts x (32 initial + 3 x 32), synchronized query-wide exact deduplication in all arms; no shared leaders in short512 or local256",
+  "primary": "union of DPB reference neighborhoods (T >= 0.4), per query then mean; scaffold-level paired intervals on fixed contrasts; no efficacy ranking",
+  "controls": ["independent", "local256", "short512", "islands64", "islands128"],
+  "original_protocol": {"attempts": 128, "initial": 32, "width": 32, "rounds": 3, "arms": {"prior": [0,false,1], "four": [4,true,1], "wide": [16,true,1], "local": [16,false,1]}},
+  "limits": {"physical_draws": 4980736, "logical_draws": 6291456, "max_seconds_per_seed": 9000, "max_log_bytes_per_seed": 1073741824, "min_free_bytes": 6442450944}
+}
