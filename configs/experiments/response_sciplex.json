@@ -1,0 +1,28 @@
+{
+  "track": "sciplex3-response-function-development-v1",
+  "fold_sha256": {
+    "train": "57d1f041729aa8f81e9d790e14e525c8dffc985a35beb820f850bb06ca01ac85",
+    "validation": "ab4114371ccf8347065bd5fca22336155af22152fa90756c95b6150141a93862",
+    "panel": "73e6abdad479ec571d5740965ee65aa073c20b854dcf6ce24004a2b932b9ab8d"
+  },
+  "v1_run_sha256": {
+    "full": "e077d9e3f3cee812cda1039bc51dc926bce8d3894207869402c9e2b68fbde692",
+    "no_action": "6892654544778912b976c9166d1a0949b62d917cdaf94973044181f7affe3775"
+  },
+  "seeds": [29,31,37,41,43],
+  "arms": ["M2","scale","concat","M3","M4","M5"],
+  "background": "nearest training control centroid within exact dose/time; 5 scaffold folds for residual labels",
+  "reference": "uniform training parents and uniform eight training conditions",
+  "encoder_initialization": "replay training-only 800 step v1 warmup once, shared by all head seeds",
+  "rank": 8, "head_width": 48, "steps": 120, "lr": 0.002, "vae_lr": 0.0002,
+  "shrink": 0.05, "interaction_weight": 1.0, "rec_weight": 0.1,
+  "selection": "earliest minimum validation row delta MSE, including step zero",
+  "comparison": "mean over matched seeds, recompute projected gain after removing each validation scaffold",
+  "generation": {
+    "source": "M5", "source_seed": 29, "prior_steps": 120, "prior_width": 64, "prior_lr": 0.002,
+    "queries": "all validation rep1 at v1 generation dose; do not use rep2 as input",
+    "seeds": [29,31], "temperature": 0.75, "radius": 0.65, "top_k": 5,
+    "attempts": 128, "initial": 32, "round_size": 32, "islands": [1,4,16],
+    "gate": "development only: no escalation without independent evidence and a confirmed target machine, disk and GPU-hour cap"
+  }
+}

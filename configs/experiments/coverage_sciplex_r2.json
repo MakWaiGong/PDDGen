@@ -1,0 +1,16 @@
+{
+  "track": "PDDGen structural coverage R2; development only, not target efficacy",
+  "base": "b496ad2185a063634d75f98aa0596249d1b06f015e194768dd55ae780ae50a3c",
+  "generation": "3a37c17d20d8017a81e05dcff7fa0c2b73f0e17ee0131da33023fe2e66da0a36",
+  "public_structures": "84ed3744898b4d2df7e53af34dc46eb53a4e213396bc96133e0f31c6d9a55240",
+  "receipt": "06cbe2cb817f6824aac8d7aa34a88f6fd7331553a45eebdb30972d544d9bf13f",
+  "prompt_rule": "two baseline strata; hash-sort by digest(['coverage-R2',qid]); first four in each stratum",
+  "prompt_indices": [9,10,7,18,36,28,30,23],
+  "reference": ["DPB unique normalized single parents excluding all sci-Plex training and validation parents; structures only", "sci-Plex validation parents", "R1 M7 scored parent union both original seeds; same generator, separate draws"],
+  "coverage": {"tanimoto": [0.2,0.3,0.4,0.5,0.6], "primary": 0.4, "target": 0.9, "sensitivity": [0.8,0.95], "minimum_query_fraction": 0.75, "permutations": 256, "seed": 923011},
+  "isolation": {"seed": 921077, "batch_width": 32, "checkpoints": [32,64,128,256,512,1024,2048,4096], "continue_at": [[0,256],[128,32],[1024,8]], "groups": [1,2,4,8,16,32,64,128,256]},
+  "joint": {"seeds": [9929,9931], "initial": 2048, "round_width": 256, "feedback_rounds": 24, "groups": [0,1,4,16,64,256], "checkpoints": [2048,3072,4096,6144,8192]},
+  "decoder_batch": 1024,
+  "logical_ceiling": 1474560,
+  "budget_rule": "fresh independent single-island runs; nested survivors fixed by index. Equal-budget joint arms share each initial pool, charge it to each arm. Zero groups = independent. Scoring ceiling equals attempts. No retries."
+}

@@ -1,6 +1,21 @@
 # PDDGen · 从期望的细胞状态变化反推小分子
 
-**当前阶段：研究设计与源码备齐第一批，尚未开始基准构建和训练。** 两条同等重要的主线：T1 复现指定的药物转录响应；T2 寻找有治疗意义的疾病状态改变。输入以转录组和实验背景为限，不要求提供靶点、配体、分子名称、起始骨架或成像。功能数据只作独立评价或明确标识的对照。
+**当前阶段：已实现分子 VAE、同系细胞背景约束、条件 JEPA 和多种群搜索。** 已完成公开整药五折实测、sci-Plex 骨架留出和肝癌汇总案例；六项项目协议没有外部签收，生成物也不等于已有实验测量。见[分表结果与证据边界](reports/benchmark_results.md)和[实现、数据与复现命令](docs/conditional_metric_runs.md)。
+
+研究目标是复现指定的细胞转录变化，或寻找具有疾病逆转潜力的分子。逆向输入不要求已知靶点、配体、分子名称、起始骨架或成像；候选结构与独立终点分开交接。
+
+## 离线评测
+
+从仓库根运行，Python ≥ 3.10，无需训练、网络或 GPU。下面是合成数据自检，不是模型实测。用 `--write-example 新目录` 替换 `--demo` 可以导出任一任务的输入模板。详见[评测指南与文件契约](docs/offline_evaluation.md)。
+
+```bash
+python -B scripts/evaluate.py --task perturbation_prediction --demo
+python -B scripts/evaluate.py --task phenotype_retrieval --demo
+python -B scripts/evaluate.py --task conditional_generation --demo
+python -B scripts/evaluate.py --task disease_screening --demo
+python -B scripts/evaluate.py --task disease_generation --demo
+python -B scripts/evaluate.py --task population_search --demo
+```
 
 ## 从哪里开始
 
@@ -8,7 +23,7 @@
 2. [基线分组、代码版本和接入障碍](baselines/README.md) — 已下载 10 个竞品项目和 1 个固定版本依赖的源码快照；可查阅不等于可复现。
 3. [Benchmark 获取与复用顺序](benchmarks/README.md) — 35 个文件，12 个下载组；优先比对旧资产，不是全量下载订单。
 4. [统一评测协议](docs/evaluation.md) · [协议草案](configs/protocol.v0.json) · [数据接口](benchmarks/schemas/README.md) · [初始准备记录](reports/preparation.md)。
-5. [原始实验边界](docs/experiment_protocol.md) · [Python 包定义](pyproject.toml)。主项目使用 Python ≥ 3.10 和 setuptools，目前只有包骨架。各基线单独管理环境，共享评测逻辑不放进单个适配器。
+5. [原始实验边界](docs/experiment_protocol.md) · [Python 包定义](pyproject.toml)。各基线单独管理环境，共享评测逻辑不放进单个适配器。
 
 ## 目录约定
 
@@ -24,10 +39,12 @@ PDDGen/
 │  ├─ upstream/<name>/           上游原样源码快照，不在其中编辑或产出结果
 │  ├─ manifests/<name>.json      固定提交或归档、各文件 SHA256 与排除统计
 │  ├─ adapters/                  每个外部方法单独的输入输出转换器（待实现）
-│  └─ controls/                  检索、错配、无条件等自建对照（待实现）
-├─ src/pddgen/{data,conditions,models,training,evaluation}/  自研实现预留
-├─ scripts/                      准备、核验工具；不从上游代码导入模块
-├─ tests/                        离线测试，后续追加拆分与评测测试
+│  └─ controls/                  预留独立上游对照；内部实验臂见 training/
+├─ src/pddgen/evaluation/        计分、预算、切分核查、配对统计与导出
+├─ src/pddgen/benchmarks/        公开五折原生计分、单疾病签名案例
+├─ src/pddgen/{data,models,training}/  数据分折、模型、训练与封存预测
+├─ scripts/                      评测入口、数据准备与源码核验；不导入上游模型
+├─ tests/                        离线评测和准备工具测试
 ├─ data/{incoming,raw,interim,processed}/   暂存、只读原始、可重建中间、冻结数据
 ├─ weights/                      独立管理模型权重与许可证，目前为空
 ├─ runs/<task>/<protocol>/<run_id>/  运行配置、原始候选、日志及指标
@@ -51,4 +68,4 @@ python -B -m unittest discover -s tests -v
 
 只有在按 [上游版本清单](baselines/manifests/) 准备好全部本地源码快照后，才运行 `python -B scripts/verify_sources.py`。该工具只做离线校验，不下载或运行第三方代码。
 
-**下一道门槛**：核对旧数据的版本和可复用范围，只对缺失且已获准的元数据执行获取；在确认分子标识、细胞、时间、剂量、基因面板和可用分组数量之前，不下载大矩阵、不锁定实验规模。
+**下一道门槛**：项目正式榜需独立签收新的固定协议、划分和收据。未经校准的生成物不计条件功能增量；没有逐分子终点的搜索不计独立命中。不要把已看的开发结果事后改签为正式盲测。

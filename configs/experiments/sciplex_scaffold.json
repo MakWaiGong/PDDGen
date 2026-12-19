@@ -1,0 +1,14 @@
+{
+  "version": "sciplex3-expression-scaffold-v2",
+  "status": "development",
+  "matrix": {"url": "https://zenodo.org/api/records/24660655/files/sciplex_complete_middle_subset.h5ad/content", "bytes": 417009839, "published_md5": "cef05c7ed351082a12cfbe21a831afaf", "sha256": "57800e7c1b0efa9560062f4a937610eefead69531671fbc2ad9d99a175a9ab29"},
+  "design": {"url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4150nnn/GSM4150378/suppl/GSM4150378_sciPlex3_A549_MCF7_K562_hashTable_metadata.txt.gz", "sha256": "98a65191d343d149c5742cf6e7b734d403e853d165da800fa2daea41b978a2ff"},
+  "rdkit": "2025.03.6",
+  "batches": {"K562":"4", "MCF7":"2"},
+  "minimum_cells": 15,
+  "panel": "published_in_lincs",
+  "split_seed": 20261219,
+  "fit": {"seed": 20261219, "batch_size": 96, "epochs": 64, "vae_warmup_steps": 800, "lr": 0.002, "latent_dim": 32, "hidden_dim": 160, "max_length": 192, "beta": 0.001, "line_weight": 0.05, "selection": "minimum_validation_delta_mse"},
+  "inference": {"seeds": [29], "retrieval_top_k": 5, "retrieval_doses": [1000, 10000], "generation_dose": 1000, "top_k": 5, "attempts": 128, "calls": 128, "assay_top_k": 3, "minimum_coverage": 0.8, "epsilon_rmse": 0.10, "search": {"islands": 4, "round_size": 32, "temperature": 0.75, "radius": 0.65, "local_geometry": false}},
+  "independent_assessment": "no proxy certification; exact independent held-out assays only"
+}
