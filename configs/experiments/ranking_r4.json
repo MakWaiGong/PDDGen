@@ -1,0 +1,8 @@
+{
+  "track": "sciplex3-m5-relative-ranking-development-v1",
+  "training_seed": 29,
+  "warmup_run_sha256": "b496ad2185a063634d75f98aa0596249d1b06f015e194768dd55ae780ae50a3c",
+  "weight": 0.05,
+  "temperature": 0.1,
+  "min_cosine_gap": 0.01
+}
