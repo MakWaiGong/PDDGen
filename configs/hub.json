@@ -1,0 +1,4 @@
+{
+  "datasets": {"provider": "huggingface", "repo_type": "dataset", "repo_id": "MakWaiGong/PDDGen"},
+  "models": {"provider": "huggingface", "repo_type": "model", "repo_id": "MakWaiGong/PDDGen"}
+}

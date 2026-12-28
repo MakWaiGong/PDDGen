@@ -1,6 +1,54 @@
 {
-  "drug_blind_v1": {"kind": "cohort", "receipt": "receipt.json", "sha256": "06cbe2cb817f6824aac8d7aa34a88f6fd7331553a45eebdb30972d544d9bf13f"},
-  "hcc_external_v1": {"kind": "case", "receipt": "manifest.json", "sha256": "f4deaa54a5a5a531f78cef4894d8301659847c1e6cd0b88d2e9e40198db21856"},
-  "sciplex_v1": {"kind": "cohort", "receipt": "audit.json", "sha256": "b91e49411335e2253efba68fca2d25c8c04c28730046f446d40d7ac2944d53de"},
-  "sciplex_views_v2": {"kind": "task_views", "receipt": "manifest.json", "sha256": "17e9649c3c7d289e464227e5b06aea047da3eb45bb5760866bc5b69796907578"}
+  "drug_blind_v1": {
+    "kind": "cohort",
+    "receipt": "receipt.json",
+    "sha256": "06cbe2cb817f6824aac8d7aa34a88f6fd7331553a45eebdb30972d544d9bf13f",
+    "files": {
+      "controls.npy": "7275d6964df7cdc21cbe74e6579b777d1594eb97469f30eadddff23dbc8ea42f",
+      "public.npz": "84ed3744898b4d2df7e53af34dc46eb53a4e213396bc96133e0f31c6d9a55240",
+      "treated.npy": "b9d87bf528d4ddfc9eb0b4505a34dc9e3a93264cf667a8472d3642692468857c"
+    }
+  },
+  "hcc_external_v1": {
+    "kind": "case",
+    "receipt": "manifest.json",
+    "sha256": "f4deaa54a5a5a531f78cef4894d8301659847c1e6cd0b88d2e9e40198db21856",
+    "files": {
+      "private.json": "8638eb2903eb015dc365cf4c62301fd1ad30876b178f1a3b3789b99c6954b149",
+      "public.json": "822a27a0df7f806349120170b518d1ac10704a7e653c2d0a30416820b12c5e1d"
+    }
+  },
+  "sciplex_v1": {
+    "kind": "cohort",
+    "receipt": "audit.json",
+    "sha256": "b91e49411335e2253efba68fca2d25c8c04c28730046f446d40d7ac2944d53de",
+    "files": {
+      "config.json": "5f3eeb2bd7cdbb7aaee29b00280ce28d7ffd09c95008fcdcce9e95e281b89c10",
+      "fit/panel.json": "73e6abdad479ec571d5740965ee65aa073c20b854dcf6ce24004a2b932b9ab8d",
+      "fit/train.json": "57d1f041729aa8f81e9d790e14e525c8dffc985a35beb820f850bb06ca01ac85",
+      "fit/validation.json": "ab4114371ccf8347065bd5fca22336155af22152fa90756c95b6150141a93862",
+      "private/test.json": "2a8fc9f7f1291ece6a5bfd67bb47ad3943eb31aaa42d3bf0d77c78c6bc59a3c8"
+    }
+  },
+  "sciplex_views_v2": {
+    "kind": "task_views",
+    "receipt": "manifest.json",
+    "sha256": "17e9649c3c7d289e464227e5b06aea047da3eb45bb5760866bc5b69796907578",
+    "files": {
+      "conditional_generation/private/assessments.json": "d625a9879d84c9e26267ee662bf09d44dbdb362ed2de5a61c3e610e9f50ed2d8",
+      "conditional_generation/private/truth.json": "e33c8224b7284f2d00bfab90b32dd35ee65276a1cfbb1174ba7bdd618061626b",
+      "conditional_generation/protocol.json": "f4133d1825177598d96920416b2851d678fc83eded11cf0e04c7c80d6eb8c86c",
+      "conditional_generation/public.json": "09ba6c4883f0b30b06429c87f9809b7e3c2298780cca26c48fb8ebf5a955b9b4",
+      "perturbation_prediction/private/truth.json": "c2ec438f40f72c021a94d7cc7f0c1d384f1e10fecc6dcfba2576496176a40d6d",
+      "perturbation_prediction/protocol.json": "432ca496973b912afc3288feaaafd9f4533ca6a471fa139aa12b126e6814cbfe",
+      "perturbation_prediction/public.json": "67d734796e2a14db3b098c0a432c171b4f44b8589f1b89cec225d57b217a1ba5",
+      "phenotype_retrieval/private/truth.json": "167b0944bc5d62a2692c893a5a104be8d9dce8301f67de1c26484d2c79880833",
+      "phenotype_retrieval/protocol.json": "07cca705bb2993ec38e9d477cb0c336083e586b7c03724c5aaebdeca971d1f5b",
+      "phenotype_retrieval/public.json": "832276aab359df7075d973c067704299bec033a49ad18721eb7dcec9c2679c45",
+      "population_search/private/assessments.json": "6fd29fad35179e777fbd0a577f34e452b0c7fb19ac8eca1adbcd6e70f146e023",
+      "population_search/private/truth.json": "18e768a7019141babb85d4a701378763f9deda11966ca062f380fdcae94d6b50",
+      "population_search/protocol.json": "5a5bc04bf273b186a0927919783ca0b0119f2b10e0d4c221d8ed375dc3d85ae7",
+      "population_search/public.json": "eda58614097c1a29dbfa607d80b0c9047910b7a6cdc357eb586e1fdab360d46b"
+    }
+  }
 }

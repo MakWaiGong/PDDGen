@@ -1,4 +1,4 @@
-"""Read-only Python API. Use Lab(root) for an explicit project checkout."""
+"""Local-first Python API. Only an explicit download can install a Hub release."""
 from .assets import Runs, Weights, verify_history as _verify_history
 from .catalog import Data, Experiments, Methods, Tasks
 from .paths import Paths

@@ -1,7 +1,9 @@
-"""Read-only navigation. No model, upstream checkout or training runtime is imported."""
+"""Local navigation and explicit product installation. No model or training runtime."""
 from ..evaluation import TASKS
 from ..evaluation.cli import load
 from ..evaluation.validation import check, digest
+from . import hub
+from .assets import verify_tree
 from .paths import identifier, inside, verified
 
 
@@ -22,16 +24,46 @@ class Registry:
 class Data(Registry):
     index = 'data_pipeline/registry.json'
 
+    def _directory(self, name):
+        return self.paths.resolve('data/processed/' + identifier(name))
+
     def describe(self, name):
         item = super().describe(name)
-        directory = self.paths.resolve(f'data/processed/{name}')
+        directory = self._directory(name)
         return dict(item, available=inside(directory, item['receipt']).is_file())
 
     def resolve(self, name):
         """Resolve a known product after checking its receipt, not individual observations."""
         item = self.describe(name)
-        directory = self.paths.resolve(f'data/processed/{name}')
+        directory = self._directory(name)
         verified(inside(directory, item['receipt']), item['sha256'])
+        return directory
+
+    def _product(self, name):
+        item = super().describe(name)
+        files = hub.file_map(item['receipt'], item['sha256'], item.get('files'))
+        source = None
+        if 'remote' in item:
+            source = hub.release(self.paths, item['remote'], 'datasets', 'processed/' + name)
+        return self._directory(name), files, source
+
+    def status(self, name):
+        directory, files, source = self._product(name)
+        return dict(name=name, **hub.presence(directory, files, source is not None))
+
+    def verify(self, name):
+        directory, files, _ = self._product(name)
+        return dict(name=name, scope='product', checked=verify_tree(directory, files))
+
+    def download(self, name):
+        directory, files, source = self._product(name)
+        check(source is not None, 'no published release registered for ' + name)
+        if directory.exists():
+            verify_tree(directory, files)
+            return directory
+        with hub.staging(directory) as stage:
+            for filename, expected in files.items():
+                hub.fetch(source, filename, stage, expected)
         return directory
 
 

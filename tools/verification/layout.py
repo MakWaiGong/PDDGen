@@ -4,6 +4,7 @@ import csv
 
 from pddgen.evaluation.cli import load
 from pddgen.evaluation.validation import check
+from pddgen.lab import hub
 from pddgen.lab.paths import verified
 
 
@@ -65,6 +66,9 @@ def check_layout(lab):
     paths = lab.paths
     result = check_migration(paths)
     result['modules_checked'] = check_dependencies(paths)
+    hub.repositories(paths)
+    result['published_products'] = sum(lab.data.status(name)['published'] for name in lab.data.list())
+    result['published_weights'] = sum(len(v) for v in lab.weights.releases().values())
     sources = set()
     for name in lab.methods.list():
         method = lab.methods.describe(name)

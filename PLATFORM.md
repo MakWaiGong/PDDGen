@@ -21,7 +21,7 @@ python -B -m api tasks phenotype_retrieval
 | 方法与数据的组合、阶段交接 | [experiments](experiments/) · [实验表](experiments/registry.json) | R1–R4 是实验，不是四个模型。配置仍在 [configs/experiments](configs/experiments/)。 |
 | 独立计分、复算 | [evaluation](evaluation/) · [评测内核](src/pddgen/evaluation/) | 校验预测锁后读取私有输入；不加载模型、不重新预测。 |
 | 导出一致性 | [analysis](analysis/) | 比对已有结果，不改分数或覆盖原文件。 |
-| 运行、权重、数据检索 | [只读 SDK](src/pddgen/lab/) · [命令行](api/) | 不启动训练、不下载、不隐式选择最新目录。 |
+| 运行、权重、数据检索 | [本地优先 SDK](src/pddgen/lab/) · [命令行](api/) | 只有显式 `download` 会从 Hub 安装资产；不训练或隐式选择最新版本。 |
 | 版本与历史 | [路径对照表](history/paths.tsv) · [历史运行](history/runs.json) · [上游约定](third_party/README.md) | 固定位置和原始字节；不能用重算后的摘要替代旧证据。 |
 
 ## Python 用法
@@ -39,6 +39,8 @@ print(project.runs.describe('benchmark_new_r3'))
 ```
 
 `data.resolve` 核验登记的收据而非逐条观测；`weights.resolve` 只返回清单中已批准且摘要一致的权重路径，不反序列化模型。历史运行的 `verify-run` 明确返回校验范围；未登记目录不能当作已验证结果。新运行必须从独立记录提供 `--expected`，不能从待核验目录自行生成信任依据。
+
+用 `python -B -S -m api status data sciplex_v1` 查看缺件，`python -B -S -m api verify data sciplex_v1` 核对全部声明文件。只有明确登记远程版本的资产才可下载。见 [Hub 仓库布局、接口与发布契约](docs/hub/README.md)。
 
 ## 复核和兼容性
 

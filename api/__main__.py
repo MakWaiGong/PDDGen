@@ -1,4 +1,4 @@
-"""Offline project inventory and verification. No training, remote access or writes."""
+"""Local project inventory and verification. Only download contacts the Hub or installs assets."""
 import argparse
 import json
 from pathlib import Path
@@ -29,6 +29,15 @@ def execute(lab, args):
         return verify(directory, lab.data.describe('sciplex_v1')['sha256'], include_test=args.include_test)
     if command == 'verify-run':
         return lab.runs.verify(args.name, expected=args.expected)
+    if command == 'weights':
+        if args.version is not None:
+            return lab.weights.describe(args.method, args.version)
+        return lab.weights.list(args.method)
+    if command in ('status', 'verify', 'download'):
+        service = getattr(lab, args.asset)
+        keys = (args.product,) if args.asset == 'data' else (args.method, args.version)
+        result = getattr(service, command)(*keys)
+        return {'path': str(result)} if command == 'download' else result
     if command == 'preview':
         return lab.experiments.preview(args.name)
     section = getattr(lab, command)
@@ -38,8 +47,17 @@ def execute(lab, args):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='command', required=True)
-    for name in ('overview', 'check', 'history', 'replay-r3', 'weights'):
+    for name in ('overview', 'check', 'history', 'replay-r3'):
         sub.add_parser(name)
+    weights = sub.add_parser('weights')
+    weights.add_argument('method', nargs='?')
+    weights.add_argument('version', nargs='?')
+    for action in ('status', 'verify', 'download'):
+        assets = sub.add_parser(action).add_subparsers(dest='asset', required=True)
+        assets.add_parser('data').add_argument('product')
+        by_version = assets.add_parser('weights')
+        by_version.add_argument('method')
+        by_version.add_argument('version')
     for name in ('methods', 'data', 'tasks', 'experiments', 'runs'):
         sub.add_parser(name).add_argument('name', nargs='?')
     sub.add_parser('preview').add_argument('name')

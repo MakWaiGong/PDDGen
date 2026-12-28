@@ -16,7 +16,8 @@ class PlatformDocumentation(unittest.TestCase):
         self.assertTrue((ROOT / '.github/README.md').is_file())
 
     def test_navigation_does_not_depend_on_local_assets(self):
-        for name in ('.github/README.md', 'docs/github-maintenance.md', 'PLATFORM.md', 'CONTRIBUTING.md'):
+        for name in ('.github/README.md', 'docs/github-maintenance.md', 'PLATFORM.md', 'CONTRIBUTING.md',
+                     'docs/hub/README.md', 'docs/hub/dataset/README.md', 'docs/hub/model/README.md'):
             source = ROOT / name
             links = re.findall(r'\]\(([^)\n]+)\)', source.read_text(encoding='utf-8'))
             self.assertTrue(links, name)
