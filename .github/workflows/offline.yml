@@ -1,0 +1,32 @@
+name: Offline checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  source-only:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - name: Reject tracked files excluded by the project
+        shell: bash
+        run: |
+          ignored=$(git ls-files --cached --ignored --exclude-per-directory=.gitignore)
+          if [[ -n "$ignored" ]]; then
+            echo 'Tracked files match project ignore rules. Inspect git ls-files locally.' >&2
+            exit 1
+          fi
+      - name: Validate registries and offline entry points
+        run: |
+          python3 -B -S -m api check
+          python3 -B -S -m api preview r4
+          python3 -B -S -m unittest discover -s tests -p 'test_platform*.py' -v
+          python3 -B -S scripts/evaluate.py --task phenotype_retrieval --demo > /dev/null
