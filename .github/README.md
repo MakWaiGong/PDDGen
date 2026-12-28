@@ -4,6 +4,8 @@ PDDGen 用转录响应和实验背景定义研究问题，将**方法给出的�
 
 [平台与 SDK](../PLATFORM.md) · [独立评测](../docs/offline_evaluation.md) · [GitHub 维护](../docs/github-maintenance.md) · [贡献约定](../CONTRIBUTING.md)
 
+[Hugging Face 数据集](https://huggingface.co/datasets/MakWaiGong/PDDGen) · [Hugging Face 模型](https://huggingface.co/MakWaiGong/PDDGen) · [资产下载与校验指南](../docs/hub/README.md)
+
 ## 第一次使用：从合成示例开始
 
 需要 Git 和 Python 3.10 或更新版本。在**包含本页的分支**检出源码后，进入仓库根目录。以下命令不需要安装研究依赖、联网或使用 GPU。Windows 可将 `python3` 换成 `py -3`。
@@ -53,6 +55,18 @@ print(project.runs.describe('benchmark_new_r3')['present'])
 ```
 
 查阅外部方法时，区分**有来源记录、已有适配器、本机具备输入、已完成复现**。SDK 不会根据方法名自动下载或运行第三方项目。
+
+## 数据和权重在哪里？
+
+GitHub 保存代码与版本索引，Hugging Face 分别存放可公开的数据产品与正式权重。**本版登记的 4 个历史数据产品仅供本地使用，尚未登记可下载的数据或权重版本。** 在新机器上可先离线检查：
+
+```bash
+python3 -B -S -m api status data sciplex_v1
+python3 -B -S -m api weights
+python3 -B -S -m api weights pddgen
+```
+
+第一条区分本地文件状态 `state` 和远程发布登记 `published`；后两条分别列出本地权重和已登记的 `pddgen` 发布版本。`present` 只说明文件齐全，需用 `verify` 核对内容。`resolve()` 不联网，只有显式 `download()` 才会拉取已登记的固定版本。详见[接口、目录映射与故障处理](../docs/hub/README.md)。
 
 ## 找到负责的模块
 
