@@ -91,6 +91,43 @@ class HubTests(unittest.TestCase):
         self.assertEqual(self.download.call_count, 2)
         self.assertEqual((self.local / 'nested/sample.txt').read_bytes(), b'drift')
 
+    def test_pinned_data_link_only_allows_the_configured_root(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            target = Path(tmp).resolve()
+            try:
+                (self.root / 'data').symlink_to(target, target_is_directory=True)
+            except (OSError, NotImplementedError) as exc:
+                self.skipTest(f'directory links unavailable: {exc}')
+            config = self.root / 'configs/data.local.json'
+            with self.assertRaisesRegex(ValueError, 'linked path'):
+                self.data.status('example')
+            put(config, {'root': str(self.cache)})
+            with self.assertRaisesRegex(ValueError, 'data root'):
+                self.data.download('example')
+            self.download.assert_not_called()
+            put(config, {'root': str(target)})
+            self.assertEqual(self.client.paths.resolve('data'), target)
+            self.assertEqual(self.data.download('example'), target / 'processed/example')
+            self.assertTrue(self.data.resolve('example').samefile(self.local))
+            self.assertEqual(self.data.verify('example')['checked'], 2)
+            (target / 'processed/redirect').symlink_to(self.cache, target_is_directory=True)
+            (self.root / 'weights').symlink_to(target, target_is_directory=True)
+            for rel in ('data/processed/redirect/item', 'data/../outside', 'data//bad', 'weights/test'):
+                with self.subTest(rel=rel), self.assertRaises(ValueError):
+                    self.client.paths.resolve(rel)
+            (target / 'processed/example/alias').symlink_to(self.ds, target_is_directory=True)
+            with self.assertRaisesRegex(ValueError, 'linked path'):
+                self.data.verify('example')
+        with self.assertRaisesRegex(ValueError, 'data root'):
+            self.data.status('example')
+
+    def test_pinned_data_root_does_not_fall_back_to_system_disk(self):
+        put(self.root / 'configs/data.local.json', {'root': str(self.cache)})
+        with self.assertRaisesRegex(ValueError, 'data root'):
+            self.data.download('example')
+        self.download.assert_not_called()
+        self.assertFalse((self.root / 'data').exists())
+
     def test_receipt_only_does_not_pass_full_verification(self):
         put(self.local / 'receipt.json', {})
         self.assertEqual(self.data.resolve('example'), self.local)
