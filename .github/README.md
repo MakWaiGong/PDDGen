@@ -68,6 +68,23 @@ python3 -B -S -m api weights pddgen
 
 第一条区分本地文件状态 `state` 和远程发布登记 `published`；后两条分别列出本地权重和已登记的 `pddgen` 发布版本。`present` 只说明文件齐全，需用 `verify` 核对内容。`resolve()` 不联网，只有显式 `download()` 才会拉取已登记的固定版本。详见[接口、目录映射与故障处理](../docs/hub/README.md)。
 
+### 换服务器时如何配置数据目录？
+
+**工程始终通过 `data/` 访问数据。** 换服务器只需按本机存储位置配置这个入口，不用改实验配置或数据产品 ID。
+
+- **代码和数据同盘**：直接使用工程根目录下的普通目录 `data/`，需要时运行 `mkdir -p data`。不需要软链接，也不要沿用旧服务器的 `configs/data.local.json`。
+- **数据在独立磁盘**：把 `data` 软链接到数据根目录（即 `raw/`、`processed/` 等目录的上一级）。SDK 还需要在 `configs/data.local.json` 中登记同一个绝对路径。只允许 `data` 这一层是软链接，内部目录和文件仍须是实体。
+
+分盘示例（Linux，在新克隆的工程根目录执行）：先确认数据盘已挂载、目标目录已存在，且工程内没有 `data` 或旧的本机配置。**软链接不会搬运数据**；已有数据时先核对并备份，不要覆盖原目录。
+
+```bash
+DATA_ROOT=/mnt/datasets/PDDGen  # 换成本机数据根目录的真实绝对路径
+test -d "$DATA_ROOT" && ln -sT -- "$DATA_ROOT" data &&
+  (set -C; printf '{"root":"%s"}\n' "$DATA_ROOT" > configs/data.local.json)
+```
+
+换机后用 `df -h data/` 确认实际磁盘，再运行 `python3 -B -S -m api check` 检查 SDK 路径。若提示 `linked path`，请确认所用 [SDK](../src/pddgen/lab/paths.py) 支持 `data.local.json` 且配置与链接目标一致。软链接和本机配置都不要提交到 Git。
+
 ## 找到负责的模块
 
 | 我想做什么 | 先看哪里 | 注意事项 |
