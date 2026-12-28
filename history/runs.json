@@ -1,0 +1,9 @@
+{
+  "drug_blind_v1": {"receipt": "locked.json", "sha256": "1fc2c1f1ebf3a48773e489d45743707ba0388d68242f18091e5fa985035801a5"},
+  "hcc_external_v1": {"receipt": "replay.json", "sha256": "904ca7fac0321fbd88713f134f63536dce576cadf11fbcdf85c8c6837a0edc60"},
+  "sciplex_v2": {"receipt": "predictions/locked.json", "sha256": "e22f84c4701505aaeaf3183e8ea0aff73f21461278f1444a9854f45bbaeaf903"},
+  "response_sciplex_r1": {"receipt": "locked.json", "sha256": "b496ad2185a063634d75f98aa0596249d1b06f015e194768dd55ae780ae50a3c"},
+  "coverage_sciplex_r2": {"receipt": "locked.json", "sha256": "3518aaf665ce352f5cfd9ededdb966038c87cee1cb242bf93931321f95fe2fa0"},
+  "coverage_sciplex_r3": {"receipt": "3029/plan.json", "sha256": "e27a95a66239478a092893580f7c6d769e2f0f47fd5e2238336106c157c15c97"},
+  "benchmark_new_r3": {"receipt": "locked.json", "sha256": "0449a6e5b3069c7f4721e68b91f325d10fa3cb7b4b6814db9fdc521d25ef180f", "format": "plan_and_files"}
+}

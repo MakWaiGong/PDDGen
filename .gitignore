@@ -27,6 +27,15 @@ Thumbs.db
 /pdd_map_20261218/
 *.part
 
+# Local review artifacts are not source releases. Keep the tracked reports intact.
+/output/
+/papers/
+/reports/*
+!/reports/.gitkeep
+!/reports/preparation.md
+!/reports/benchmark-comparison-*.md
+/configs/*.local.*
+
 # No data payloads. Only vetted manifests and split specifications are eligible.
 /data/*
 !/data/manifests/

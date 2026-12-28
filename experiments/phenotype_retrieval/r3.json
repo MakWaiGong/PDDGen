@@ -1,0 +1,11 @@
+{
+  "experiment": "r3-benchmark",
+  "run": "benchmark_new_r3",
+  "task": "phenotype_retrieval",
+  "arm": "M5",
+  "reference": "ridge",
+  "reference_run": "sciplex_v2",
+  "status": "development",
+  "input_sha256": "2a5331bc81c9a86e08846deb76965281e1ffa7adb54644b32afa024c1027f56a",
+  "receipt_sha256": "2eccd6f842b3e51cf46db4384f5b24f25c2001a376cb29b62968b402c347e904"
+}

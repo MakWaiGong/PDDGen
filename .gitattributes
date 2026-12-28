@@ -1,0 +1,6 @@
+# Content-addressed history contains both LF and CRLF. Never recode it on checkout.
+*.py -text
+*.json -text
+*.md -text
+*.toml -text
+*.tsv -text

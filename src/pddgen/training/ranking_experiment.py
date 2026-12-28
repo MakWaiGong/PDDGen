@@ -6,36 +6,19 @@ from pathlib import Path
 
 import torch
 
-from ..data.artifacts import file_hash, save, source_hash
+from ..contracts.ranking import ARMS, CONFIG, fitted, settings, training_id
+from ..data.artifacts import file_hash, save
 from ..evaluation.cli import load
-from ..evaluation.validation import check, digest, fields, integer, number, sha
+from ..evaluation.validation import check, digest
 from ..models.molecule import MoleculeVAE
 from ..models.response_function import PanelModel, ResponseHead
 from .fit import runtime
 from .relative_ranking import TrainingPairs
-from .response_function import (ROOT, Design, code_id, function_objective, head_config,
+from .response_function import (ROOT, Design, function_objective, head_config,
                                 inputs, locked, publish_prediction, reload_arm, save_state)
 
 
-CONFIG = ROOT / 'configs/experiments/ranking_r4.json'
 R1 = ROOT / 'runs/response_sciplex_r1'
-ARMS = ('control', 'rank')
-
-
-def settings():
-    cfg = load(CONFIG)
-    fields(cfg, 'track training_seed warmup_run_sha256 weight temperature min_cosine_gap')
-    check(cfg['track'] == 'sciplex3-m5-relative-ranking-development-v1', 'unexpected experiment')
-    check(integer(cfg['training_seed']) == 29, 'use the registered R3 training seed')
-    sha(cfg['warmup_run_sha256'])
-    check(number(cfg['weight']) >= 0 and number(cfg['temperature']) > 0 and
-          0 <= number(cfg['min_cosine_gap']) < 2, 'invalid ranking settings')
-    return cfg
-
-
-def training_id():
-    return digest([code_id(), source_hash('training/relative_ranking.py',
-                                         'training/ranking_experiment.py')])
 
 
 def initial_model(base, old, lock, train, seed, device):
@@ -149,20 +132,3 @@ def fit(out: Path, device: str):
           'experiment changed during training')
     save(out / 'locked.json', dict(plan=file_hash(out / 'plan.json'), results=results))
     print('fit lock', file_hash(out / 'locked.json'), flush=True)
-
-
-def fitted(out: Path, expected: str):
-    check(file_hash(out / 'locked.json') == sha(expected), 'unexpected R4 fit lock')
-    lock, plan = load(out / 'locked.json'), load(out / 'plan.json')
-    check(lock['plan'] == file_hash(out / 'plan.json') and plan['code'] == training_id() and
-          plan['ranking'] == settings() and set(lock['results']) == set(ARMS), 'stale or incomplete fit')
-    seed = plan['ranking']['training_seed']
-    for arm in ARMS:
-        e = lock['results'][arm]
-        check(e['variant'] == arm and e['arm'] == 'M5' and e['seed'] == seed and
-              e['weight'] == (plan['ranking']['weight'] if arm == 'rank' else 0.) and
-              len(e['history']) == plan['config']['steps'] + 1 == len(e['updates']) + 1 and
-              e['step'] == e['history'].index(min(e['history'])) and e['val_mse'] == min(e['history']) and
-              file_hash(out / arm / f'M5_{seed}.pt') == e['model'] and
-              file_hash(out / arm / f'M5_{seed}.npz') == e['prediction'], 'invalid arm: ' + arm)
-    return plan, lock['results']

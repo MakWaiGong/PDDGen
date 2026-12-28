@@ -1,0 +1,14 @@
+{
+  "pddgen": {"kind": "internal", "status": "implemented", "path": "methods/pddgen", "kernels": ["src/pddgen/models", "src/pddgen/training"]},
+  "ridge": {"kind": "statistical", "status": "implemented", "path": "src/pddgen/training/ridge.py"},
+  "smilesgen": {"kind": "external", "status": "adapted", "source": "SmilesGEN", "adapters": ["baselines/adapters/smilesgen_ref", "baselines/adapters/smilesgen_hcc_ref"]},
+  "gps": {"kind": "external", "status": "reference", "source": "GPS", "adapters": ["scripts/gps_reference.py"]},
+  "aet5": {"kind": "external", "status": "source_only", "source": "AET5"},
+  "cure": {"kind": "external", "status": "source_only", "source": "CURE_TBDD"},
+  "deg2mol": {"kind": "external", "status": "source_only", "source": "DEG2MOL", "requires": ["ScafVAE"]},
+  "fame": {"kind": "external", "status": "source_only", "source": "FAME"},
+  "gemgen": {"kind": "external", "status": "source_only", "source": "GEMGen"},
+  "gexmolgen": {"kind": "external", "status": "source_only", "source": "GexMolGen"},
+  "gx2mol": {"kind": "external", "status": "source_only", "source": "Gx2Mol"},
+  "transgem": {"kind": "external", "status": "source_only", "source": "TransGEM"}
+}

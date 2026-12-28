@@ -1,0 +1,17 @@
+{
+  "revision": "8c9c8f75c8c66205bb6a2708b4482ddabee7f32c",
+  "policy": "preserve-in-place",
+  "optional_scripts": {
+    "scripts/audit_candidate_gap.py": "src/pddgen/evaluation/gap_audit.py"
+  },
+  "evidence": {
+    "v1": {"path": "reports/run_index.json", "field": "sha256", "count": 200, "sha256": "ab00e9212dbb2c69e82f9389cc84d565394a40e471e8e7cfd8f078607d37387c"},
+    "baseline": {"path": "reports/baseline_suite_v1_audit.json", "field": "sha256", "count": 415, "sha256": "03889102061679cdcb85c29416ea9b851610753303cae05b8a58298a72690157"},
+    "r3": {"path": "runs/benchmark_new_r3/audit.json", "field": "inputs", "count": 12, "sha256": "14ddabd402ac011cc4529b39c9b39fa5a6b837355a2265ff7a36996cb7f3b0b5"}
+  },
+  "changes": {
+    "scripts/ranking_r4.py": {"before": "d422583697697d582d21c4cd7d12d3b3d238bdbb5800dde7dd5d580b08f23c87", "owner": "experiments/ranking_studies", "compatibility": "cli"},
+    "src/pddgen/training/ranking_experiment.py": {"before": "d8fc7aaf2a66397d5be2927affbb1317302547f2f7e64f11706b9b93ec730840", "owner": "src/pddgen/contracts/ranking.py", "compatibility": "fit and imports"},
+    ".gitignore": {"before": "7a2ecc33f8537c5174e1db9ee6462359619a78ba103cbbd630e8e6a5170e053a", "owner": ".gitignore", "compatibility": "exclude local assets"}
+  }
+}

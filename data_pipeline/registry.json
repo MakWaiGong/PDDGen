@@ -1,0 +1,6 @@
+{
+  "drug_blind_v1": {"kind": "cohort", "receipt": "receipt.json", "sha256": "06cbe2cb817f6824aac8d7aa34a88f6fd7331553a45eebdb30972d544d9bf13f"},
+  "hcc_external_v1": {"kind": "case", "receipt": "manifest.json", "sha256": "f4deaa54a5a5a531f78cef4894d8301659847c1e6cd0b88d2e9e40198db21856"},
+  "sciplex_v1": {"kind": "cohort", "receipt": "audit.json", "sha256": "b91e49411335e2253efba68fca2d25c8c04c28730046f446d40d7ac2944d53de"},
+  "sciplex_views_v2": {"kind": "task_views", "receipt": "manifest.json", "sha256": "17e9649c3c7d289e464227e5b06aea047da3eb45bb5760866bc5b69796907578"}
+}

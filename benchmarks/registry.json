@@ -1,0 +1,8 @@
+{
+  "perturbation_prediction": {"id": "T1", "primary": "delta_pcc", "when_embedding": "embedding_mse"},
+  "phenotype_retrieval": {"id": "T2", "primary": "measured_cosine_at_k", "when_original_diagnostic": "original_hit_at_k"},
+  "conditional_generation": {"id": "T3", "primary": "conditional_gain"},
+  "disease_screening": {"id": "T4", "primary": "enrichment_at_k"},
+  "disease_generation": {"id": "T5", "primary": "heldout_module_cosine"},
+  "population_search": {"id": "T6", "primary": "measured_hit_scaffolds"}
+}
