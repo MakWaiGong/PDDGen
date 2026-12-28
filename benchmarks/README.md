@@ -1,8 +1,49 @@
-# Benchmark 准备清单 · 只查发布记录、文件头和校验目录，未取数据正文
+# PDDGen 评测任务导航
+
+[项目首页](../.github/README.md) · [平台分工](../PLATFORM.md) · [任务登记](registry.json) · [离线评测](../docs/offline_evaluation.md) · [输入与真值](schemas/README.md) · [数据获取清单](#数据获取清单)
+
+**先选科学问题，再选论文和模型。** 下表按问题组织，不按论文数或实验轮次计数。T1–T6 有离线计分入口；“已建档”仅表示有研究文档，不代表已有实现、已获准使用数据或已有正式成绩。
+
+## 任务目录
+
+| 状态 | 任务主文档 | 比较什么 | 主指标或拟议指标 |
+|---|---|---|---|
+| T1 · 已登记 | [细胞扰动响应预测](tasks/perturbation_prediction/README.md) | 同一背景下的预测和真实变化 | `delta_pcc` ↑；固定嵌入轨 `embedding_mse` ↓ |
+| T2 · 已登记 | [表型引导的分子检索](tasks/phenotype_retrieval/README.md) | 前 K 个候选的独立实测响应 | `measured_cosine_at_k` ↑；原药诊断 `original_hit_at_k` ↑ |
+| T3 · 已登记 | [表型条件分子生成](tasks/conditional_generation/README.md) | 真提示相对同层错配提示的增量 | `conditional_gain` ↑ |
+| T4 · 已登记 | [疾病逆转虚拟筛选](tasks/disease_screening/README.md) | 前 K 相对全库的选择性药敏富集 | `enrichment_at_k` ↑ |
+| T5 · 已登记 | [疾病逆转分子生成](tasks/disease_generation/README.md) | 未用于提示的模块响应 | `heldout_module_cosine` ↑ |
+| T6 · 已登记 | [多种群表型分子搜索](tasks/population_search/README.md) | 相同选测预算下的实测命中骨架 | `measured_hit_scaffolds` ↑ |
+| 已建档 · 未注册 | [Molecular Generation Quality（分子生成质量评测）](tasks/molecular_generation_quality/README.md) | 无指定目标时的化学有效性、重复、新颖性及分布拟合 | Validity、Uniqueness、Novelty、KL score、FCD score ↑，不合成总分 |
+
+从仓库根执行 `python3 -B -S -m api tasks` 查看已登记任务。运行示例和真实输入要求见各页第 11 节。合成示例只检验交接和计算，不计模型成绩。
+
+## 如何维护任务档案
+
+每个任务只有一个主入口 `benchmarks/tasks/<任务标识>/README.md`。已登记任务用 [registry.json](registry.json) 的键作为目录名，如 `phenotype_retrieval`；编号 T2 只是显示用的简称。任务页按以下顺序维护，未取得证据时写明缺口，不用示例值填补。
+
+| 章节 | 需要回答的问题 |
+|---|---|
+| 01 任务概述 · 02 任务定义 | 研究什么、一个评价单元是什么、模型能看到什么、谁持有真值？ |
+| 03 参考论文与方法 · 04 数据集 | 哪些论文使用了这类评测？对应版本、来源、划分与准入状态是什么？ |
+| 05 评价指标 · 06 评测协议 · 07 表征与绘图 | 公式、方向、分母、预算和选模如何固定？复现图表要保留哪些中间结果？ |
+| 08 文献与基线成绩 · 09 自研模型表现 · 10 消融实验 | 同条件下的对照是谁？哪些数值是原文、复跑、自研或仅开发诊断？哪些因素要单独检验？ |
+| 11 API 使用 · 12 已知问题 · 13 更新记录 | 哪些入口已可用、哪些尚缺材料、何时变更了什么？ |
+
+### 新论文如何加入
+
+1. 按[缓存规则](../PLATFORM.md#外部资源缓存区)保留待审原件。先查有无同一科学问题；增加一种方法、一个数据集或一篇论文，通常只需更新既有档案。
+2. 按需在任务下建立 `references/<论文标识>/`，维护论文版本、源码提交、原表和逐图验收要求。一篇论文涉及多个问题时，用同一来源索引注明各图表归属，其他任务交叉链接，不重复存放外部文件。参见 [MiCaM 示例](tasks/molecular_generation_quality/references/micam_iclr2023/README.md)。
+3. `protocols/` 记录划分、预算、计分、修复与聚合口径的版本差异。已经有公共协议和实现的任务直接链接，不复制第二套。只有具备可验证的计分入口后才变更运行登记。
+4. 详细成绩按需在 `leaderboards/` 维护：`reported.csv` 只放文献报告值，`reproduced.csv` 放第三方复跑，`internal.csv` 放自研实测。主文档展示关键比较并链接明细；数据、参考集、预算、预处理和指标版本不一致时不合榜。见[分表示例](tasks/molecular_generation_quality/leaderboards/README.md)。
+
+## 数据获取清单
+
+以下保留 2026-12-18 的准备记录，当时只检查发布记录、文件头和校验目录，未取数据正文。它不是当前机器的资产盘点，也不是下载指令。
 
 机器清单：[downloads.json](manifests/downloads.json)。截至 2026-12-18，**35 个候选文件，分 12 组**。每条列出组名、来源、文件名、URL、字节、已公布的校验值、核查方式与阻塞项。公开可访问不代表可以任意再分发。下表采用十进制容量，指传输字节，不含解压、索引、整理、缓存或训练空间。**不建议全部下载。**
 
-## 先后顺序与准入
+### 先后顺序与准入
 
 | 顺序 / 组 | 文件与体量 | 任务及依据 | 什么时候取 |
 |---|---:|---|---|
@@ -20,7 +61,7 @@
 
 仅两期 `meta + l5_main + l5_external` 共 **26,740,425,205 B**（约 26.74 GB）。这不是建议预留的实际空间；需另评估 GCTX 解压、稀疏读取、索引及中间版本。若只取 `meta + l5_main` 为 **21,375,245,507 B**。两期 gene_info 的官方 SHA512 相同，表中按两份发布文件计量，实际复用时可去重。
 
-## 旧数据优先
+### 旧数据优先
 
 现有数据目录不随仓库发布，默认不调用。获准核查时先只读列出目录和发布说明；按文件摘要、内部 schema、基因轴、处理层级、对照配对与拆分来源逐项登记。文件名相同不足以复用；旧版处理结果不替代原始证据。
 
@@ -32,7 +73,7 @@ python -B scripts/benchmark.py --group meta --inspect-existing "${PDDGEN_DATA_RO
 
 只比较给定目录下同名文件及 `<来源>/<同名文件>`，不递归遍历他人目录。遇缺失、冲突、符号链接或仅尺寸匹配均不当作已核实。异名文件和已解压格式由人工审核。**脚本不自动复用旧目录**；对已确认存在的外部数据，先确定引用与去重方式，不要直接执行整组下载。
 
-## 下载工具边界
+### 下载工具边界
 
 - 默认 `python -B scripts/benchmark.py` 只显示计划。`meta`、`l5_main`、`l5_external`、`l3_pairs` 共 14 个 LINCS 文件同时核对 HTTPS 路径、Content-Length 和 [一期 SHA512](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE92nnn/GSE92742/suppl/GSE92742_SHA512SUMS.txt.gz) / [二期 SHA512](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE70nnn/GSE70138/suppl/GSE70138_SHA512SUMS.txt.gz) 清单。其余组仅作计划，工具拒绝获取。
 - 未来仅在确认目的地、授权、上游条款、存储与旧数据去重方案之后，才可选定一个 LINCS 组并显式传入 `--fetch --reviewed-terms-and-storage`。本次没有对真实数据执行。程序拒绝跳转、已有冲突文件和未清理的 `.part`；先独占暂存，读回校验后在同一文件系统以不覆盖的硬链接发布，不自动解压。若目标文件系统不支持硬链接需另审。失败现场保留供人工核查，切勿盲重试。

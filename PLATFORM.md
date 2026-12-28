@@ -16,13 +16,29 @@ python -B -m api tasks phenotype_retrieval
 | 问题 | 唯一维护位置 | 边界 |
 |---|---|---|
 | 数据产品、划分、公开与私有视图 | [data_pipeline](data_pipeline/) · [产品表](data_pipeline/registry.json) | 与模型无关；模型不接收私有真值。 |
-| 任务、主指标、输入约定 | [benchmarks](benchmarks/) · [任务表](benchmarks/registry.json) | 任务 ID 与评测引擎一致，不按实验轮次新建任务。 |
+| 任务、主指标、输入约定 | [任务档案与维护规则](benchmarks/README.md) · [任务表](benchmarks/registry.json) | 每个科学问题一份主文档。已登记任务的 ID 与评测引擎一致，不按论文或实验轮次新建任务。 |
 | 自研及外部方法 | [methods](methods/) · [方法表](methods/registry.json) | 已冻结的实现保留在 `src/pddgen`，不复制算法或上游源码。 |
 | 方法与数据的组合、阶段交接 | [experiments](experiments/) · [实验表](experiments/registry.json) | R1–R4 是实验，不是四个模型。配置仍在 [configs/experiments](configs/experiments/)。 |
 | 独立计分、复算 | [evaluation](evaluation/) · [评测内核](src/pddgen/evaluation/) | 校验预测锁后读取私有输入；不加载模型、不重新预测。 |
 | 导出一致性 | [analysis](analysis/) | 比对已有结果，不改分数或覆盖原文件。 |
 | 运行、权重、数据检索 | [本地优先 SDK](src/pddgen/lab/) · [命令行](api/) | 只有显式 `download` 会从 Hub 安装资产；不训练或隐式选择最新版本。 |
 | 版本与历史 | [路径对照表](history/paths.tsv) · [历史运行](history/runs.json) · [上游约定](third_party/README.md) | 固定位置和原始字节；不能用重算后的摘要替代旧证据。 |
+
+## 评测任务文档
+
+从[任务导航](benchmarks/README.md)进入 `benchmarks/tasks/<任务标识>/README.md`。任务标识使用登记表的英文键，不使用 T 编号、论文名或模型版本。尚未实现的任务也可先建档，明确标注状态，不加入运行登记表。
+
+以[分子生成质量评测](benchmarks/tasks/molecular_generation_quality/README.md)为例：[协议](benchmarks/tasks/molecular_generation_quality/protocols/README.md)说明如何比较，[论文索引](benchmarks/tasks/molecular_generation_quality/references/micam_iclr2023/README.md)保留原图表编号与实验条件，[成绩分表](benchmarks/tasks/molecular_generation_quality/leaderboards/README.md)区分文献值、第三方复跑和自研实测。接入新论文时先确认适用的任务和协议，再更新主文档，不复制计分实现。
+
+## 外部资源缓存区
+
+`data/incoming/` 是外部资源进入平台前的统一缓存区。论文、第三方源码、数据、权重和调研文档都可以在这里等待审核。下载是收件方式，不在工程根或 `data/` 下另设与缓存区并列的 `downloads/`。如需区分下载原件与整理材料，可在审阅包内使用 `data/incoming/<包标识>/downloads/`，不要求已有包改名或搬迁。
+
+1. **收件。** 每个来源或批次使用独立的 `data/incoming/<包标识>/`，保留原件，记录来源、版本或提交、文件摘要、许可和待核问题。缓存内容不提交 Git，不作为正式训练或评测输入。
+2. **审核。** 下载成功、摘要一致都不代表获准入库。由用户检查并明确批准具体资产；未批准的部分留在原处，不自动迁移、发布或清理。
+3. **按用途接入。** 批准后，原始数据进入 `data/raw/`，产品与划分由 [数据层](data_pipeline/) 管理；新上游源码按[第三方约定](third_party/README.md)进入 `third_party/`，权重进入 `weights/` 并单独核验。论文原件按文献归档约定保管，审核后的调研结论写入相应任务文档并保留来源。记录缓存来源与正式版本的对应关系，不把整个审阅包当作一个数据产品。
+
+例如，`micam_iclr2023_v2` 标识一份论文审阅包，**Molecular Generation Quality（分子生成质量评测）** 是研究任务名。同一任务可参考多篇论文，审阅包不等于任务登记。已登记版本的 [Hub 下载](docs/hub/README.md) 与这里的待审收件分开管理。
 
 ## Python 用法
 

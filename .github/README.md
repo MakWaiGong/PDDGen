@@ -2,9 +2,20 @@
 
 PDDGen 用转录响应和实验背景定义研究问题，将**方法给出的预测**与**评测方掌握的真值**分开。仓库提供任务协议、方法登记、实验配置和独立计分代码。克隆源码不等于取得研究数据、模型权重或已完成的实验。
 
-[平台与 SDK](../PLATFORM.md) · [独立评测](../docs/offline_evaluation.md) · [GitHub 维护](../docs/github-maintenance.md) · [贡献约定](../CONTRIBUTING.md)
+[评测任务导航](../benchmarks/README.md) · [平台与 SDK](../PLATFORM.md) · [独立评测](../docs/offline_evaluation.md) · [GitHub 维护](../docs/github-maintenance.md) · [贡献约定](../CONTRIBUTING.md)
 
 [Hugging Face 数据集](https://huggingface.co/datasets/MakWaiGong/PDDGen) · [Hugging Face 模型](https://huggingface.co/MakWaiGong/PDDGen) · [资产下载与校验指南](../docs/hub/README.md)
+
+## 按研究问题找评测
+
+每个科学任务在 `benchmarks/tasks/<任务标识>/README.md` 维护一份主文档，汇总数据、指标、图表、论文对照和自研结果。**论文是评测设计的来源，不是任务名称。** [任务导航](../benchmarks/README.md)列出全部档案；[任务登记表](../benchmarks/registry.json)决定哪些任务已有计分入口。
+
+| 想回答的问题 | 任务文档 |
+|---|---|
+| 分子如何改变细胞状态？能否按响应找出其他分子？ | [T1 响应预测](../benchmarks/tasks/perturbation_prediction/README.md) · [T2 固定库检索](../benchmarks/tasks/phenotype_retrieval/README.md) |
+| 生成器是否使用表型提示？搜索是否找到更多实测命中骨架？ | [T3 条件生成](../benchmarks/tasks/conditional_generation/README.md) · [T6 多种群搜索](../benchmarks/tasks/population_search/README.md) |
+| 疾病目标能否用于筛选已知分子或生成新分子？ | [T4 疾病筛选](../benchmarks/tasks/disease_screening/README.md) · [T5 疾病生成](../benchmarks/tasks/disease_generation/README.md) |
+| 不指定目标时，分子是否合法、新颖并接近参考分布？ | [Molecular Generation Quality（分子生成质量评测）](../benchmarks/tasks/molecular_generation_quality/README.md) · 已建档，未注册计分器 |
 
 ## 第一次使用：从合成示例开始
 
@@ -56,6 +67,10 @@ print(project.runs.describe('benchmark_new_r3')['present'])
 
 查阅外部方法时，区分**有来源记录、已有适配器、本机具备输入、已完成复现**。SDK 不会根据方法名自动下载或运行第三方项目。
 
+## 新下载的外部资源放在哪里？
+
+待审核的论文、源码、数据、权重和调研文档统一放在 `data/incoming/`，不另设并列的 `downloads/`。用户审核通过后再按类型接入正式位置。详见[外部资源缓存区](../PLATFORM.md#外部资源缓存区)。
+
 ## 数据和权重在哪里？
 
 GitHub 保存代码与版本索引，Hugging Face 分别存放可公开的数据产品与正式权重。**本版登记的 4 个历史数据产品仅供本地使用，尚未登记可下载的数据或权重版本。** 在新机器上可先离线检查：
@@ -90,7 +105,7 @@ test -d "$DATA_ROOT" && ln -sT -- "$DATA_ROOT" data &&
 | 我想做什么 | 先看哪里 | 注意事项 |
 | --- | --- | --- |
 | 查数据、划分及视图 | [数据产品表](../data_pipeline/registry.json) · [数据接口](../benchmarks/schemas/README.md) | 普通使用者只拿公开输入，私有核验由数据保管方完成。 |
-| 查任务定义和主指标 | [任务登记](../benchmarks/registry.json) · [评测指南](../docs/offline_evaluation.md) | 仅比较同任务、同协议、同预算的结果。 |
+| 查任务定义和主指标 | [任务档案](../benchmarks/README.md) · [任务登记](../benchmarks/registry.json) · [评测指南](../docs/offline_evaluation.md) | 文献报告、第三方复跑和自研实测分开记录；仅比较同任务、同协议、同预算的结果。 |
 | 接入自研方法或基线 | [方法表](../methods/registry.json) · [上游维护约定](../third_party/README.md) | 上游原件不修改；转换逻辑留在适配器里。 |
 | 查实验与依赖 | [实验表](../experiments/registry.json) · [配置目录](../configs/experiments/) | R1–R4 是实验迭代，不是四个独立方法。 |
 | 核对旧结果 | [历史运行](../history/runs.json) · [迁移映射](../history/paths.tsv) | 核验范围以收据为准。历史回放需要额外的本地资产。 |

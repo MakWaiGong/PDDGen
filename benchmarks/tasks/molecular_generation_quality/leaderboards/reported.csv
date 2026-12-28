@@ -1,0 +1,106 @@
+paper_id,paper_version,table,pdf_page,dataset,task,method,metric,printed_value,source_kind
+micam_iclr2023,arXiv:2302.01129v2,1,7,QM9,distribution,JT-VAE,Validity,1.0,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,QM9,distribution,JT-VAE,Uniqueness,0.549,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,QM9,distribution,JT-VAE,Novelty,0.386,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,QM9,distribution,JT-VAE,KL_score,0.891,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,QM9,distribution,JT-VAE,FCD_score,0.588,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,QM9,distribution,GCPN,Validity,1.0,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,QM9,distribution,GCPN,Uniqueness,0.533,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,QM9,distribution,GCPN,Novelty,0.320,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,QM9,distribution,GCPN,KL_score,0.552,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,QM9,distribution,GCPN,FCD_score,0.174,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,QM9,distribution,GP-VAE,Validity,1.0,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,QM9,distribution,GP-VAE,Uniqueness,0.673,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,QM9,distribution,GP-VAE,Novelty,0.523,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,QM9,distribution,GP-VAE,KL_score,0.921,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,QM9,distribution,GP-VAE,FCD_score,0.659,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,QM9,distribution,MoLeR,Validity,1.0,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,QM9,distribution,MoLeR,Uniqueness,0.940,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,QM9,distribution,MoLeR,Novelty,0.355,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,QM9,distribution,MoLeR,KL_score,0.969,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,QM9,distribution,MoLeR,FCD_score,0.931,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,QM9,distribution,MiCaM (Ours),Validity,1.0,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,QM9,distribution,MiCaM (Ours),Uniqueness,0.932,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,QM9,distribution,MiCaM (Ours),Novelty,0.493,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,QM9,distribution,MiCaM (Ours),KL_score,0.980,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,QM9,distribution,MiCaM (Ours),FCD_score,0.945,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,ZINC,distribution,JT-VAE,Validity,1.0,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,ZINC,distribution,JT-VAE,Uniqueness,0.988,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,ZINC,distribution,JT-VAE,Novelty,0.988,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,ZINC,distribution,JT-VAE,KL_score,0.882,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,ZINC,distribution,JT-VAE,FCD_score,0.263,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,ZINC,distribution,GCPN,Validity,1.0,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,ZINC,distribution,GCPN,Uniqueness,0.982,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,ZINC,distribution,GCPN,Novelty,0.982,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,ZINC,distribution,GCPN,KL_score,0.456,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,ZINC,distribution,GCPN,FCD_score,0.003,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,ZINC,distribution,GP-VAE,Validity,1.0,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,ZINC,distribution,GP-VAE,Uniqueness,0.997,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,ZINC,distribution,GP-VAE,Novelty,0.997,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,ZINC,distribution,GP-VAE,KL_score,0.850,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,ZINC,distribution,GP-VAE,FCD_score,0.318,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,ZINC,distribution,MoLeR,Validity,1.0,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,ZINC,distribution,MoLeR,Uniqueness,0.996,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,ZINC,distribution,MoLeR,Novelty,0.993,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,ZINC,distribution,MoLeR,KL_score,0.984,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,ZINC,distribution,MoLeR,FCD_score,0.721,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,ZINC,distribution,MiCaM (Ours),Validity,1.0,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,ZINC,distribution,MiCaM (Ours),Uniqueness,0.998,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,ZINC,distribution,MiCaM (Ours),Novelty,0.997,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,ZINC,distribution,MiCaM (Ours),KL_score,0.988,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,ZINC,distribution,MiCaM (Ours),FCD_score,0.791,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,GuacaMol,distribution,MoLeR,Validity,1.0,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,GuacaMol,distribution,MoLeR,Uniqueness,1.000,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,GuacaMol,distribution,MoLeR,Novelty,0.991,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,GuacaMol,distribution,MoLeR,KL_score,0.964,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,GuacaMol,distribution,MoLeR,FCD_score,0.625,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,GuacaMol,distribution,MiCaM (Ours),Validity,1.0,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,GuacaMol,distribution,MiCaM (Ours),Uniqueness,0.994,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,GuacaMol,distribution,MiCaM (Ours),Novelty,0.986,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,GuacaMol,distribution,MiCaM (Ours),KL_score,0.989,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,1,7,GuacaMol,distribution,MiCaM (Ours),FCD_score,0.731,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,3,18,QM9,distribution,MoLeR,Validity,1.0,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,3,18,QM9,distribution,MoLeR,Uniqueness,0.940,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,3,18,QM9,distribution,MoLeR,Novelty,0.355,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,3,18,QM9,distribution,MoLeR,KL_score,0.969,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,3,18,QM9,distribution,MoLeR,FCD_score,0.931,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,3,18,QM9,distribution,MiCaM-100-greedy,Validity,1.0,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,3,18,QM9,distribution,MiCaM-100-greedy,Uniqueness,0.932,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,3,18,QM9,distribution,MiCaM-100-greedy,Novelty,0.493,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,3,18,QM9,distribution,MiCaM-100-greedy,KL_score,0.980,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,3,18,QM9,distribution,MiCaM-100-greedy,FCD_score,0.945,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,3,18,QM9,distribution,MiCaM-500-distr,Validity,1.0,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,3,18,QM9,distribution,MiCaM-500-distr,Uniqueness,0.941,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,3,18,QM9,distribution,MiCaM-500-distr,Novelty,0.495,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,3,18,QM9,distribution,MiCaM-500-distr,KL_score,0.978,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,3,18,QM9,distribution,MiCaM-500-distr,FCD_score,0.940,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,4,18,QM9,distribution,MiCaM-moler,Validity,1.0,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,4,18,QM9,distribution,MiCaM-moler,Uniqueness,0.926,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,4,18,QM9,distribution,MiCaM-moler,Novelty,0.468,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,4,18,QM9,distribution,MiCaM-moler,KL_score,0.973,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,4,18,QM9,distribution,MiCaM-moler,FCD_score,0.934,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,4,18,QM9,distribution,MiCaM-brics,Validity,1.0,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,4,18,QM9,distribution,MiCaM-brics,Uniqueness,0.927,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,4,18,QM9,distribution,MiCaM-brics,Novelty,0.485,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,4,18,QM9,distribution,MiCaM-brics,KL_score,0.978,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,4,18,QM9,distribution,MiCaM-brics,FCD_score,0.938,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,4,18,QM9,distribution,MiCaM,Validity,1.0,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,4,18,QM9,distribution,MiCaM,Uniqueness,0.932,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,4,18,QM9,distribution,MiCaM,Novelty,0.493,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,4,18,QM9,distribution,MiCaM,KL_score,0.980,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,4,18,QM9,distribution,MiCaM,FCD_score,0.945,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,5,18,GuacaMol-100k,distribution,MiCaM-v1,Validity,1.0,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,5,18,GuacaMol-100k,distribution,MiCaM-v1,Uniqueness,1.000,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,5,18,GuacaMol-100k,distribution,MiCaM-v1,Novelty,0.993,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,5,18,GuacaMol-100k,distribution,MiCaM-v1,KL_score,0.926,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,5,18,GuacaMol-100k,distribution,MiCaM-v1,FCD_score,0.685,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,5,18,GuacaMol-100k,distribution,MiCaM-v2,Validity,1.0,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,5,18,GuacaMol-100k,distribution,MiCaM-v2,Uniqueness,0.989,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,5,18,GuacaMol-100k,distribution,MiCaM-v2,Novelty,0.989,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,5,18,GuacaMol-100k,distribution,MiCaM-v2,KL_score,0.965,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,5,18,GuacaMol-100k,distribution,MiCaM-v2,FCD_score,0.617,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,5,18,GuacaMol-100k,distribution,MiCaM,Validity,1.0,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,5,18,GuacaMol-100k,distribution,MiCaM,Uniqueness,0.998,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,5,18,GuacaMol-100k,distribution,MiCaM,Novelty,0.995,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,5,18,GuacaMol-100k,distribution,MiCaM,KL_score,0.957,paper_reported
+micam_iclr2023,arXiv:2302.01129v2,5,18,GuacaMol-100k,distribution,MiCaM,FCD_score,0.754,paper_reported
