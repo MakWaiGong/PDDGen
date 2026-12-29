@@ -1,8 +1,8 @@
 ---
 name: pddgen-platform
-description: PDDGen 项目统一工作规范。接管、审查或修改 PDDGen 的代码、数据、方法、实验、评测、分析、文档及发布前均使用，适用于主 Agent 和子 Agent。只在 PDDGen 范围生效。
+description: PDDGen 项目统一工作规范。接管、切换服务器、选择 Conda 环境、审查或修改代码、数据、方法、实验、评测、分析、文档及发布前均使用，适用于主 Agent 和子 Agent。只在 PDDGen 范围生效。
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # PDDGen 项目工作规范
@@ -13,6 +13,9 @@ metadata:
 
 1. **平台定位。** 以科学问题和独立终点组织长期研究；模型只是待比较的方法。先确定要验证的能力和证据，后选实现。分清平台实现、单项实验、方法和科研结论。
 2. **确认现场。** 在实际执行主机确认根、HEAD、分支、已有差异、数据映射和授权。对可信工程，首次写入前从 Git 根执行 `python3 -B -S .agents/skills/pddgen-platform/scripts/preflight.py`，核对 `git status --short --branch`。镜像不等于服务器；找不到规范、版本不一致或与并行改动冲突未解决时停止相关写入。见[接管与分派](references/handoff.md)。
+
+   **按服务器和用途选环境。** 先读[Conda 环境规则](references/runtime.md)。科研任务按本机 `configs/server.local.json` 指定安装根和环境绝对前缀，执行预检时追加 `--server <服务器ID> --runtime <用途角色>`，再实测解释器和依赖。预检用的 Python 不等于科研环境。非交互 SSH 找不到 Conda 不表示未安装；不同服务器不共享默认路径或环境名。未绑定、仅计划、核验失败时停止受影响任务，不借用 base、系统 Python 或其他项目环境，不擅自创建或装包。
+
 3. **工程归属。** 先查[当前首页](../../../.github/README.md)、[工作台](../../../PLATFORM.md)和[贡献约定](../../../CONTRIBUTING.md)，再沿任务相关注册表、实现、调用者和测试确认。复用现有入口；不新增平行平台、无主脚本、硬编码服务器路径或重复资产。不要改变冻结的历史文件和摘要。
 4. **双向解耦。** 平台发布版本化输入和输出契约，方法侧自行适配、返回预测及约定的中间量。公共处理、真值、计分、统计和导出由平台负责；不依赖待测模型的内部对象。复算不触发训练或推断。
 

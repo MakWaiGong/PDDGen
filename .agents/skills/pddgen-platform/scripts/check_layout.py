@@ -10,10 +10,11 @@ import sys
 ROOT = Path(__file__).resolve().parents[4]
 SKILL = '.agents/skills/pddgen-platform'
 RESOURCES = ('SKILL.md', 'CHANGELOG.md', 'references/handoff.md', 'references/research.md',
+             'references/runtime.md', 'templates/server.example.json',
              'templates/task.md', 'templates/experiment.md', 'templates/incoming.md',
              'templates/acceptance.md', 'templates/gates.tsv', 'templates/migration.tsv',
              'scripts/preflight.py', 'scripts/check_layout.py', 'scripts/check_acceptance.py')
-REQUIRED = ('AGENTS.md', 'benchmarks/INTAKE.md', 'tests/test_platform_governance.py',
+REQUIRED = ('AGENTS.md', 'benchmarks/INTAKE.md', 'tests/test_platform_governance.py', 'tests/test_platform_runtime.py',
             '.github/workflows/offline.yml', *(f'{SKILL}/{name}' for name in RESOURCES))
 
 

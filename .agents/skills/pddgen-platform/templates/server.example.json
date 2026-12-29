@@ -1,0 +1,19 @@
+{
+  "servers": {
+    "node-a": {
+      "hostname": "compute-a.example.invalid",
+      "conda_root": "/example/a/miniconda3",
+      "environments": {
+        "research": {"name": "lab-a", "prefix": "/example/a/miniconda3/envs/lab-a", "state": "planned"}
+      }
+    },
+    "node-b": {
+      "hostname": "compute-b.example.invalid",
+      "conda_root": "/example/b/miniforge",
+      "environments": {
+        "research": {"name": "analysis-b", "prefix": "/example/scratch/envs/analysis-b", "state": "planned"},
+        "plot": {"prefix": "/example/scratch/envs/figures-v2", "state": "planned"}
+      }
+    }
+  }
+}
