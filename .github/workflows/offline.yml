@@ -24,6 +24,8 @@ jobs:
             echo 'Tracked files match project ignore rules. Inspect git ls-files locally.' >&2
             exit 1
           fi
+      - name: Validate project instructions, task pages and tracked asset boundaries
+        run: python3 -B -S .agents/skills/pddgen-platform/scripts/check_layout.py --index
       - name: Validate registries and offline entry points
         run: |
           python3 -B -S -m api check

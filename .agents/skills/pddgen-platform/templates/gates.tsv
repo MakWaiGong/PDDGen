@@ -1,0 +1,10 @@
+gate	status	evidence	sha256	note
+scope	PARTIAL			归属与合并依据
+data	PARTIAL			数据、来源、许可与预处理
+split	PARTIAL			成员、种子及泄漏检查
+source	PARTIAL			上游源码及替代记录
+metrics	PARTIAL			指标差分与分表成绩
+figures	PARTIAL			正文和补充材料面板映射及绘图验证
+api	PARTIAL			接口、依赖及全流程试跑
+docs	PARTIAL			合并后的任务档案与来源索引
+rehearsal	PARTIAL			迁移模拟与回退证据
