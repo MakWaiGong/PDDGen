@@ -1,10 +1,10 @@
 gate	status	evidence	sha256	note
-scope	PARTIAL			归属与合并依据
+scope	PARTIAL			单篇设置、纳入范围、其他任务及可选扩展分列
 data	PARTIAL			数据、来源、许可与预处理
-split	PARTIAL			成员、种子及泄漏检查
+split	PARTIAL			P1–P4 或固定评价集，取舍、成员映射、种子及逐折跨库泄漏检查
 source	PARTIAL			上游源码及替代记录
-metrics	PARTIAL			指标差分与分表成绩
-figures	PARTIAL			正文和补充材料面板映射及绘图验证
-api	PARTIAL			接口、依赖及全流程试跑
-docs	PARTIAL			合并后的任务档案与来源索引
+metrics	PARTIAL			指标差分、必要评价资源、本篇全部适用对照与任务表归并（不要求重训）
+figures	PARTIAL			逐面板 A–E 判定，分验新结果绘图与原图复现，注明缺件影响
+api	PARTIAL			两类 API、隔离及拒收，真实查询配参考或标注模拟提交全流程
+docs	PARTIAL			13 节合并档案、来源及五维结论，科研资格不作建设门槛
 rehearsal	PARTIAL			迁移模拟与回退证据
