@@ -1,0 +1,38 @@
+source,pdf_page,setting,dataset,method,field,value,unit,scope,status
+Fig.2c and Results,6,context_ood,Afriat,trainMean,PCC_delta_median,0.92,correlation,per prediction,paper_text
+Fig.2c and Results,6,context_ood,Afriat,trainMean,PCC_delta_mean,0.85,correlation,per prediction,paper_text
+Fig.2c and Results,6,context_ood,KaggleCrossCell,ML_group,PCC_delta_median,0.54,correlation,group not a named model,paper_text
+Fig.2c and Results,6,context_ood,KaggleCrossCell,ML_group,PCC_delta_mean,0.52,correlation,group not a named model,paper_text
+Results citing Supplementary Fig.12,6,context_ood,Haber,top_method_not_named,PCC_delta_mean,0.86,correlation,not attributed to a specific method,paper_text_not_reconciled
+Results citing Supplementary Fig.12,6,context_ood,Haber,not_named,DEG_recovery,0.10,fraction,approximate from text,paper_approximate
+Fig.3c,7,context_ood,12_sets,aggregate,inter_vs_MSE_r,0.71,correlation,Spearman per caption,paper_plot_label
+Fig.3c,7,context_ood,12_sets,aggregate,inter_vs_MSE_p,3.91e-10,p,two-sided,paper_plot_label
+Fig.3c,7,context_ood,12_sets,aggregate,inter_vs_PCC_delta_r,-0.47,correlation,Spearman per caption,paper_plot_label
+Fig.3c,7,context_ood,12_sets,aggregate,inter_vs_PCC_delta_p,0.000196,p,two-sided,paper_plot_label
+Fig.3e,7,context_incremental,left_panel,aggregate,dissimilarity_vs_PCC_gain_r,-0.96,correlation,Pearson,paper_plot_label
+Fig.3e,7,context_incremental,left_panel,aggregate,dissimilarity_vs_PCC_gain_p,1.3e-6,p,two-sided unadjusted,paper_plot_label
+Fig.3e,7,context_incremental,right_panel,aggregate,dissimilarity_vs_PCC_gain_r,-0.71,correlation,Pearson,paper_plot_label
+Fig.3e,7,context_incremental,right_panel,aggregate,dissimilarity_vs_PCC_gain_p,3.9e-5,p,two-sided unadjusted,paper_plot_label
+Fig.3f,7,context_incremental,upper_panel,aggregate,dissimilarity_vs_MSE_change_r,-0.78,correlation,Pearson,paper_plot_label
+Fig.3f,7,context_incremental,upper_panel,aggregate,dissimilarity_vs_MSE_change_p,0.0027,p,two-sided unadjusted,paper_plot_label
+Fig.3f,7,context_incremental,lower_panel,aggregate,dissimilarity_vs_MSE_change_r,-0.73,correlation,Pearson,paper_plot_label
+Fig.3f,7,context_incremental,lower_panel,aggregate,dissimilarity_vs_MSE_change_p,1.5e-5,p,two-sided unadjusted,paper_plot_label
+Fig.4c,9,genetic_single,Replogle_RPE1essential,CPA_vs_trainMean,inter_vs_MSE_gap_r,-0.50,correlation,Pearson,EXCLUDE_genetic_CPA
+Fig.4c,9,genetic_single,Replogle_RPE1essential,CPA_vs_trainMean,inter_vs_MSE_gap_p,2.199e-18,p,two-sided unadjusted,EXCLUDE_genetic_CPA
+Fig.4c,9,genetic_single,Replogle_K562essential,CPA_vs_trainMean,inter_vs_MSE_gap_r,-0.53,correlation,Pearson,EXCLUDE_genetic_CPA
+Fig.4c,9,genetic_single,Replogle_K562essential,CPA_vs_trainMean,inter_vs_MSE_gap_p,3.579e-25,p,two-sided unadjusted,EXCLUDE_genetic_CPA
+Fig.4h,9,combo_seen0,Schmidt,scGPT_vs_trainMean,MSE_reduction,0.019,delta,printed gap not absolute score,paper_plot_label
+Fig.4h,9,combo_seen1,Schmidt,scGPT_vs_trainMean,MSE_reduction,0.012,delta,printed gap not absolute score,paper_plot_label
+Fig.4h,9,combo_seen2,Schmidt,scGPT_vs_trainMean,MSE_reduction,0.006,delta,printed gap not absolute score,paper_plot_label
+Fig.4h,9,combo_seen0,Schmidt,scGPT_vs_trainMean,PCC_delta_gain,0.53,delta,printed gap not absolute score,paper_plot_label
+Fig.4h,9,combo_seen1,Schmidt,scGPT_vs_trainMean,PCC_delta_gain,0.25,delta,printed gap not absolute score,paper_plot_label
+Fig.4h,9,combo_seen2,Schmidt,scGPT_vs_trainMean,PCC_delta_gain,0.14,delta,printed gap not absolute score,paper_plot_label
+Fig.5e,11,genetic_single,Replogle_RPE1essential,aggregate,strength_vs_MSE_r,0.80,correlation,Pearson,historical_pool_only
+Fig.5e,11,genetic_single,Replogle_RPE1essential,aggregate,strength_vs_MSE_p,4.25e-148,p,two-sided unadjusted,historical_pool_only
+Fig.5e,11,chemical_single,sciplex3_A549,aggregate,strength_vs_MSE_r,0.55,correlation,Pearson,paper_plot_label
+Fig.5e,11,chemical_single,sciplex3_A549,aggregate,strength_vs_MSE_p,9.95e-25,p,two-sided unadjusted,paper_plot_label
+Fig.5f and Results,12,genetic_single,9_sets,baseMLP,Common_DEGs_count,<10,genes,per 100 in paper narrative,paper_text_not_reconciled
+Extended Data Fig.4c,22,context_ood,12_sets,aggregate,intra_vs_MSE_r,-0.17,correlation,Pearson,paper_plot_label
+Extended Data Fig.4c,22,context_ood,12_sets,aggregate,intra_vs_MSE_p,0.2,p,two-sided unadjusted,paper_plot_label
+Extended Data Fig.4d,22,context_ood,12_sets,aggregate,intra_vs_PCC_delta_r,-0.13,correlation,Pearson,paper_plot_label
+Extended Data Fig.4d,22,context_ood,12_sets,aggregate,intra_vs_PCC_delta_p,0.34,p,two-sided unadjusted,paper_plot_label

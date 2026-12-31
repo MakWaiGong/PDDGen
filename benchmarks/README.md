@@ -8,7 +8,7 @@
 
 | 状态 | 任务主文档 | 比较什么 | 主指标或拟议指标 |
 |---|---|---|---|
-| T1 · 已登记 | [细胞扰动响应预测](tasks/perturbation_prediction/README.md) | 同一背景下的预测和真实变化 | `delta_pcc` ↑；固定嵌入轨 `embedding_mse` ↓ |
+| T1 · 已登记 | [化学扰动响应预测](tasks/perturbation_prediction/README.md) | Wei 单药与组合分开评价；[建设验收：数据就绪，工程、文献部分](tasks/perturbation_prediction/README.md#建设验收) | `delta_pcc` ↑ |
 | T2 · 已登记 | [表型引导的分子检索](tasks/phenotype_retrieval/README.md) | 前 K 个候选的独立实测响应 | `measured_cosine_at_k` ↑；原药诊断 `original_hit_at_k` ↑ |
 | T3 · 已登记 | [表型条件分子生成](tasks/conditional_generation/README.md) | 真提示相对同层错配提示的增量 | `conditional_gain` ↑ |
 | T4 · 已登记 | [疾病逆转虚拟筛选](tasks/disease_screening/README.md) | 前 K 相对全库的选择性药敏富集 | `enrichment_at_k` ↑ |

@@ -1,0 +1,62 @@
+{
+  "sha": "698f8ff5ed19530bff171e4205be9b42a46a769d",
+  "html_url": "https://github.com/bm2-lab/scPerturBench/commit/698f8ff5ed19530bff171e4205be9b42a46a769d",
+  "url": "https://api.github.com/repos/bm2-lab/scPerturBench/commits/698f8ff5ed19530bff171e4205be9b42a46a769d",
+  "stats": {
+    "total": 14,
+    "additions": 7,
+    "deletions": 7
+  },
+  "commit": {
+    "message": "Merge pull request #14 from bm2-lab/fix-baseline-direction\n\nFix paired sample direction in cellular-context baselines",
+    "tree": {
+      "sha": "6adb0b3a86842527abfc47fb6da145777d41f388",
+      "url": "https://api.github.com/repos/bm2-lab/scPerturBench/git/trees/6adb0b3a86842527abfc47fb6da145777d41f388"
+    }
+  },
+  "committer_utc": "2026-09-14T02:52:35Z",
+  "parents": [
+    {
+      "sha": "6e24e7a9827e55d4567d2139427be9af0d1e7a6c",
+      "html_url": "https://github.com/bm2-lab/scPerturBench/commit/6e24e7a9827e55d4567d2139427be9af0d1e7a6c"
+    },
+    {
+      "sha": "5df8b28540f12a43063b2fbe27f2a4084bbab08a",
+      "html_url": "https://github.com/bm2-lab/scPerturBench/commit/5df8b28540f12a43063b2fbe27f2a4084bbab08a"
+    }
+  ],
+  "files": [
+    {
+      "filename": "Cellular_context_generalization/i.i.d./baseMLP.py",
+      "sha": "e6f505e449eb9988ca13c643ea77d4b3418e0d9a",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2
+    },
+    {
+      "filename": "Cellular_context_generalization/i.i.d./baseReg.py",
+      "sha": "d69d0748838aeab45d8d9792e71399f252e64182",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "changes": 4
+    },
+    {
+      "filename": "Cellular_context_generalization/o.o.d./baseMLP.py",
+      "sha": "c2897be17f010f53f0505b451801b1d449bbd983",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "changes": 4
+    },
+    {
+      "filename": "Cellular_context_generalization/o.o.d./baseReg.py",
+      "sha": "d0613778f8183d20cbefb37ccefd6db81e0b5eb1",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "changes": 4
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # PDDGen 独立离线评测
 
-评测端只读**已经产生的预测、固定查询与独立验收数据**。不下载数据，不加载权重，不调用模型，不生成分子，不执行训练。六个入口使用同一份计分代码；`scripts/benchmark.py` 仍是数据准备工具。文献原表、公开分数复算和本项目逐例回放不混排。
+评测端只读**已经产生的预测、固定查询与独立验收数据**。不下载数据，不加载权重，不调用模型，不生成分子，不执行训练。[现行 T1 单药与组合](../benchmarks/tasks/perturbation_prediction/protocols/chemical_generalization_v1/API.md)使用 `evaluation.chemical_response`，下文的通用向量示例不能替代专用收件与评分；`scripts/benchmark.py` 仍是数据准备工具。文献原表、公开分数复算和本项目逐例回放不混排。
 
 ## 直接运行
 
@@ -15,7 +15,7 @@ python -B -m unittest discover -s tests -v
 
 | 科学任务 | `--task` | 默认主指标 | 独立验收文件 |
 |---|---|---|---|
-| 细胞扰动响应预测 | `perturbation_prediction` | 变化量 Pearson ↑ 或潜表征 MSE ↓ | 观测在真值文件 |
+| 响应向量兼容示例（非化学条件泛化协议） | `perturbation_prediction` | 变化量 Pearson ↑ 或潜表征 MSE ↓ | 观测在真值文件 |
 | 表型引导的分子检索 | `phenotype_retrieval` | 前 K 个独立实测响应的平均余弦 ↑ | 固定库在真值文件 |
 | 表型条件分子生成 | `conditional_generation` | 真条件相对同层错配的匹配增量 ↑ | 需要 |
 | 疾病逆转虚拟筛选 | `disease_screening` | 相对全库的选择性药敏富集倍数 ↑ | 固定库在真值文件 |

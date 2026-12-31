@@ -1,0 +1,9 @@
+{
+  "file": "sciplex3_K562.h5ad.gz",
+  "bytes": 190065214,
+  "md5": "25b87b79840d8213a17e563964cef563",
+  "sha256": "9df0b04dd06b19c9b87bad888875b5ece46aa1ea6998a50f676e362f192bc694",
+  "source": "https://zenodo.org/records/14638780/files/sciplex3_K562.h5ad.gz?download=1",
+  "verified_utc": "2026-12-28T22:45:59.564567+00:00",
+  "gzip_hdf5_header": true
+}

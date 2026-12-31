@@ -46,6 +46,12 @@ Thumbs.db
 /third_party/*
 !/third_party/README.md
 !/third_party/sources.yaml
+!/third_party/manifests/
+/third_party/manifests/*
+!/third_party/manifests/scperturbench/
+/third_party/manifests/scperturbench/*
+!/third_party/manifests/scperturbench/*.json
+!/third_party/manifests/scperturbench/*.tsv
 
 # Model payloads and runs; track only provenance from the legacy layout.
 /weights/

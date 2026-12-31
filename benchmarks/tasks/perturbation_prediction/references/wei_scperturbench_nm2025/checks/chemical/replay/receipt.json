@@ -1,0 +1,38 @@
+{
+  "source_sha256": "932d4f3a85e0966558bb7a0f349284d947e326f855711b9f646424c8b99d571a",
+  "origin": "published_tables_only",
+  "official": false,
+  "metrics_recomputed_from_cells": false,
+  "aggregation": "per-dataset intersection of observed keys; equal op weight; PRnet isolated",
+  "table_checks": [
+    {
+      "level": 100,
+      "summary": 9426,
+      "raw_supported": 8904,
+      "no_raw": 522,
+      "n_rank_checks": 56556,
+      "n_rank_match": 56556,
+      "ac_score_match": 9426,
+      "ac_rank_match": 9426,
+      "overall_rank_out_of_range": 725,
+      "negative_cor": 2003
+    },
+    {
+      "level": 5000,
+      "summary": 9426,
+      "raw_supported": 8904,
+      "no_raw": 522,
+      "n_rank_checks": 37704,
+      "n_rank_match": 37704,
+      "ac_score_match": 9426,
+      "ac_rank_match": 9426,
+      "overall_rank_out_of_range": 0,
+      "negative_cor": 1736
+    }
+  ],
+  "files": {
+    "formula_checks.csv": "e9143111e82143edc943a4c05e1355bd90d73cb1aa165461067d6d1c633b0d46",
+    "historical.csv": "d539df368367b06e4f033afb1e26a2484fda6b450cea53deae0bd5c0507addb4",
+    "table_checks.csv": "0f9a675d8f425813f920359ef112663d08c407cf9372f54a947606e7b8c6d374"
+  }
+}

@@ -120,7 +120,7 @@ PY
 
 | 任务 | 方法每个成功单元提交什么 | 评测端另备 `--assessments` |
 |---|---|---|
-| T1 `perturbation_prediction` | `response`，按协议区分处理后状态、变化量或固定嵌入 | 否；观测在真值文件 |
+| T1 `perturbation_prediction` | [专用化学响应接口](../benchmarks/tasks/perturbation_prediction/protocols/chemical_generalization_v1/API.md)：`mean`、`delta` 或 `cells`；通用 `response` 仅供向量兼容 | 否；观测只由评价端读取 |
 | T2 `phenotype_retrieval` | `scores`，固定候选库的完整打分 | 否；独立响应及排除关系在真值文件 |
 | T3 `conditional_generation` | `attempts`，配对时另交 `mismatch_id` 和等预算 `permuted_attempts` | 是；独立结构验收、代理响应与适用域 |
 | T4 `disease_screening` | `scores`，固定候选库的完整打分 | 否；独立药敏和分层记录在真值文件 |
@@ -156,7 +156,7 @@ python3 -B -S scripts/evaluate.py --task phenotype_retrieval \
 
 ## 运行与核验 R4
 
-R4 是同时覆盖 T1、T2 的开发实验，比较 `rank` 与 `control`、Ridge。**已有标准预测只需按上节复算。** 只有确实需要从训练开始、已获授权且拥有对应资产时，才使用本节的训练和预测命令。
+R4 是响应向量和检索的开发实验，不属于现行 T1 化学条件泛化，比较 `rank` 与 `control`、Ridge。**已有标准预测只需按上节复算。** 只有确实需要从训练开始、已获授权且拥有对应资产时，才使用本节的训练和预测命令。
 
 ### 先做只读预检
 

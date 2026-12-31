@@ -1,0 +1,9 @@
+{
+  "file": "sciplex3_A549.h5ad.gz",
+  "bytes": 94199460,
+  "md5": "6dcf553e0e2026f0945fa2c36e49edca",
+  "sha256": "46ab15efd67935dd0064c30113b8e7ad62852771135182e1508037524f66f2e8",
+  "source": "https://zenodo.org/records/14638780/files/sciplex3_A549.h5ad.gz?download=1",
+  "verified_utc": "2026-12-28T22:35:49.941817+00:00",
+  "gzip_hdf5_header": true
+}

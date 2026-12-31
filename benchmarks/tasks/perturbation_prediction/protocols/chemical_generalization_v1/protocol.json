@@ -1,0 +1,37 @@
+{
+  "task": "perturbation_prediction",
+  "protocol": "chemical_generalization_v1",
+  "request_contract": "t1.wei.chemical.review.1",
+  "data_product": "scperturbench_chemical_v1",
+  "metric_version": "pddgen_t1_chemical_v1",
+  "metric_sha256": "c138a682cc6ce18f07ca886c518e2c8d0b5db2be9260be99bb4f79b8a06aeeb0",
+  "split_source": "release_provided",
+  "split_version": "wei_release_14638780_v1",
+  "split_priority": [
+    "author_verified",
+    "release_provided",
+    "project_rebuilt"
+  ],
+  "comparison_keys": [
+    "task",
+    "protocol_id",
+    "data_sha256",
+    "split_source",
+    "split_sha256",
+    "metric_version",
+    "metric_sha256",
+    "panel_sha256",
+    "control_sha256",
+    "truth_sha256",
+    "budget_id",
+    "expected_queries_sha256"
+  ],
+  "scope": "release_condition_generalization",
+  "status": "development",
+  "author_replication": false,
+  "blind_claim": false,
+  "default_aggregation": "per dataset, equal planned query weight; single drug macro and combo separate",
+  "controls": "train controls only",
+  "extra_covariates": "dose as released, do not infer missing units",
+  "visibility": "fit/public/private; raw files and row map restricted to custodian"
+}

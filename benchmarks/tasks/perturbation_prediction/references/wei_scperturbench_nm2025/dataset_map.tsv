@@ -1,0 +1,30 @@
+dataset	track	context_kind	covariate	figure_context_count	figure_perturb_count	figure	provenance	interpretation
+crossSpecies	context	species	time	4	2	1b	scGen reproducibility	小鼠、大鼠、兔、猪；原文 mouse/rat/rabbit/pig，评测需固定同源特征映射
+Afriat	context	cell	time	2	3	1b	biolord tutorial	按作者背景标签划分，不将分区标签解释为独立供者
+McFarland	context	cell	time	5	12	1b	scPerturb v1.3	Methods来源写6个细胞系，图中分析背景5个；按实物和可评条件计
+TCDD	context	cell	dose	6	2	1b	Wei processed release	多剂量；主文数据来源逐项清单漏列TCDD，原始来源待补表3核验
+sciplex3	context	cell	dose	3	10	1b	PerturBase	Methods选9种处理；含对照10标签，另有剂量级perturbation；与三单药视图同源
+kangCrossCell	context	cell	none	8	2	1b	scGen processed / GSE96583	与kangCrossPatient为同源不同留出轴
+Parekh	context	cell	none	3	11	1b	PerturBase	Methods写8种转录因子；图标签11不直接折算成唯一因子
+kangCrossPatient	context	patient	none	8	2	1b	scGen processed / GSE96583	供者留出；不能与kangCrossCell视为两套独立队列
+Haber	context	cell	none	8	4	1b	scGen processed / GSE92332	图3d–f分步添加背景，补图12为分布诊断
+KaggleCrossPatient	context	patient	none	3	11	1b	Open Problems single-cell perturbations	来源池不等于分析子集；需核比赛条款，与KaggleCrossCell同源
+crossPatient	context	patient	none	6	3	1b	PerturBase	6个患者背景，2个非对照条件；不能假定12个可评组合
+KaggleCrossCell	context	cell	none	5	11	1b	Open Problems single-cell perturbations	按细胞类型分，测试键不等于5×10；需核比赛条款
+Adamson	genetic_single	fixed	none		77	1c	PerturBase	单遗传；网站示例抽核
+Frangieh	genetic_single	fixed	none		212	1c	PerturBase	须核原始condition与对照分层，不自动池化
+TianActivation	genetic_single	fixed	none		93	1c	PerturBase	与TianInhibition区分作用方式，不合并
+TianInhibition	genetic_single	fixed	none		181	1c	PerturBase	与TianActivation同研究，不合并
+Replogle_exp7	genetic_single	fixed	none		105	1c	PerturBase	与exp6/8不同实验；检查scFoundation缺测
+Replogle_exp8	genetic_single	fixed	none		62	1c	PerturBase	与exp6/7不同实验；检查scFoundation缺测
+Papalexi	genetic_single	fixed	none		26	1c	PerturBase	遗传默认脚本示例，不等于全基准
+Replogle_RPE1essential	genetic_single	fixed	none		1331	1c	PerturBase	图4b/c和ED5；scFoundation OOM，遗传CPA禁比
+Replogle_K562essential	genetic_single	fixed	none		1618	1c	PerturBase	图4b/c和ED5；scFoundation OOM，遗传CPA禁比
+Norman	genetic_combo	fixed	none		227	1c	PerturBase	图4e/f互作亚型；不按加号猜seen层
+Wessels	genetic_combo	fixed	none		128	1c	PerturBase	保留未见单项与组合层的区别
+Schmidt	genetic_combo	fixed	none		148	1c	PerturBase	图4h；原文排除5942个超过二基因的细胞
+Replogle_exp6	genetic_combo	fixed	none		70	1c	PerturBase	组合视图；不要并入exp7或8
+sciplex3_A549	chemical_single	fixed	dose		188	1c	PerturBase	单药；核剂量、母体、对照、重复和板；不要当成骨架留出
+sciplex3_MCF7	chemical_single	fixed	dose		188	1c	PerturBase	单药；与另外两个细胞系有相同干预来源
+sciplex3_K562	chemical_single	fixed	dose		188	1c	PerturBase	单药；cycleCDR存在仅汇总的键
+sciplex3_comb	chemical_combo	fixed	combination		32	1c	CPA tutorial	组合来源与三个单药视图不同；按伴随单项、组合、剂量分开核验

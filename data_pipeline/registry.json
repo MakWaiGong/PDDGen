@@ -50,5 +50,48 @@
       "population_search/protocol.json": "5a5bc04bf273b186a0927919783ca0b0119f2b10e0d4c221d8ed375dc3d85ae7",
       "population_search/public.json": "eda58614097c1a29dbfa607d80b0c9047910b7a6cdc357eb586e1fdab360d46b"
     }
+  },
+  "scperturbench_chemical_v1": {
+    "kind": "release_index",
+    "receipt": "receipt.json",
+    "sha256": "d28935b97f8de19c19d13b52e91b5581d5133b149df2dffcfdb4c467101feaa6",
+    "files": {
+      "fit/sciplex3_A549_1.json": "824965b5dbe4719b66ad11b1a1d06fd6af0093f8f98b149f0d51823ab5a73f0a",
+      "fit/sciplex3_A549_2.json": "811646cfaf711b4dcfbbde8d72901e546fa39d58c3a637f93ab3adb4c3ea4db9",
+      "fit/sciplex3_A549_3.json": "245eebd609304cea23ba366b6a5112d3e17307c9961cff70e1ce18d284856e93",
+      "fit/sciplex3_K562_1.json": "e2b8047a576d14c2074a6cf638ca60bcdd12f0be5452050943e755b34a63bc67",
+      "fit/sciplex3_K562_2.json": "b5fa1637cbcf1abb4a25a4388ebab0933b5cd158bd824909f2293ae05131825e",
+      "fit/sciplex3_K562_3.json": "e1fbe72ec140d5212e72748cd5b9c3a5fcbb669c4970573830dceaae3bcda1b2",
+      "fit/sciplex3_MCF7_1.json": "686c9bbb373fd00df833470109fe825071ed66ce76c9cf412fadc39ff0851c06",
+      "fit/sciplex3_MCF7_2.json": "deaf43ea64b9c741f3e3b5548e28ebd852a85a8d15ceae009bbafe96b99ea886",
+      "fit/sciplex3_MCF7_3.json": "de691661cc3c67c63e2d114217bfbcc4e8b4cb81c6b8380fca3eaebeaddee6b7",
+      "fit/sciplex3_comb_1.json": "09e3e3f09d27f8e3e1af8f8b2d5cdb2cc617b8e206e24cf91bf079d267b047a3",
+      "fit/sciplex3_comb_2.json": "1d011bc16699d645a009aa0da62a9e0a386d4cd0ccd4c6f35f6301ab163e04a7",
+      "fit/sciplex3_comb_3.json": "11492d17b731d411b9eb3368cde5ed36e84b25299282565b30a950ee80c9404f",
+      "private/sciplex3_A549_1.json": "7210a3d94929c9a3f64c4db17321b86af98e45376c8f19e45d08c36f49e1f93b",
+      "private/sciplex3_A549_2.json": "ad5b65f936e7a1db90cddfe585f520ff26d2c5fb7b6057c0addc759b6274d404",
+      "private/sciplex3_A549_3.json": "a56a2309f56bf34282f33677718697181a3a573f38d39d80fc7fa7d04cf31869",
+      "private/sciplex3_K562_1.json": "cf22c3a3f82dd344ffbe46640b57be5712d20d48a888d15303e8896c444d2e93",
+      "private/sciplex3_K562_2.json": "7721d50bcb0c989508d9832af856d253bd946c3bf9b53d99bd6959ee41438d8a",
+      "private/sciplex3_K562_3.json": "82dd961df92a25d09e03b270cfbb0dfae735cf78a413844bdba274b07a2a34d9",
+      "private/sciplex3_MCF7_1.json": "2107c9e69e3d8136a3c037547ffac530f830033f11cadec3c093e97f7e3b2a17",
+      "private/sciplex3_MCF7_2.json": "9edc54a04c67cf6e6105e2c6f07265eb9cd8493ced86fcde4bb313146348abf0",
+      "private/sciplex3_MCF7_3.json": "51e833e9055f3a854f187fb03bb3b8971b53676d4df29fb4c090e8dc6496e631",
+      "private/sciplex3_comb_1.json": "ed84d90fc43ed9c6e152837b48a3acabc374221b7e77cd21e8e5d4379f15113f",
+      "private/sciplex3_comb_2.json": "dc7db4e5ad033a86a395663b708eaa47123c86748164772ee25906fb99b4b85a",
+      "private/sciplex3_comb_3.json": "ec83e9bc25265ace58c37c1528e823a0be6437411282b3d42717536756502cc2",
+      "public/sciplex3_A549_1.json": "972409dcc025c98a84047083805d0e94036a4d77d3e6240997f94786e37802ee",
+      "public/sciplex3_A549_2.json": "21d31878950662d051ed0c766ff6943b9ed7a859951f37c4181b6de4eba8cb72",
+      "public/sciplex3_A549_3.json": "33c7152023a221179130d1c9020ce2dcdec3d4ee336f1413bab02dda969a8036",
+      "public/sciplex3_K562_1.json": "6b86482c75b7b1766c8f0fc271e03718c02b15d4f3fee31dc5ae06a6f3a26eae",
+      "public/sciplex3_K562_2.json": "45b777cdadc8954ad9609229d79ac64f05679356669882d6e4bf91ff3e1274ae",
+      "public/sciplex3_K562_3.json": "562127580ea785d55514fab349c9ea0bfcb2bae60e83ef8586c4bb2a16a938da",
+      "public/sciplex3_MCF7_1.json": "158739561af8f5eec598894a36265fda17c6cc573d54d759139ef857ea97d6f4",
+      "public/sciplex3_MCF7_2.json": "44d9a4bd3894c2e5d89bd8b5cdee925ed2a793614610feb10f7338f2ad94c4cf",
+      "public/sciplex3_MCF7_3.json": "6390dc2e845df6425c32a9b68e025bbd5c389428e19e4a0bf191200a896d7872",
+      "public/sciplex3_comb_1.json": "7c06a0bd85bb5a1fd0e5cce62b04439507553197a99cd417fc0984ded2fe3965",
+      "public/sciplex3_comb_2.json": "40b63ffe988dc738a7dadb0bc05ba8ec9f9d5bb089809a482967878411507e45",
+      "public/sciplex3_comb_3.json": "b932173072642e1a979d1e75ff70cb7cb742ee5f901842f049ce871d1de399ed"
+    }
   }
 }

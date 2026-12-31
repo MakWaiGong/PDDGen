@@ -1,0 +1,14 @@
+level,formula,checked,match
+100,inverse_minmax_mse,5844,5844
+100,inverse_minmax_edistance,5844,5844
+100,inverse_minmax_sym_kldiv,5844,5844
+100,inverse_minmax_wasserstein,5844,5844
+100,pearson_distance_vs_positive_part,8904,8904
+100,pearson_distance_vs_signed,8904,6901
+100,pearson_distance_vs_one_minus_cor,8904,3
+5000,inverse_minmax_mse,5844,5844
+5000,inverse_minmax_edistance,5844,5844
+5000,inverse_minmax_sym_kldiv,5844,5844
+5000,pearson_distance_vs_positive_part,8904,8904
+5000,pearson_distance_vs_signed,8904,7168
+5000,pearson_distance_vs_one_minus_cor,8904,0

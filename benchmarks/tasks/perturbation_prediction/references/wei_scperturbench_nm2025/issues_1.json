@@ -1,0 +1,12 @@
+{
+  "number": 1,
+  "title": "How to reproduce CPA results?",
+  "html_url": "https://github.com/bm2-lab/scPerturBench/issues/1",
+  "state": "open",
+  "created_at": "2026-01-02T12:50:16Z",
+  "updated_at": "2026-10-21T03:40:08Z",
+  "comments": 7,
+  "scope": "遗传 CPA 复现讨论，按下方评论索引查证。撤用范围以主仓作者公告为准，不扩展到化学 CPA。",
+  "comment_index": "issues_1_comments.json",
+  "source_sha256": "9dca9853e37f64b348390d80ce337786c6f007f5e366afbf515b8295e161b5aa"
+}

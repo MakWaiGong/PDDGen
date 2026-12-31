@@ -2,12 +2,12 @@
   "drug-blind": {
     "topic": "公开整药留出", "status": "historical", "entry": "scripts/drug_blind.py",
     "config": "drug_blind.json", "data": ["drug_blind_v1"], "methods": ["pddgen"],
-    "tasks": ["perturbation_prediction"], "runs": ["drug_blind_v1"]
+    "tasks": [], "scope": "只保留冻结实验及其收据，不作为现行评测", "runs": ["drug_blind_v1"]
   },
   "sciplex": {
     "topic": "骨架留出与开发集评价", "status": "development", "entry": "scripts/pddgen.py",
     "config": "sciplex_scaffold.json", "data": ["sciplex_v1", "sciplex_views_v2"], "methods": ["pddgen", "ridge"],
-    "tasks": ["perturbation_prediction", "phenotype_retrieval", "conditional_generation", "population_search"], "runs": ["sciplex_v2"]
+    "tasks": ["phenotype_retrieval", "conditional_generation", "population_search"], "runs": ["sciplex_v2"]
   },
   "hcc": {
     "topic": "单疾病汇总案例", "status": "case", "entry": "scripts/hcc_case.py",
@@ -17,7 +17,7 @@
   "r1": {
     "topic": "响应函数研究", "status": "development", "entry": "scripts/response_sciplex.py",
     "config": "response_sciplex.json", "data": ["sciplex_v1"], "methods": ["pddgen"],
-    "tasks": ["perturbation_prediction", "phenotype_retrieval", "conditional_generation"], "runs": ["response_sciplex_r1"]
+    "tasks": ["phenotype_retrieval", "conditional_generation"], "runs": ["response_sciplex_r1"]
   },
   "r2": {
     "topic": "结构覆盖诊断", "status": "diagnostic", "entry": "scripts/coverage_search.py",
@@ -32,13 +32,13 @@
   "r3-benchmark": {
     "topic": "原预算开发集比较", "status": "development", "entry": "scripts/benchmark_r3.py",
     "config": "search_r3.json", "data": ["sciplex_views_v2", "hcc_external_v1"], "methods": ["pddgen", "ridge"],
-    "tasks": ["perturbation_prediction", "phenotype_retrieval", "conditional_generation", "population_search", "disease_screening"],
+    "tasks": ["phenotype_retrieval", "conditional_generation", "population_search", "disease_screening"],
     "scope": "开发集与单签名案例；独立回归只复算 T2 的 M5 与 Ridge",
     "runs": ["benchmark_new_r3"], "replay": "experiments/phenotype_retrieval/r3.json"
   },
   "r4": {
-    "topic": "响应与排序成对比较", "status": "development", "entry": "experiments/ranking_studies/driver.py",
+    "topic": "响应与排序成对比较", "scope": "响应向量仅用于实验内部，不计入现行 T1", "status": "development", "entry": "experiments/ranking_studies/driver.py",
     "config": "ranking_r4.json", "data": ["sciplex_v1", "sciplex_views_v2"], "methods": ["pddgen", "ridge"],
-    "tasks": ["perturbation_prediction", "phenotype_retrieval"], "runs": [], "requires_runs": ["response_sciplex_r1", "sciplex_v2"]
+    "tasks": ["phenotype_retrieval"], "runs": [], "requires_runs": ["response_sciplex_r1", "sciplex_v2"]
   }
 }

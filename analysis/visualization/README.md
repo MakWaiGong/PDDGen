@@ -10,7 +10,7 @@
 
 | 任务（链接到第 07 节） | 优先展示 | 需要提前保存或核实 |
 |---|---|---|
-| [T1 扰动响应预测](../../benchmarks/tasks/perturbation_prediction/README.md#07-表征与绘图) | 预测与实测变化散点、误差分布、板内中心化前后对比 | 同一面板的配对变化量、留出折、母体及真实板标识；对照向量分块不能标成物理板 |
+| [T1 化学扰动响应预测](../../benchmarks/tasks/perturbation_prediction/README.md#07-表征与绘图) | 单药按背景汇总、组合单列；资源、稳健性和强度关联按输入条件绘制 | 发布视图和划分、各指标可评分母、预测粒度、资源及扰动记录；模拟提交明确标注 |
 | [T2 表型分子检索](../../benchmarks/tasks/phenotype_retrieval/README.md#07-表征与绘图) | Top-K 实测余弦与覆盖率、排名并列、按骨架的配对差值 | 固定候选库、排序和排除记录、各 K 的评测结果；缺测不递补 |
 | [T3 表型条件生成](../../benchmarks/tasks/conditional_generation/README.md#07-表征与绘图) | 真提示与错配提示的配对增量、两臂分子网格、失败构成 | 查询与错配 ID、种子、两臂原始尝试和适用域；结构质量与功能增量分开 |
 | [T4 疾病筛选](../../benchmarks/tasks/disease_screening/README.md#07-表征与绘图) | 全库与排重库的富集曲线、活力分层、前 K 阳性率 | 各库基率与分母、标签覆盖、截点并列和预先指定的 K |

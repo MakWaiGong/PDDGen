@@ -1,0 +1,8 @@
+panel_inferred_from_filename	slot	plot_name	lines	value_column	script_rank_column	table_related_column_not_equivalent	direct_input_compatible	reason	source_url
+4a	1	all	14-15	ac_score	Rank_all_final	Rank|ac_rank	no	missing script rank column; no alternate mapping assumed	https://github.com/bm2-lab/scPerturBench/blob/6e24e7a9827e55d4567d2139427be9af0d1e7a6c/plot_4a.r
+4a	2	mse	17-18	mse_score	Rank_mse_fianl	Rank_mse	no	missing script rank column; fianl is literal	https://github.com/bm2-lab/scPerturBench/blob/6e24e7a9827e55d4567d2139427be9af0d1e7a6c/plot_4a.r
+4a	3	PCC	19-20	cor	Rank_pcc_fianl	Rank_pcc	no	missing script rank column; fianl is literal	https://github.com/bm2-lab/scPerturBench/blob/6e24e7a9827e55d4567d2139427be9af0d1e7a6c/plot_4a.r
+4a	4	edis	21-22	edistance_score	Rank_edistance_fianl	Rank_edistance	no	missing script rank column; fianl is literal	https://github.com/bm2-lab/scPerturBench/blob/6e24e7a9827e55d4567d2139427be9af0d1e7a6c/plot_4a.r
+4a	5	DEG	24-25	DEG_score	Rank_deg_fianl	Rank_deg	no	missing script rank column; fianl is literal	https://github.com/bm2-lab/scPerturBench/blob/6e24e7a9827e55d4567d2139427be9af0d1e7a6c/plot_4a.r
+4a	6	was	26-27	was_score	Rank_was_final	Rank_was	no	missing script rank column; no alternate mapping assumed	https://github.com/bm2-lab/scPerturBench/blob/6e24e7a9827e55d4567d2139427be9af0d1e7a6c/plot_4a.r
+4a	7	sym	28-29	sym_score	Rank_sym_final	Rank_sym	no	missing script rank column; no alternate mapping assumed	https://github.com/bm2-lab/scPerturBench/blob/6e24e7a9827e55d4567d2139427be9af0d1e7a6c/plot_4a.r

@@ -1,0 +1,3 @@
+paper_id,doi,paper_version,task_figure,panel_part,source,pdf_page,setting,dataset,method,field,value,unit,scope,status,evidence_type,model_score,rank_eligible,source_row
+wei_scperturbench_nm2025,10.1038/s41592-025-02980-0,version_of_record,PP-F24,right,Fig.5e,11,chemical_single,sciplex3_A549,aggregate,strength_vs_MSE_r,0.55,correlation,Pearson,paper_plot_label,reported_diagnostic,false,false,32
+wei_scperturbench_nm2025,10.1038/s41592-025-02980-0,version_of_record,PP-F24,right,Fig.5e,11,chemical_single,sciplex3_A549,aggregate,strength_vs_MSE_p,9.95e-25,p,two-sided unadjusted,paper_plot_label,reported_diagnostic,false,false,33

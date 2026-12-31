@@ -1,0 +1,56 @@
+{
+  "metric_version": "pddgen_t1_chemical_v1",
+  "metric_source": "project",
+  "primary": "delta_pcc",
+  "score_arguments": {
+    "top": 100,
+    "de": "welch"
+  },
+  "metrics": {
+    "delta_pcc": {
+      "direction": "max",
+      "definition": "signed T1 Pearson on paired deltas; no clipping; constants null"
+    },
+    "mse": {
+      "direction": "min",
+      "definition": "MSE of expression centroids on evaluator-selected axis"
+    },
+    "energy_l2": {
+      "direction": "min",
+      "definition": "2 E||X-Y|| minus both within-group L2 means, including diagonals"
+    },
+    "kl_sym_log2": {
+      "direction": "min",
+      "definition": "sum both Gaussian KL directions per gene; population std + 1e-8; average then log2(1+round4)"
+    },
+    "w1_unregularized": {
+      "direction": "min",
+      "definition": "uniform empirical W1 / Euclidean ground cost; assignment for equal sizes, LP for unequal sizes up to 16384 pairs, otherwise null; not OTT"
+    },
+    "common_degs_rebuilt": {
+      "direction": "max",
+      "definition": "absolute Welch statistic vs control on both full axes; ties by frozen gene order; top-100 overlap divided by 100"
+    }
+  },
+  "policy": {
+    "truth_ranking": "recompute_private_welch_only",
+    "nonfinite": "reject",
+    "cell_sample_cap": 2000,
+    "cell_sample_seed": 42,
+    "mean_or_delta_only": [
+      "mse",
+      "delta_pcc"
+    ],
+    "cross_method_inputs": "same release, split, truth, controls, genes, preprocessing, query set and information budget",
+    "missing": "preserve denominators, no imputation, suppress incomplete metric estimates",
+    "joint_ranking_requires_original_predictions_rescored": true,
+    "historical_values": "reference_only_no_joint_ranking",
+    "cell_sample_order": [
+      "observed",
+      "control",
+      "predicted"
+    ],
+    "cell_sample_rng": "numpy.random.RandomState(42); without replacement only above cap",
+    "insufficient_welch_support": "null without a private top-100 axis"
+  }
+}

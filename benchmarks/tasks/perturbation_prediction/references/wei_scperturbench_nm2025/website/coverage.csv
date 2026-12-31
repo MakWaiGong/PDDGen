@@ -1,0 +1,17 @@
+task,DEG,datasets_in_level,dataset_ops,cases,raw_metrics,score_rows,score_or_rank_cells,summary_rows,no_raw_case,no_raw_all_component_scores_zero,verified_component_ranks,rank_discrepancy,rank_above_n_methods,excluded_CPA_raw_metrics,excluded_CPA_score_rows,checked_cor,mismatch_cor,checked_edistance_score,mismatch_edistance_score,checked_mse_score,mismatch_mse_score,checked_was_score,mismatch_was_score,checked_sym_score,mismatch_sym_score
+Cellular_context_iid,100,12,217,3038,15190,3038,45570,3360,0,0,18228,0,0,0,0,3038,65,3038,76,3038,100,3038,172,3038,89
+Cellular_context_iid,5000,12,217,3038,12152,3038,33418,2520,0,0,12152,0,0,0,0,3038,63,3038,50,3038,122,0,0,3038,159
+Cellular_context_iid,20,12,217,3038,15190,0,0,840,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Cellular_context_iid,50,12,217,3038,15190,0,0,840,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Cellular_context_ood,100,12,217,3036,15180,3036,45540,3360,0,0,18216,0,0,0,0,3036,0,3036,0,3036,0,3036,0,3036,0
+Cellular_context_ood,5000,12,217,3038,12144,3038,33418,2520,2,2,12152,0,0,0,0,3036,4,3036,0,3036,0,0,0,3036,0
+Cellular_context_ood,20,12,217,3036,15180,0,0,840,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Cellular_context_ood,50,12,217,3036,15180,0,0,840,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Chemical_perturbation,100,4,1067,9426,44520,9426,141390,660,522,152,56556,725,725,0,0,8904,0,8904,0,8904,0,8904,0,8904,0
+Chemical_perturbation,5000,4,1067,9426,35616,9426,103686,495,522,152,37704,0,0,0,0,8904,0,8904,0,8904,0,0,0,8904,0
+Chemical_perturbation,20,4,1067,8904,35616,0,0,132,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Chemical_perturbation,50,4,1067,8904,35616,0,0,132,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Genetic_perturbation,100,13,2835,42525,203570,42525,637875,3890,1811,1811,255150,64,64,14175,2835,40714,0,40714,0,40714,0,40714,0,40714,0
+Genetic_perturbation,5000,13,2835,42525,162856,42525,467775,2917,1811,1811,170100,0,0,11340,2835,40714,0,40714,0,40714,0,0,0,40714,0
+Genetic_perturbation,20,13,2835,40714,162856,0,0,772,0,0,0,0,0,11340,0,0,0,0,0,0,0,0,0,0,0
+Genetic_perturbation,50,13,2835,40714,162856,0,0,772,0,0,0,0,0,11340,0,0,0,0,0,0,0,0,0,0,0

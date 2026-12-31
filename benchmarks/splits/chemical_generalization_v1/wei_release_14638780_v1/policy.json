@@ -1,0 +1,42 @@
+{
+  "source": "release_provided",
+  "version": "wei_release_14638780_v1",
+  "exact_author_run_membership_proven": false,
+  "key_evidence": "chemical_splits.csv",
+  "single": {
+    "datasets": [
+      "sciplex3_A549",
+      "sciplex3_K562",
+      "sciplex3_MCF7"
+    ],
+    "columns": [
+      1,
+      2,
+      3
+    ],
+    "evaluation_role": "ood",
+    "keys_per_dataset": [
+      36,
+      148,
+      152
+    ]
+  },
+  "combo": {
+    "datasets": [
+      "sciplex3_comb"
+    ],
+    "columns": [
+      4,
+      5,
+      6
+    ],
+    "evaluation_role": "test",
+    "keys_per_dataset": [
+      22,
+      20,
+      17
+    ]
+  },
+  "test_key_count": 1067,
+  "repartitioned": false
+}

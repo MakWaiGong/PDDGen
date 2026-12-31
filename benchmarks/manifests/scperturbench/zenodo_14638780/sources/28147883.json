@@ -1,0 +1,38 @@
+{
+  "source_file_sha256": "50eab2db1c34448e2a26840be77731467c20751cf06001d9f7322e46f1a6ab91",
+  "id": 28147883,
+  "title": "Perturbation generalization datasets",
+  "doi": "10.6084/m9.figshare.28147883.v1",
+  "license": {
+    "value": null,
+    "name": null,
+    "url": null
+  },
+  "scope": "four chemical files only",
+  "files": [
+    {
+      "name": "sciplex3_A549.h5ad.gz",
+      "size": 94199460,
+      "computed_md5": "6dcf553e0e2026f0945fa2c36e49edca",
+      "supplied_md5": "6dcf553e0e2026f0945fa2c36e49edca"
+    },
+    {
+      "name": "sciplex3_comb.h5ad.gz",
+      "size": 129209924,
+      "computed_md5": "e0414e642556288fc9e9a296cfab02bf",
+      "supplied_md5": "e0414e642556288fc9e9a296cfab02bf"
+    },
+    {
+      "name": "sciplex3_MCF7.h5ad.gz",
+      "size": 285527507,
+      "computed_md5": "483880c52a5467e50f453fae95724187",
+      "supplied_md5": "483880c52a5467e50f453fae95724187"
+    },
+    {
+      "name": "sciplex3_K562.h5ad.gz",
+      "size": 190065214,
+      "computed_md5": "25b87b79840d8213a17e563964cef563",
+      "supplied_md5": "25b87b79840d8213a17e563964cef563"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "sha": "6e24e7a9827e55d4567d2139427be9af0d1e7a6c",
+  "html_url": "https://github.com/bm2-lab/scPerturBench/commit/6e24e7a9827e55d4567d2139427be9af0d1e7a6c",
+  "url": "https://api.github.com/repos/bm2-lab/scPerturBench/commits/6e24e7a9827e55d4567d2139427be9af0d1e7a6c",
+  "stats": {
+    "total": 2,
+    "additions": 1,
+    "deletions": 1
+  },
+  "commit": {
+    "message": "Update README.md",
+    "tree": {
+      "sha": "5f765fa34cf3400d495c6044ad803dd8766c8bf7",
+      "url": "https://api.github.com/repos/bm2-lab/scPerturBench/git/trees/5f765fa34cf3400d495c6044ad803dd8766c8bf7"
+    }
+  },
+  "committer_utc": "2026-05-06T13:31:58Z",
+  "parents": [
+    {
+      "sha": "edb20a2f66062a7cb7c3ddb44bc5742bfaaa6ba4",
+      "html_url": "https://github.com/bm2-lab/scPerturBench/commit/edb20a2f66062a7cb7c3ddb44bc5742bfaaa6ba4"
+    }
+  ],
+  "files": [
+    {
+      "filename": "README.md",
+      "sha": "21c3c41abd0ebf8e2525c16d64e5e78e0c846084",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2
+    }
+  ]
+}

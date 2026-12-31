@@ -1,0 +1,4 @@
+seed,web_rows,main_rows,missing_from_main_genetic_CPA,main_only,matched_non_CPA,literal_value_changes,numeric_value_changes,numeric_changes_metric,max_abs_delta,CPA_comparison_status
+1,234277,217991,16286,0,217991,51670,50950,sym_kldiv,4.9997E-9,EXCLUDE_genetic_CPA
+2,227443,211599,15844,0,211599,50204,49471,sym_kldiv,4.9999E-9,EXCLUDE_genetic_CPA
+3,230418,214353,16065,0,214353,50747,50071,sym_kldiv,4.9996E-9,EXCLUDE_genetic_CPA

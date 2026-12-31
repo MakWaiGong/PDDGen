@@ -1,5 +1,8 @@
 {
-  "perturbation_prediction": {"id": "T1", "primary": "delta_pcc", "when_embedding": "embedding_mse"},
+  "perturbation_prediction": {
+    "id": "T1", "protocol": "chemical_generalization_v1", "entry": "evaluation.chemical_response",
+    "product": "scperturbench_chemical_v1", "primary": "delta_pcc", "status": "offline_development", "rankable": false
+  },
   "phenotype_retrieval": {"id": "T2", "primary": "measured_cosine_at_k", "when_original_diagnostic": "original_hit_at_k"},
   "conditional_generation": {"id": "T3", "primary": "conditional_gain"},
   "disease_screening": {"id": "T4", "primary": "enrichment_at_k"},

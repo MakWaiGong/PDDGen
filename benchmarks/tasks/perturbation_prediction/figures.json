@@ -1,0 +1,77 @@
+{
+  "task": "perturbation_prediction",
+  "protocol": "chemical_generalization_v1",
+  "revision": "chemical-1",
+  "source_index": "references/wei_scperturbench_nm2025/figures.json",
+  "scope": "chemical; sealed inputs only; no model ranking",
+  "output": [
+    "png",
+    "svg",
+    "data.csv",
+    "receipt.json"
+  ],
+  "definitions": [
+    {
+      "id": "PP-F05",
+      "source_panels": [
+        "Fig.5a"
+      ],
+      "title": "单药三个细胞系的准确性",
+      "required_inputs": [
+        "per-query metrics and denominators"
+      ],
+      "aggregation": "equal dataset means and SEM",
+      "verified": "historical_accuracy_only",
+      "implemented": true
+    },
+    {
+      "id": "PP-F23",
+      "source_panels": [
+        "Fig.5b"
+      ],
+      "title": "组合视图的准确性",
+      "required_inputs": [
+        "per-query metrics and denominators"
+      ],
+      "aggregation": "one dataset, no cross-dataset SEM",
+      "verified": "historical_accuracy_only",
+      "implemented": true
+    },
+    {
+      "id": "PP-F10",
+      "source_panels": [
+        "Fig.5c"
+      ],
+      "title": "计算扩展性",
+      "required_inputs": [
+        "hardware, status, minutes and CPU GB at 5000, 20000, 50000 and 150000 cells"
+      ],
+      "verified": "synthetic_only",
+      "implemented": true
+    },
+    {
+      "id": "PP-F09",
+      "source_panels": [
+        "Fig.5d"
+      ],
+      "title": "技术噪声与掉零敏感性",
+      "required_inputs": [
+        "noise and sparsity; MSE and signed PCC at 0, 0.1, 0.3, 0.5, 0.7 and 0.9"
+      ],
+      "verified": "synthetic_only",
+      "implemented": true
+    },
+    {
+      "id": "PP-F24",
+      "source_panels": [
+        "Fig.5e right"
+      ],
+      "title": "A549 效应强度与误差",
+      "required_inputs": [
+        "evaluator-owned A549 strength and MSE for the same keys"
+      ],
+      "verified": "synthetic_only",
+      "implemented": true
+    }
+  ]
+}

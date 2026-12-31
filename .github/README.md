@@ -57,7 +57,7 @@ PDDGen 用转录响应和实验背景定义研究问题，将**方法给出的�
 
 | 想回答的问题 | 任务文档 |
 |---|---|
-| 分子如何改变细胞状态？能否按响应找出其他分子？ | [T1 响应预测](../benchmarks/tasks/perturbation_prediction/README.md) · [T2 固定库检索](../benchmarks/tasks/phenotype_retrieval/README.md) |
+| 分子如何改变细胞状态？能否按响应找出其他分子？ | [T1 化学条件泛化：单药与组合](../benchmarks/tasks/perturbation_prediction/README.md) · [T2 固定库检索](../benchmarks/tasks/phenotype_retrieval/README.md) |
 | 生成器是否使用表型提示？搜索是否找到更多实测命中骨架？ | [T3 条件生成](../benchmarks/tasks/conditional_generation/README.md) · [T6 多种群搜索](../benchmarks/tasks/population_search/README.md) |
 | 疾病目标能否用于筛选已知分子或生成新分子？ | [T4 疾病筛选](../benchmarks/tasks/disease_screening/README.md) · [T5 疾病生成](../benchmarks/tasks/disease_generation/README.md) |
 | 不指定目标时，分子是否合法、新颖并接近参考分布？ | [Molecular Generation Quality（分子生成质量评测）](../benchmarks/tasks/molecular_generation_quality/README.md) · 已建档，未注册计分器 |
@@ -130,7 +130,7 @@ for name, comparison in report['results'].items():
 
 ## 从实验预检到结果复核
 
-R4 用同一套训练流程评测 **T1 响应预测** 和 **T2 表型检索**。以下命令只查询，不训练、不下载：
+R4 的响应向量只供开发实验对照，不属于当前 [T1 化学条件泛化](../benchmarks/tasks/perturbation_prediction/README.md)；T2 检索另按其协议核验。以下命令只查询，不训练、不下载：
 
 ```bash
 python3 -B -S -m api tasks phenotype_retrieval

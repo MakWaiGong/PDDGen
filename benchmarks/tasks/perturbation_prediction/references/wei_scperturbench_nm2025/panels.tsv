@@ -1,0 +1,54 @@
+panel	pdf_page	task_figure	view	unit_or_stratum	required_evidence	insertion_and_limit	source_candidate_id	t1_scope	check_status
+Fig.1a	3		基准流程与交集示意	两类泛化、方法适用性、准确性/鲁棒性/扩展性	场景、能力标签、可用指标、模拟实验表	增列待测模型；区分仅输出均值和可生成分布，不能改写原始27法	PP-F01	index_only	not_adopted
+Fig.1b	3		上下文数据表与内嵌条	12个背景视图；5多条件、7单条件	原图背景类别、背景数、条件数；另列文件实际观测	数据固定，不随模型改；含对照的条件标签不是有效测试数	PP-F02	index_only	not_adopted
+Fig.1c	3		扰动数据表与内嵌条	17个视图；遗传9单4组、化学3单1组	类型、组合标志、论文计数和实物计数	数据固定；组合数据内仍可能含单项	PP-F03	index_only	not_adopted
+Fig.2a	5		IID/OOD留出示意	背景×已知扰动；训练、验证、测试、可见对照	逐细胞角色、背景、目标处理可见性	固定划分；把可见对照与已见处理分开画	PP-F04	index_only	not_adopted
+Fig.2b	5		综合条点矩阵、名次色阶与资源标签	OOD 14方法×12数据集，数据集等权，均值±SEM	语言/GPU、六分项、名次、噪声与稀疏下MSE/PCC变异系数、分钟与CPU内存	重算参评池名次；缺鲁棒性与资源中间表不能只靠分表还原	PP-F05	index_only	not_adopted
+Fig.2c	5		分组条形矩阵、排名色阶和条件色带	OOD 每数据集×方法，单/多条件分组	逐背景×扰动PCC-delta，符号和失败标记	并列新模型；复原负数处理及图中截取范围，不能把负数直接归零	PP-F06	index_only	not_adopted
+Fig.2d	5		轮廓系数柱图	Afriat、TCDD；细胞类型、扰动、时间点或剂量分组	相同的输入坐标、聚类标签、距离与采样	数据诊断不替换模型；特征空间尚待源表确认	PP-F07	index_only	not_adopted
+Fig.2e	5		有无协变量成对柱图	biolord；crossSpecies/Afriat/McFarland/TCDD/sciplex3，4/4/42/6/27次预测	配对条件、全六指标，均值±SEM	保留原方法，对自研模型另做有/无时间剂量的重训对照	PP-F08	index_only	not_adopted
+Fig.2f	5		scDisInFact协变量柱图	同2e，4/4/42/6/27次预测	两臂重训逐查询结果、相同预算	不把不可用协变量当作零增益	PP-F08	index_only	not_adopted
+Fig.2g	5		技术干扰折线四联	背景场景，14方法；强度0/0.1/0.3/0.5/0.7/0.9	噪声或稀疏度、MSE、PCC-delta、模拟母集和种子	仅替换预测器；需模拟母集、干扰施加阶段与重训记录	PP-F09	index_only	not_adopted
+Fig.2h	5		资源曲线四联	固定1扰动，细胞1k/5k/10k/50k；固定10k细胞，扰动1/3/9	时间min、CPU内存GB、资源采样口径、失败	同硬件重测；显存另记，不能代替CPU内存	PP-F10	index_only	not_adopted
+Fig.3a	7		IID/OOD分组柱图	14方法；图注217次预测，均值±SEM	匹配背景×扰动键、MSE、PCC-delta、失败	分表OOD仅3036行，按方法报实际n，不能假设全齐	PP-F11	index_only	not_adopted
+Fig.3b	7		CrossPatient分面点箱图	14方法；图注10次预测，MSE	两设置同键；中位数/Q1/Q3/1.5 IQR	历史缺键需标明；不能按ID自动配对细胞	PP-F12	index_only	not_adopted
+Fig.3c	7		异质性散点、回归线和95%区间	12集，每点为数据集内一个测试背景	测试与最近训练背景对照E-distance、MSE、PCC-delta；Spearman，双侧t检验	保留散点及原聚合，另列自研；与ED4检验名称不一致	PP-F13	index_only	not_adopted
+Fig.3d	7		带层次树的背景相似度热图	kangCrossCell、Haber，行列为背景	Pearson相关矩阵、训练/测试色条、距离与聚类顺序	固定选样；不可用3c的最小E-distance替代矩阵	PP-F14	index_only	not_adopted
+Fig.3e	7		逐步添背景散点	kangCrossCell、Haber；添加一步为一个观测	新增背景不相似度、PCC-delta改善、添加顺序、95%区间、Pearson、双侧t	须重训；未校正多重比较；原选择顺序待补	PP-F15	index_only	not_adopted
+Fig.3f	7		逐步添背景散点	同3e，纵轴MSE	添加前后MSE与方向、相关、区间和检验	图注共用PCC变化文字而图轴为MSE；保留原始前后值，改善符号待核	PP-F15	index_only	not_adopted
+Fig.3g	7		背景场景选法决策树	协变量、剂量、均值/分布、时间效率	原建议与实证条件；自研适用性	原树作为文献证据，未通过全部适用对照不改推荐	PP-F16	index_only	not_adopted
+Fig.4a	9		单遗传综合条点矩阵	15方法×9数据集，均值±SEM	六指标、语言/GPU、噪声/稀疏CV、时间和内存	原版CPA仅历史，scFoundation缺鲁棒性；plot_4a.r缺排名中间列	PP-F05	index_only	not_adopted
+Fig.4b	9		双数据集分面箱图	Replogle_RPE1essential 798、K562essential 969次预测；14法	MSE、PCC-delta；四分位数和1.5 IQR	原图scFoundation OOM；遗传CPA公告后不可用，重评单列	PP-F17	index_only	not_adopted
+Fig.4c	9		相对基线优势散点	两essential集；每点为测试扰动	训练测试扰动差异、MSE(CPA)−MSE(trainMean)、Pearson、95%区间及双侧t	历史CPA禁用；改作ours−trainMean且重新标注；原未校正多重比较	PP-F18	index_only	not_adopted
+Fig.4d	9		组合遗传综合点箱矩阵	15方法×4数据集；中位数与1.5 IQR	四集六分项、总分、seen层标识、缺失与排序	原CPA只留历史；不能将四集的所有行都当成双基因	PP-F19	index_only	not_adopted
+Fig.4e	9		互作分型双向误差棒	Norman additive，15方法	每类MSE横轴、PCC-delta纵轴，均值±SEM、类别表	保留linearModel与trainMean；互作注释由评价端持有	PP-F20	index_only	not_adopted
+Fig.4f	9		互作分型三联误差棒	Norman potentiation、epistasis、redundant，15方法	同4e；其余亚型见补图25的待核范围	不沿用已撤用的CPA优势，缺类别标注不计算	PP-F20	index_only	not_adopted
+Fig.4g	9		组合可见度柱图	4套组合遗传，combo-seen0/1/2；15方法	训练单项成员、组合ID、分层均值、分母、MSE与PCC-delta	需GEARS原成员清单；0/1/2是已见单项数，不是seed	PP-F21	index_only	not_adopted
+Fig.4h	9		Schmidt分组柱与差值	三种可见度；scGPT对trainMean	同层均值、差值及方向；原图标注另存	保留trainMean与scGPT并增自研；不能从总榜推算分层	PP-F22	index_only	not_adopted
+Fig.4i	9		遗传资源曲线	固定50个扰动，细胞5k/20k/50k/150k	时间、CPU内存、OOM点与停止状态	同硬件重测；原图有scFoundation OOM标记，不能以零补齐	PP-F10	index_only	not_adopted
+Fig.4j	9		噪声/掉零四联	遗传，0/0.1/0.3/0.5/0.7/0.9	技术干扰、MSE、PCC-delta和种子	原图注称scFoundation未测，不替代或补值	PP-F09	index_only	not_adopted
+Fig.5a	11	PP-F05	化学单药综合矩阵	9方法×3数据集；均值±SEM	六分项、鲁棒性CV、时间与内存、预训练信息	保留chemCPA；单列额外预训练及PRnet划分风险	PP-F05	chemical	historical_accuracy_only
+Fig.5b	11	PP-F23	化学组合综合条图	6方法，sciplex3_comb一个数据集	六分项、总分、处理键与方法覆盖率	保留baseReg、化学CPA；论文结论为baseReg六项胜CPA，不是六项都胜所有方法	PP-F23	chemical	historical_accuracy_only
+Fig.5c	11	PP-F10	化学资源双曲线	细胞5k/20k/50k/150k；9方法	时间、CPU内存、失败和硬件	需单独运行轨迹，不能用汇总点替代；勿移用4i的50扰动	PP-F10	chemical	synthetic_only
+Fig.5d	11	PP-F09	化学技术干扰四联	9方法，0/0.1/0.3/0.5/0.7/0.9	MSE、PCC-delta、噪声、稀疏度、母集	两种干扰分开，不能解释为生物变异	PP-F09	chemical	synthetic_only
+Fig.5e	11	PP-F24	强度与误差回归散点	Replogle_RPE1essential、sciplex3_A549	横轴对照与实测E-distance，纵轴MSE；Pearson、95%区间和双侧t	仅评价端算强度；其余误差见补图15–17引用，未校正多重比较	PP-F24	chemical_right_only	synthetic_only
+Fig.5f	11		差异基因找回数柱图	baseMLP，9个遗传单扰动集，Top100	每查询预测与真实集合交集计数、聚合与排序	保留baseMLP并增自研；不拿百分比直接当数量，文字与表差异需对源表	PP-F25	index_only	not_adopted
+Fig.5g	11		扰动选法决策树	遗传/化学、单/组合、数据量	原树、方法适用性与更正公告	保留原树并加禁用提示；不可把历史CPA当现行推荐	PP-F16	index_only	not_adopted
+ED1a	19		13指标聚类相关热图	kangCrossCell	同一方法集合的13列值，Spearman矩阵和树	需额外指标，六列不足	PP-F26	index_only	not_adopted
+ED1b	19		13指标聚类相关热图	Haber	同ED1a	按集独立求相关，不能共用其他数据的相关矩阵	PP-F26	index_only	not_adopted
+ED1c	19		13指标聚类相关热图	Replogle_RPE1essential	同ED1a	旧CPA禁用、OOM不填零，重算参考池另版	PP-F26	index_only	not_adopted
+ED1d	19		13指标聚类相关热图	Replogle_K562essential	同ED1a	同ED1c	PP-F26	index_only	not_adopted
+ED2a	20		12组OLS方差分解堆叠柱	12个背景集，各6指标	背景、方法、残差；除kangCrossCell、crossSpecies、kangCrossPatient、TCDD外另加扰动	固定设计矩阵、平方和类型和残差；新增方法需重拟合	PP-F27	index_only	not_adopted
+ED3a	21		多条件方差解释比例	crossSpecies，时间	背景、方法、时间和残差	限显式使用协变量的适用方法；不加单一扰动项	PP-F28	index_only	not_adopted
+ED3b	21		多条件方差解释比例	Afriat，时间	背景、方法、扰动、时间和残差	适用方法清单待核	PP-F28	index_only	not_adopted
+ED3c	21		多条件方差解释比例	McFarland，时间	同ED3b	不能把整合时间的op误当分时观测	PP-F28	index_only	not_adopted
+ED3d	21		多条件方差解释比例	TCDD，剂量	背景、方法、剂量和残差	不加单一扰动项	PP-F28	index_only	not_adopted
+ED3e	21		多条件方差解释比例	sciplex3，剂量	背景、方法、扰动、剂量和残差	用剂量级结果，不能仅用27个聚合键	PP-F28	index_only	not_adopted
+ED4a	22		背景间异质性与MSE	12集测试背景	Pearson、双侧t、95%区间	图注Pearson，不静默套用Fig.3c的Spearman	PP-F13	index_only	not_adopted
+ED4b	22		背景间异质性与PCC-delta	同ED4a	同ED4a	未校正多重比较	PP-F13	index_only	not_adopted
+ED4c	22		背景内异质性与MSE	同ED4a	背景内差异、Pearson、双侧t、95%区间	需确认intra定义与参考层	PP-F29	index_only	not_adopted
+ED4d	22		背景内异质性与PCC-delta	同ED4a	同ED4c	未校正多重比较	PP-F29	index_only	not_adopted
+ED4e	22		双因素ANOVA表	因变量MSE	inter、intra、残差的sum_sq、df、F和P	原图不列交互项；另存原表，加入自研另报	PP-F30	index_only	not_adopted
+ED4f	22		双因素ANOVA表	因变量PCC-delta	同ED4e	不把同一背景多次观测静默视为独立	PP-F30	index_only	not_adopted
+ED5a	23		微调规模柱线图	Replogle_K562essential；10/30/50/80%	scGPT与trainMean的PCC-delta、训练ID、固定测试集合与预算	增自研并保持相同分母；不可用另一个数据集大小代替子采样	PP-F31	index_only	not_adopted
+ED5b	23		微调规模柱线图	Replogle_RPE1essential；10/30/50/80%	同ED5a	核对seed和抽样单位再做比较	PP-F31	index_only	not_adopted

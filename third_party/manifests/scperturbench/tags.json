@@ -1,0 +1,16 @@
+[
+  {
+    "name": "v1.0.1-baseline-direction-fix",
+    "commit": {
+      "sha": "698f8ff5ed19530bff171e4205be9b42a46a769d",
+      "url": "https://api.github.com/repos/bm2-lab/scPerturBench/commits/698f8ff5ed19530bff171e4205be9b42a46a769d"
+    }
+  },
+  {
+    "name": "v1.0-paper-release",
+    "commit": {
+      "sha": "6e24e7a9827e55d4567d2139427be9af0d1e7a6c",
+      "url": "https://api.github.com/repos/bm2-lab/scPerturBench/commits/6e24e7a9827e55d4567d2139427be9af0d1e7a6c"
+    }
+  }
+]

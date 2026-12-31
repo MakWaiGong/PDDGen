@@ -1,0 +1,163 @@
+{
+  "file": "sciplex3_K562.h5ad.gz",
+  "labels": [
+    {
+      "column": "split_ood_multi_task1",
+      "control_by_label": {
+        "test": 51,
+        "train": 573
+      },
+      "n_by_label": {
+        "ood": 4782,
+        "test": 14539,
+        "train": 130692
+      },
+      "score_seed_comparison": {
+        "1": {
+          "n_overlap": 36,
+          "n_reported": 36,
+          "only_report": 0,
+          "only_split": 0
+        },
+        "2": {
+          "n_overlap": 4,
+          "n_reported": 148,
+          "only_report": 144,
+          "only_split": 32
+        },
+        "3": {
+          "n_overlap": 0,
+          "n_reported": 152,
+          "only_report": 152,
+          "only_split": 36
+        }
+      },
+      "test_label": "ood",
+      "test_names_sha256": "12fdfd1f44a46b8554738f72566a0809608ff0cb53e057713e198d9a256dc9c5",
+      "train_test_intersection": {
+        "condition": [
+          178,
+          9,
+          0
+        ],
+        "cov_drug_dose_name": [
+          712,
+          36,
+          0
+        ],
+        "perturbation": [
+          178,
+          9,
+          0
+        ]
+      }
+    },
+    {
+      "column": "split_ood_multi_task2",
+      "control_by_label": {
+        "test": 66,
+        "train": 558
+      },
+      "n_by_label": {
+        "ood": 29484,
+        "test": 11991,
+        "train": 108538
+      },
+      "score_seed_comparison": {
+        "1": {
+          "n_overlap": 4,
+          "n_reported": 36,
+          "only_report": 32,
+          "only_split": 144
+        },
+        "2": {
+          "n_overlap": 148,
+          "n_reported": 148,
+          "only_report": 0,
+          "only_split": 0
+        },
+        "3": {
+          "n_overlap": 32,
+          "n_reported": 152,
+          "only_report": 120,
+          "only_split": 116
+        }
+      },
+      "test_label": "ood",
+      "test_names_sha256": "4fc6dfea969a6cb8eea2d46ac252c7d0e734425505ac24ec412ada8c7f501e97",
+      "train_test_intersection": {
+        "condition": [
+          150,
+          37,
+          0
+        ],
+        "cov_drug_dose_name": [
+          600,
+          148,
+          0
+        ],
+        "perturbation": [
+          150,
+          37,
+          0
+        ]
+      }
+    },
+    {
+      "column": "split_ood_multi_task3",
+      "control_by_label": {
+        "test": 66,
+        "train": 558
+      },
+      "n_by_label": {
+        "ood": 30888,
+        "test": 11852,
+        "train": 107273
+      },
+      "score_seed_comparison": {
+        "1": {
+          "n_overlap": 0,
+          "n_reported": 36,
+          "only_report": 36,
+          "only_split": 152
+        },
+        "2": {
+          "n_overlap": 32,
+          "n_reported": 148,
+          "only_report": 116,
+          "only_split": 120
+        },
+        "3": {
+          "n_overlap": 152,
+          "n_reported": 152,
+          "only_report": 0,
+          "only_split": 0
+        }
+      },
+      "test_label": "ood",
+      "test_names_sha256": "f1686633809aad3d0b47e3bcd5970bf342de0a17dea2f0c99b910faed52484c5",
+      "train_test_intersection": {
+        "condition": [
+          149,
+          38,
+          0
+        ],
+        "cov_drug_dose_name": [
+          596,
+          152,
+          0
+        ],
+        "perturbation": [
+          149,
+          38,
+          0
+        ]
+      }
+    }
+  ],
+  "n_control": 624,
+  "n_obs": 150013,
+  "scenario": "perturbation",
+  "scope": "names and labels only; no cell identities collected",
+  "sha256": "9df0b04dd06b19c9b87bad888875b5ece46aa1ea6998a50f676e362f192bc694"
+}

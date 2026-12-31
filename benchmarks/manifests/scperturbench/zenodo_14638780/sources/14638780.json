@@ -1,0 +1,32 @@
+{
+  "source_file_sha256": "7500e0c019f0b59d614ab1dce2224d089746bf58c1d2e2b63c938a8eaab34c6d",
+  "id": 14638780,
+  "title": "Perturbation generalization H5ad datasets",
+  "doi": "10.5281/zenodo.14638780",
+  "license": {
+    "id": "cc-by-4.0"
+  },
+  "scope": "four chemical files only",
+  "files": [
+    {
+      "key": "sciplex3_comb.h5ad.gz",
+      "size": 129209924,
+      "checksum": "md5:e0414e642556288fc9e9a296cfab02bf"
+    },
+    {
+      "key": "sciplex3_K562.h5ad.gz",
+      "size": 190065214,
+      "checksum": "md5:25b87b79840d8213a17e563964cef563"
+    },
+    {
+      "key": "sciplex3_MCF7.h5ad.gz",
+      "size": 285527507,
+      "checksum": "md5:483880c52a5467e50f453fae95724187"
+    },
+    {
+      "key": "sciplex3_A549.h5ad.gz",
+      "size": 94199460,
+      "checksum": "md5:6dcf553e0e2026f0945fa2c36e49edca"
+    }
+  ]
+}

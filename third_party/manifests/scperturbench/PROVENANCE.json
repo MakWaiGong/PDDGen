@@ -1,0 +1,129 @@
+{
+  "repository": "https://github.com/bm2-lab/scPerturBench",
+  "github_id": 912393249,
+  "analysis_utc": "2026-12-28T22:28:09.846815+00:00",
+  "spdx_from_github": "GPL-3.0",
+  "versions": [
+    {
+      "label": "paper",
+      "ref": "v1.0-paper-release",
+      "commit": "6e24e7a9827e55d4567d2139427be9af0d1e7a6c",
+      "committer_utc": "2026-05-06T13:31:58Z",
+      "commit_message": "Update README.md",
+      "git_tree": "5f765fa34cf3400d495c6044ad803dd8766c8bf7",
+      "blob_count": 85,
+      "files_bytes": 129950025,
+      "new_blobs_at_path": 85,
+      "tree_verified": true,
+      "url": "https://github.com/bm2-lab/scPerturBench/tree/6e24e7a9827e55d4567d2139427be9af0d1e7a6c"
+    },
+    {
+      "label": "fix",
+      "ref": "v1.0.1-baseline-direction-fix",
+      "commit": "698f8ff5ed19530bff171e4205be9b42a46a769d",
+      "committer_utc": "2026-09-14T02:52:35Z",
+      "commit_message": "Merge pull request #14 from bm2-lab/fix-baseline-direction\n\nFix paired sample direction in cellular-context baselines",
+      "git_tree": "6adb0b3a86842527abfc47fb6da145777d41f388",
+      "blob_count": 85,
+      "files_bytes": 129950028,
+      "new_blobs_at_path": 4,
+      "tree_verified": true,
+      "url": "https://github.com/bm2-lab/scPerturBench/tree/698f8ff5ed19530bff171e4205be9b42a46a769d"
+    },
+    {
+      "label": "main",
+      "ref": "main",
+      "commit": "63fd9b95071b894c4f39c8f7eb2bd42ca9a70a77",
+      "committer_utc": "2026-10-22T03:25:00Z",
+      "commit_message": "Add files via upload",
+      "git_tree": "a2e6920ed8d0333e2ef6b89d14e1f97ac5d3b6c9",
+      "blob_count": 87,
+      "files_bytes": 124896643,
+      "new_blobs_at_path": 5,
+      "tree_verified": true,
+      "url": "https://github.com/bm2-lab/scPerturBench/tree/63fd9b95071b894c4f39c8f7eb2bd42ca9a70a77"
+    }
+  ],
+  "license_source": "https://github.com/bm2-lab/scPerturBench/blob/6e24e7a9827e55d4567d2139427be9af0d1e7a6c/LICENSE",
+  "scope": "仅登记版本和摘要；未迁入源码、补丁、归档、示例或原始结果表。url、bytes、sha256 对应来源快照；excerpt 与 excerpt_sha256 对应本目录摘录。仓库许可不替代数据、文献、权重或再发布许可。",
+  "archive_and_metadata": [
+    {
+      "url": "https://api.github.com/repos/bm2-lab/scPerturBench",
+      "bytes": 6344,
+      "sha256": "3c518a97c0467340cfd72c9dfe5de9a6c043bfce650d507220f0eb92e51c338b",
+      "kind": "upstream_metadata_excerpt",
+      "excerpt": "repo.json",
+      "excerpt_sha256": "e1490a36f3a5b9d2cd640f79442fe78a464ac8bce1d223af5be07fa59cb6472c"
+    },
+    {
+      "url": "https://api.github.com/repos/bm2-lab/scPerturBench/tags?per_page=100",
+      "bytes": 994,
+      "sha256": "5be7a0bd1d526afd15b88f0abe23f21a1b39eb6a485e05e469bf3ca781013e0b",
+      "kind": "upstream_metadata_excerpt",
+      "excerpt": "tags.json",
+      "excerpt_sha256": "e2bb8026589b09e6318c4bc446ee9bae9a507ab97da08daa2529b87914e2bb09"
+    },
+    {
+      "url": "https://codeload.github.com/bm2-lab/scPerturBench/zip/6e24e7a9827e55d4567d2139427be9af0d1e7a6c",
+      "bytes": 47053634,
+      "sha256": "ff50aabae858700a89a518ff3277a3d623a1d0809ca4cb3a59259d0b2da0cc2c",
+      "kind": "upstream_archive_not_included"
+    },
+    {
+      "url": "https://api.github.com/repos/bm2-lab/scPerturBench/commits/6e24e7a9827e55d4567d2139427be9af0d1e7a6c",
+      "bytes": 6005,
+      "sha256": "4429d0990566bf5337725e553d577b8b433cb7cdffb84599c0ddb95a4ac4e359",
+      "kind": "upstream_metadata_excerpt",
+      "excerpt": "paper_commit.json",
+      "excerpt_sha256": "360a54db789e6d390427912864e4073f49874edcd7b596aca276d5356bd52ca2"
+    },
+    {
+      "url": "https://api.github.com/repos/bm2-lab/scPerturBench/git/trees/5f765fa34cf3400d495c6044ad803dd8766c8bf7?recursive=1",
+      "bytes": 25274,
+      "sha256": "43650c2344df9ff936e613888a05e35cfaca2fe7675411b053ac6f1b0f701381",
+      "kind": "upstream_metadata_excerpt",
+      "excerpt": "paper_tree.json",
+      "excerpt_sha256": "dd4243d5010308c2bd7c180bf848a250a035d9456dbda56fa5e3e5225fb53e18"
+    },
+    {
+      "url": "https://api.github.com/repos/bm2-lab/scPerturBench/commits/698f8ff5ed19530bff171e4205be9b42a46a769d",
+      "bytes": 9680,
+      "sha256": "cb16f55cdc0c061f2d467dfc2091f380a4f81973949c66b38fdc6808110fd4e9",
+      "kind": "upstream_metadata_excerpt",
+      "excerpt": "fix_commit.json",
+      "excerpt_sha256": "8a6f31fee27d02d6d2395b32d4775257301619ed40d2903945eb24655fa018b1"
+    },
+    {
+      "url": "https://api.github.com/repos/bm2-lab/scPerturBench/git/trees/6adb0b3a86842527abfc47fb6da145777d41f388?recursive=1",
+      "bytes": 25274,
+      "sha256": "4c11344d57d471c0dddc7f86259e9056455a0b40268231e4d7135a17238249fb",
+      "kind": "upstream_metadata_excerpt",
+      "excerpt": "fix_tree.json",
+      "excerpt_sha256": "79732a7d4894e9ef5c905162c04eef2549129ec460887fb5b915c9b9a452b7dc"
+    },
+    {
+      "url": "https://api.github.com/repos/bm2-lab/scPerturBench/commits/main",
+      "bytes": 5135,
+      "sha256": "3060fe58b4c2720186365d4411ae4ecd450b4fe5a4e62b27be7a78630b8b8d27",
+      "kind": "upstream_metadata_excerpt",
+      "excerpt": "commit.json",
+      "excerpt_sha256": "2a72887c9014c3926d19614a58e9786a084ff55521166fdaf9c3fc806f51ea2a"
+    },
+    {
+      "url": "https://api.github.com/repos/bm2-lab/scPerturBench/git/trees/a2e6920ed8d0333e2ef6b89d14e1f97ac5d3b6c9?recursive=1",
+      "bytes": 25830,
+      "sha256": "e897df64b6f55bac077701e387d952a0ae2d7ed4aa3015c288932d64aa4f7ec5",
+      "kind": "upstream_metadata_excerpt",
+      "excerpt": "tree.json",
+      "excerpt_sha256": "9c78a891e57dd0c09e3fbbff4ed5e516ed5b216388caba1fb7829803b30b7ba9"
+    }
+  ],
+  "transient_main_zip": {
+    "url": "https://codeload.github.com/bm2-lab/scPerturBench/zip/63fd9b95071b894c4f39c8f7eb2bd42ca9a70a77",
+    "sha256": "c54f4d3eeec4a00d55f60f7c4d3b158538860b91f01cdc35d69aa6bcda43c832",
+    "bytes": 45980187,
+    "retained": false
+  },
+  "source_index": "SOURCE_INDEX.tsv",
+  "version_diff": "VERSION_DIFF.tsv"
+}

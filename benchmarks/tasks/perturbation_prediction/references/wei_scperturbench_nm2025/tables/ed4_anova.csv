@@ -1,0 +1,7 @@
+source,pdf_page,outcome,factor,sum_sq,df,F,PR_gt_F
+ED4e,22,MSE,inter,1.717,1,45.481,9.16e-09
+ED4e,22,MSE,intra,0.061,1,1.628,2.07e-01
+ED4e,22,MSE,residual,2.115,56,,
+ED4f,22,PCC_delta,inter,0.402,1,8.463,0.005
+ED4f,22,PCC_delta,intra,0.014,1,0.304,0.584
+ED4f,22,PCC_delta,residual,2.663,56,,

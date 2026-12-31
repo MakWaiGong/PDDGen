@@ -1,0 +1,13 @@
+{
+  "enabled_for_current_four_views": false,
+  "trigger": "only after documented absence of an applicable author or release split; never on a low score or integrity failure",
+  "source": "project_rebuilt",
+  "version": "chemical_rebuilt_v1",
+  "single": "group by standardized parent across doses, repeats and views; separate scaffold-held-out protocol if desired",
+  "combo": "group by unordered canonical parent tuple across doses and replicates; report seen members separately; no unseen-member claim",
+  "partition": "grouped 80/10/10 target; seed 42; freeze membership and hashes before training; reject insufficient groups or identity uncertainty",
+  "visibility": "public queries and training only; test truth, member mappings, reference statistics and DEG ranks are evaluator-only",
+  "is_author_reproduction": false,
+  "status": "inactive_design_only",
+  "membership_generated": false
+}

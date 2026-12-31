@@ -40,6 +40,19 @@ class LayoutTests(unittest.TestCase):
                 report, _ = evaluate(**example(name))
                 self.assertEqual(report['primary_metric'], catalog.describe(name)['primary'])
 
+    def test_t1_only_registers_the_published_chemical_split(self):
+        client = lab.Lab(ROOT)
+        task = client.tasks.describe('perturbation_prediction')
+        self.assertEqual((task['id'], task['protocol'], task['product'], task['entry']),
+                         ('T1', 'chemical_generalization_v1', 'scperturbench_chemical_v1', 'evaluation.chemical_response'))
+        self.assertIn(task['product'], client.data.list())
+        self.assertFalse(task['rankable'])
+        for name in ('drug-blind', 'sciplex', 'r1', 'r3-benchmark', 'r4'):
+            record = client.experiments.preview(name)
+            self.assertNotIn('perturbation_prediction', record['tasks'])
+            if name in ('sciplex', 'r1', 'r3-benchmark'):
+                self.assertIn('conditional_generation', record['tasks'])
+
     def test_split_identity_and_control_leakage(self):
         def row(i):
             return dict(parent_id=i, scaffold_id=i, replicate_group=i,

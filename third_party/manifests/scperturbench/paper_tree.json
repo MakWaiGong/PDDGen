@@ -1,0 +1,674 @@
+{
+  "sha": "5f765fa34cf3400d495c6044ad803dd8766c8bf7",
+  "url": "https://api.github.com/repos/bm2-lab/scPerturBench/git/trees/5f765fa34cf3400d495c6044ad803dd8766c8bf7",
+  "truncated": false,
+  "tree": [
+    {
+      "path": "Cellular_context_generalization",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5702ad197a5ddfc249f8976083ce68bee73b7dc3"
+    },
+    {
+      "path": "Cellular_context_generalization/i.i.d.",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "471b597cea876c0a35997d2a00845ab5470142af"
+    },
+    {
+      "path": "Cellular_context_generalization/i.i.d./baseControl.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac513d61aeacae196bbc7b694366ee0887bf7645",
+      "size": 2757
+    },
+    {
+      "path": "Cellular_context_generalization/i.i.d./baseMLP.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f58268f2ee0c04ed161bd7d16525b5471430d0ee",
+      "size": 6690
+    },
+    {
+      "path": "Cellular_context_generalization/i.i.d./baseReg.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9363c6a2abd3e349bccc47cb9cec69bdafa6f173",
+      "size": 3551
+    },
+    {
+      "path": "Cellular_context_generalization/i.i.d./myCellot.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6862ab3e9421c3f6e05585ba86918641076cade5",
+      "size": 3624
+    },
+    {
+      "path": "Cellular_context_generalization/i.i.d./mySCREEN.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae0e7d401ee7443771059852213d711f18b63751",
+      "size": 1579
+    },
+    {
+      "path": "Cellular_context_generalization/i.i.d./myinVAE.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa544dbd6f1f86a058f6e69e57d830d1feacc799",
+      "size": 5294
+    },
+    {
+      "path": "Cellular_context_generalization/i.i.d./myscDisInFact.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2894312a1153619f24194591128ef982c2e89409",
+      "size": 5041
+    },
+    {
+      "path": "Cellular_context_generalization/i.i.d./myscPreGAN.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "97148b7117a80dce5da13ba3764a7ad87b9ff810",
+      "size": 2910
+    },
+    {
+      "path": "Cellular_context_generalization/i.i.d./mytrVAE.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a023c0a02c09380f761ca0c8a7ccc57ed438247",
+      "size": 5411
+    },
+    {
+      "path": "Cellular_context_generalization/i.i.d./trainMean.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ada19c6faa8a23b44463357f8f41fda5872e0daa",
+      "size": 2770
+    },
+    {
+      "path": "Cellular_context_generalization/myUtil.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a37d88d68679913116eb814bf6bd191a72d75a40",
+      "size": 5863
+    },
+    {
+      "path": "Cellular_context_generalization/o.o.d.",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "93723cd80ff371fc31af9596e7f03b086ca01e30"
+    },
+    {
+      "path": "Cellular_context_generalization/o.o.d./addNoise.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9538f297687f8c9bf23af27c3ca0a491ea5447f0",
+      "size": 3095
+    },
+    {
+      "path": "Cellular_context_generalization/o.o.d./baseControl.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "76e52ade595d5ce1d5fbcb05019c68efe85c8074",
+      "size": 1999
+    },
+    {
+      "path": "Cellular_context_generalization/o.o.d./baseMLP.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ce29997687318b151bf7cb983fd7c8a47f1affef",
+      "size": 6258
+    },
+    {
+      "path": "Cellular_context_generalization/o.o.d./baseReg.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa44ff012bb5723d4a6ac57a8d07e2041a5f04bd",
+      "size": 3447
+    },
+    {
+      "path": "Cellular_context_generalization/o.o.d./calPerformance.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "414a93668e1eca796618490db3dc5f29e8108e95",
+      "size": 6773
+    },
+    {
+      "path": "Cellular_context_generalization/o.o.d./myCellot.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cea27e1bccb1b0930b73b240e0006d1e4d3e6a5c",
+      "size": 4004
+    },
+    {
+      "path": "Cellular_context_generalization/o.o.d./mySCREEN.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ecb153ff8708f431d7d9713d43e8e0be9b0dbff",
+      "size": 2308
+    },
+    {
+      "path": "Cellular_context_generalization/o.o.d./myUtil.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a37d88d68679913116eb814bf6bd191a72d75a40",
+      "size": 5863
+    },
+    {
+      "path": "Cellular_context_generalization/o.o.d./mybiolord.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3bfee18922a02c881677727cc0c2dc1c52cd3c22",
+      "size": 4492
+    },
+    {
+      "path": "Cellular_context_generalization/o.o.d./myinVAE.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96363a24605d7a092a7bfaf7cef494b47ada90c8",
+      "size": 5060
+    },
+    {
+      "path": "Cellular_context_generalization/o.o.d./myscDisInFact.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1351d2439ffc59b433870adfccfaebfa06188ea6",
+      "size": 4966
+    },
+    {
+      "path": "Cellular_context_generalization/o.o.d./myscGen.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9d14f8a6278fb53769ed74750799be3ccf728be",
+      "size": 2565
+    },
+    {
+      "path": "Cellular_context_generalization/o.o.d./myscPRAM.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "97b8272f104ce3b5a8d879ccb8ca2010f7d6bd6f",
+      "size": 3116
+    },
+    {
+      "path": "Cellular_context_generalization/o.o.d./myscPreGAN.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae3a35c9046be97cb315de87a4ba479da162aa7b",
+      "size": 2980
+    },
+    {
+      "path": "Cellular_context_generalization/o.o.d./myscVIDR.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c499020c9ad1391ddacb3243b68e686c9b3ec41d",
+      "size": 3119
+    },
+    {
+      "path": "Cellular_context_generalization/o.o.d./mytrVAE.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "59342ed4cdf4cd8b52d0ec6cc252a80858c531c9",
+      "size": 5228
+    },
+    {
+      "path": "Cellular_context_generalization/o.o.d./trainMean.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a022f879439a8cd5120981a551fa76a374f44c9",
+      "size": 2638
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "size": 35149
+    },
+    {
+      "path": "Perturbation_generalization",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "67d639e88f36c84b35b5e56704c4e34d5a6929fc"
+    },
+    {
+      "path": "Perturbation_generalization/Chemical",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9ac97161ae3c01e90c87e9985f7037d1c710d281"
+    },
+    {
+      "path": "Perturbation_generalization/Chemical/chemical_baseMLP.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "38265688480f0792e5f547f8d51bee9499cef7e9",
+      "size": 9363
+    },
+    {
+      "path": "Perturbation_generalization/Chemical/chemical_baseReg.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5075aad3cf854d303a2fb770ab3bcd47e14caf26",
+      "size": 6011
+    },
+    {
+      "path": "Perturbation_generalization/Chemical/linearModel_mean_chemical.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0152834a24de96e9fe3dca88c57f9d577f044ca9",
+      "size": 7235
+    },
+    {
+      "path": "Perturbation_generalization/Chemical/myCPA_chemical.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e879c1095cd3d6dfb80d57485a4babe5fd5d17b",
+      "size": 4536
+    },
+    {
+      "path": "Perturbation_generalization/Chemical/myCPA_chemical_comb.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "521e550c01fa301d9861473616e71fa4e6b51cec",
+      "size": 6894
+    },
+    {
+      "path": "Perturbation_generalization/Chemical/myChemCPA.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "50efbf6491829d5a35157f6aba4e46627f0496f1",
+      "size": 6253
+    },
+    {
+      "path": "Perturbation_generalization/Chemical/myCycleCDR.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "038914c8f23ef6475848f0a98eae21c2edbc6445",
+      "size": 6445
+    },
+    {
+      "path": "Perturbation_generalization/Chemical/myCycleCDR_pre.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "542b4df4f40068c9565c711cd2f1b5a2c90e5354",
+      "size": 8018
+    },
+    {
+      "path": "Perturbation_generalization/Chemical/myPRnet.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5388ca1d3cb73ff48db69fa47e54a8495869dee6",
+      "size": 7557
+    },
+    {
+      "path": "Perturbation_generalization/Chemical/myUtil1.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e130e0adc803b9361e2f0bc5aceab7c3a3415c44",
+      "size": 5195
+    },
+    {
+      "path": "Perturbation_generalization/Genetic",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "dea7f6ed413d6a808fee4543fda06f85d88cfaff"
+    },
+    {
+      "path": "Perturbation_generalization/Genetic/genetic_baseMLP.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a2df6354f55107aa88abab85da4670f86d5e7b7",
+      "size": 10366
+    },
+    {
+      "path": "Perturbation_generalization/Genetic/genetic_baseReg.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55ca1c78cc1dee5fc0bdcbc0b57ad633032189c3",
+      "size": 7961
+    },
+    {
+      "path": "Perturbation_generalization/Genetic/linearModel.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93866aa35cfae51d01a8595512d73fde02331817",
+      "size": 6583
+    },
+    {
+      "path": "Perturbation_generalization/Genetic/linearModel.r",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d043dc655dd3131620dfeed772484b6ee170d169",
+      "size": 4097
+    },
+    {
+      "path": "Perturbation_generalization/Genetic/linearModel_mean.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "76137122058fdc486ef243b54a3f7f2b8a3591ac",
+      "size": 7736
+    },
+    {
+      "path": "Perturbation_generalization/Genetic/myAttentionPert.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7db2a848b0a1d07b65fd27da78fb54b65292424a",
+      "size": 5668
+    },
+    {
+      "path": "Perturbation_generalization/Genetic/myCPA.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa840ba393043c9493415cd9ecc57bedc719a4d3",
+      "size": 6473
+    },
+    {
+      "path": "Perturbation_generalization/Genetic/myGears.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "12903c1f33b3d76b54d07031ca82bda485bff46f",
+      "size": 5107
+    },
+    {
+      "path": "Perturbation_generalization/Genetic/myGeneCompass.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6040372c5e255c1a0f552d0514dd64801ffe4500",
+      "size": 6434
+    },
+    {
+      "path": "Perturbation_generalization/Genetic/myGenePert.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "319246e2daf35912fdcb0c78f5f229b3fe16dac5",
+      "size": 5810
+    },
+    {
+      "path": "Perturbation_generalization/Genetic/myUtil1.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e130e0adc803b9361e2f0bc5aceab7c3a3415c44",
+      "size": 5195
+    },
+    {
+      "path": "Perturbation_generalization/Genetic/myscELMo.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "047efd15f5f78ebc814da22d9b9fd6d9425200d2",
+      "size": 6409
+    },
+    {
+      "path": "Perturbation_generalization/Genetic/myscFoundation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ec0521a5f3183f0ff6119ddacc5d2225ae8e6121",
+      "size": 5989
+    },
+    {
+      "path": "Perturbation_generalization/Genetic/myscGPT1.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65a0daabadce7a979db4beb630ceb10392a50c86",
+      "size": 16029
+    },
+    {
+      "path": "Perturbation_generalization/Genetic/myscouter.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eea05c0f8d3dbc50465f96eae916bbf4415df008",
+      "size": 4165
+    },
+    {
+      "path": "Perturbation_generalization/calPerformance_chemical.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d28f923ddac61cf45f08957136594671d9cdf2cc",
+      "size": 7684
+    },
+    {
+      "path": "Perturbation_generalization/calPerformance_genetic.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af2d02d6ced4bd5fe7abc5e2ee0a860615f0f1a2",
+      "size": 8057
+    },
+    {
+      "path": "Perturbation_generalization/myUtil1.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e130e0adc803b9361e2f0bc5aceab7c3a3415c44",
+      "size": 5195
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21c3c41abd0ebf8e2525c16d64e5e78e0c846084",
+      "size": 17670
+    },
+    {
+      "path": "Results",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4ceb61a5168d6966185614b686025cf6971db21c"
+    },
+    {
+      "path": "Results/Cellular_context_iid",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "00122270fc7eeebefdc861d85c9cc888c0811a3b"
+    },
+    {
+      "path": "Results/Cellular_context_iid/cellular_iid_distance0.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ef894da4c12aff04fb10b96c589725f0e0facab",
+      "size": 5552910
+    },
+    {
+      "path": "Results/Cellular_context_iid/cellular_iid_performance_top100.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89c9cf9238cbe28d5815bff5cda8f597d347813a",
+      "size": 510755
+    },
+    {
+      "path": "Results/Cellular_context_iid/cellular_iid_performance_top5000.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ed3dfa196b06c5faa906f73c776cd1c5ad46ebe",
+      "size": 411956
+    },
+    {
+      "path": "Results/Cellular_context_ood",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "beca30f39eefc1468691cc1351cc6a98f2357463"
+    },
+    {
+      "path": "Results/Cellular_context_ood/cellular_ood_distance0.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3e9fa2402a3efc3a24d60be86178744e4572cef",
+      "size": 3807718
+    },
+    {
+      "path": "Results/Cellular_context_ood/cellular_ood_distance5000.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e73b0723797d0c39cf603f22153202488b6bf1c9",
+      "size": 1179339
+    },
+    {
+      "path": "Results/Cellular_context_ood/cellular_ood_performance_top100.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2afcc0ec620b139001303a32878f976f2a0eca24",
+      "size": 513211
+    },
+    {
+      "path": "Results/Cellular_context_ood/cellular_ood_performance_top5000.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e0ee77d1c9de758ad83f368a0269db13decd4d5",
+      "size": 417347
+    },
+    {
+      "path": "Results/Chemical_perturbation",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7473898ad0dad0c5002bb6052af8ebf1fa8b7e20"
+    },
+    {
+      "path": "Results/Chemical_perturbation/all_dataset_chemical.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f219135a4c07b5eb6770efcbaf355d965163264",
+      "size": 14773597
+    },
+    {
+      "path": "Results/Chemical_perturbation/chemical_combo_performance_top100.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e2eb97722e0105fdae0c2fc4ed8748a0f712467d",
+      "size": 63321
+    },
+    {
+      "path": "Results/Chemical_perturbation/chemical_combo_performance_top5000.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5df137d5b57979b72375a3391d81fe2d2ce2fee6",
+      "size": 53682
+    },
+    {
+      "path": "Results/Chemical_perturbation/chemical_single_performance_top100.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "146d8658e5de5392ec36b7ecb8dbb4f206493b8b",
+      "size": 1528430
+    },
+    {
+      "path": "Results/Chemical_perturbation/chemical_single_performance_top5000.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "affae8f65cf96ddd3f82756165094ead29e320de",
+      "size": 1258420
+    },
+    {
+      "path": "Results/Genetic_perturbation",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1fd13f73b738ebd01d997fd2f1ce66b8a068f1ac"
+    },
+    {
+      "path": "Results/Genetic_perturbation/all_dataset_genetic.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e7958d5a6a20e27a47470bc57239e0d01338a27",
+      "size": 55119282
+    },
+    {
+      "path": "Results/Genetic_perturbation/genetic_combo_performance_top100.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "58071a11bfce9df26ea50904e73462af5cc981a6",
+      "size": 1600456
+    },
+    {
+      "path": "Results/Genetic_perturbation/genetic_combo_performance_top5000.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f05212ec6d0fe00b9804808bbadd1fb23762d965",
+      "size": 1298255
+    },
+    {
+      "path": "Results/Genetic_perturbation/genetic_single_performance_top100.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "343578134a7d48d9482727da253e1ac47d506c6f",
+      "size": 5491036
+    },
+    {
+      "path": "Results/Genetic_perturbation/genetic_single_performance_top5000.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "43ed1326f84590262d6dc3054a3c6bd108e1d2a4",
+      "size": 4486049
+    },
+    {
+      "path": "bioLord-emCell",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "29cc9c5ecf7393fdacaa463f0339e708b2907bdd"
+    },
+    {
+      "path": "bioLord-emCell/Get_embedding.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ab38d6bb978cd06be405e9da0131335342e229b",
+      "size": 920
+    },
+    {
+      "path": "bioLord-emCell/biolord-emCell.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c7e1d83ac6f5fd6773876d85363fefb3e6f3f598",
+      "size": 4329
+    },
+    {
+      "path": "bioLord-emCell/cell_emb.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9dd0060c841bed71989018b1e4368babdd327de6",
+      "size": 12082
+    },
+    {
+      "path": "bioLord-emCell/environment.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3364b24415addd508b122303dbf7608cd855c410",
+      "size": 15120
+    },
+    {
+      "path": "bioLord-emCell/sciplex3_cell_embs.pkl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "95a3fefa6b5dbf8c8c09d7ff73d230b4ec39be49",
+      "size": 6410
+    },
+    {
+      "path": "bioLord-emCell/sciplex3_dataset.h5ad.gz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f09276924dd8ae1476a29700250898ed28d8824",
+      "size": 25032785
+    },
+    {
+      "path": "fig.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "caa6dd4aa3c9d2cd7353c632d49173e86fa4f2d7",
+      "size": 2722795
+    },
+    {
+      "path": "fig1.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "335e32621a02398f79d58faaf9b23a432e74621e",
+      "size": 3718216
+    },
+    {
+      "path": "plot_4a.r",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b95e8d2f9d3b08a3d432e7b057ec5a15c74f291d",
+      "size": 3256
+    },
+    {
+      "path": "scperturbench_v1_md5sum.xlsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b478bfad8a8433e9070fd9045e9c8d91a1cc1c24",
+      "size": 9663
+    }
+  ]
+}

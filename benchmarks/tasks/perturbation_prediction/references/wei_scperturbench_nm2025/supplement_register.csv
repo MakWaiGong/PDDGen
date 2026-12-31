@@ -1,0 +1,81 @@
+﻿item,main_pdf_page,topic_not_caption,evidence,file_status,source
+Supplementary Fig. 1,4,背景IID评测总览,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 2,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 3,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 4,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 5,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 6,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 7,6,时间/剂量协变量影响：与S8合引，具体分工待核,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 8,6,时间/剂量协变量影响：与S7合引，具体分工待核,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 9,8,增加相似/不相似训练背景的留出实验,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 10,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 11,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 12,6,Haber的预测与实测细胞分布，UMAP,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 13,12,训练细胞数或扰动数与性能；与S14合引,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 14,12,训练细胞数或扰动数与性能；与S13合引,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 15,12,扰动强度与误差；S15–17合引，具体指标待核,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 16,12,扰动强度与误差；S15–17合引，具体指标待核,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 17,12,扰动强度与误差；S15–17合引，具体指标待核,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 18,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 19,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 20,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 21,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 22,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 23,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 24,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 25,10,Norman互作亚型,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 26,10,组合可见度与模型差异，Schmidt相关比较,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 27,12,细胞系嵌入概念验证，S27/28/38合引,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 28,12,细胞系嵌入概念验证，S27/28/38合引,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 29,12,训练/测试扰动间异质性与泛化,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 30,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 31,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 32,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 33,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 34,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 35,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 36,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 37,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 38,12,细胞系嵌入概念验证，S27/28/38合引,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 39,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 40,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 41,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 42,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 43,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 44,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Fig. 45,8,GenePert和scouter的嵌入替换：9个单遗传数据集，MSE与PCC-delta,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Note 1,"2,15",方法纳排、描述、参数设置,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Note 2,4,DEG口径与选取数量敏感性,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Note 3,4,IID/OOD切分,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Note 4,6,协变量分析，与Note 5合引,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Note 5,6,协变量分析，与Note 4合引,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Note 6,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Note 7,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Note 8,6,可扩展性,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Note 9,8,逐步添加训练背景,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Note 10,10,Norman互作分类,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Note 11,12,数据量、强度与泛化,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Note 12,12,细胞系嵌入策略及患者背景限制,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Note 13,12,细胞系嵌入验证，与Note 12合引,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Note 14,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Note 15,15,细胞数截断,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Note 16,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Note 17,,待查原件；不按相邻图号推断内容,publisher_range_only,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Note 18,10,预处理和训练规模与以往结论差异,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Table 1,"4,16",单细胞扰动预测指标文献调查,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Table 2,6,多条件数据协变量对性能的影响,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Table 3,15,背景与扰动泛化的数据明细,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Table 4,17,两场景鲁棒性模拟数据明细,publisher_index+main_text,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Source Data Fig. 1,3,出版方原始制图工作簿，不能用网站PNG或作者CSV冒充,publisher_index,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Source Data Fig. 2,5,出版方原始制图工作簿，不能用网站PNG或作者CSV冒充,publisher_index,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Source Data Fig. 3,7,出版方原始制图工作簿，不能用网站PNG或作者CSV冒充,publisher_index,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Source Data Fig. 4,9,出版方原始制图工作簿，不能用网站PNG或作者CSV冒充,publisher_index,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Source Data Fig. 5,11,出版方原始制图工作簿，不能用网站PNG或作者CSV冒充,publisher_index,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Source Data Extended Data Fig./Table 1,19,出版方原始制图工作簿，不能用网站PNG或作者CSV冒充,publisher_index,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Source Data Extended Data Fig./Table 2,20,出版方原始制图工作簿，不能用网站PNG或作者CSV冒充,publisher_index,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Source Data Extended Data Fig./Table 3,21,出版方原始制图工作簿，不能用网站PNG或作者CSV冒充,publisher_index,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Source Data Extended Data Fig./Table 4,22,出版方原始制图工作簿，不能用网站PNG或作者CSV冒充,publisher_index,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Source Data Extended Data Fig./Table 5,23,出版方原始制图工作簿，不能用网站PNG或作者CSV冒充,publisher_index,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Supplementary Information,,Supplementary Information,publisher_index,missing_original,https://www.nature.com/articles/s41592-025-02980-0
+Reporting Summary,24–26,Reporting Summary,publisher_index,embedded_in_main_pdf,https://www.nature.com/articles/s41592-025-02980-0
+Peer Review File,,Peer Review File,publisher_index,not_cached,https://www.nature.com/articles/s41592-025-02980-0

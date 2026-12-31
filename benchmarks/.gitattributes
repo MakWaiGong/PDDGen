@@ -1,0 +1,15 @@
+# These T1 review tables are byte-addressed CRLF files; do not normalize on checkout.
+splits/chemical_generalization_v1/wei_release_14638780_v1/chemical_splits.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol
+tasks/perturbation_prediction/references/wei_scperturbench_nm2025/checks/chemical/replay/formula_checks.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol
+tasks/perturbation_prediction/references/wei_scperturbench_nm2025/checks/chemical/replay/historical.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol
+tasks/perturbation_prediction/references/wei_scperturbench_nm2025/checks/chemical/replay/receipt.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
+tasks/perturbation_prediction/references/wei_scperturbench_nm2025/checks/chemical/replay/table_checks.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol
+tasks/perturbation_prediction/references/wei_scperturbench_nm2025/checks/derived/best_by_metric.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol
+tasks/perturbation_prediction/references/wei_scperturbench_nm2025/checks/derived/common_top100.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol
+tasks/perturbation_prediction/references/wei_scperturbench_nm2025/checks/derived/coverage.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol
+tasks/perturbation_prediction/references/wei_scperturbench_nm2025/checks/derived/excluded.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol
+tasks/perturbation_prediction/references/wei_scperturbench_nm2025/checks/derived/paper_top100.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol
+tasks/perturbation_prediction/references/wei_scperturbench_nm2025/methods.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol
+tasks/perturbation_prediction/references/wei_scperturbench_nm2025/supplement_register.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol
+tasks/perturbation_prediction/references/wei_scperturbench_nm2025/tables/printed_ranks.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol
+tasks/perturbation_prediction/references/wei_scperturbench_nm2025/upstream/TABLE_CHECKS.tsv -text whitespace=trailing-space,space-before-tab,cr-at-eol
